@@ -1,46 +1,6 @@
 {
   "events": [
     {
-      "id": "le-helsinkiagpuvuzzvq",
-      "title": "Master Boot Record, Fulci, Arottenbit",
-      "venue": {
-        "name": "Tavastia-klubi",
-        "address": "Urho Kekkosen katu 4-6, Helsinki"
-      },
-      "date": "2026-11-29T16:00:00Z",
-      "endTime": "2026-11-29T21:59:00Z",
-      "description": "Italialaiset Master Boot Record, Fulci ja Arottenbit iskevät laajasti ja visuaalisesti Tavastialla!\n\n Vuonna 2016 perustettu Master Boot Record luottaa metallin, elektron, synthwaven ja chiptune-soundien maailmaan. Yhtyeen esiintymisessä yhdistyy ainutlaatuisella tavalla kaksi popkulttuurin vahvaa tekijää: metallimusiikki ja vanhat videopelit.\n\nMaster Boot Record on nähty Suomessa aiemminkin. Tällä kertaa yhtye tuo mukanaan Helsinkiin death metalia ja kauhuelokuvien estetiikkaa yhdistelevän Fulcin sekä chiptune-soundien, raskaan metallin ja hardcoren maisemissa purjehtivan Arottenbitin.\n\nMaster Boot Record vie livekokemuksen äärimmilleen, kun bändi maustaa kokonaisuutta yli 40 vuoden takaisilla peligrafiikoilla ja putkitelkkarien mystisellä loisteella. \n\nFulci-yhtye kunnioittaa nimellään elokuvaohjaaja Lucio Fulcia. Väkivaltaisten kulttileffojen henki elää ryhmän levyillä ja keikoilla: bändin elävä olemus on erittäin vaikuttava ja näyttävä.\n\nArottenbit menee rankalla soundillaan kasibitin ytimeen. Jopa 240 iskuun minuutissa yltävä rytmi ei tunne kompromisseja ja Arottenbit lietsoo yleisönsä aina varsin erikoiseen tilaan. \n\nTavastia-klubi\n\n 29.11.2026\n\n Ovet 18.00, kesto avoin\n\nLiput 33-35€ Tiketistä, K-18",
-      "ticketUrl": "https://tavastiaklubi.fi/events/2026-11-29/master-boot-record-ita-fulci-ita-arottenbit-ita/116589/",
-      "image": "https://api.hel.fi/linkedevents/media/images/Pietari_Purovaara_Tavastia_.jpg",
-      "price": "33-35 €",
-      "ageLimit": "K-18",
-      "lineup": [
-        {
-          "id": "band-1792480432119",
-          "artist": "Master Boot Record",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/1c/07/421c0792-1fa8-26ab-8fbc-da8dc15ba261/mzaf_963826396792941658.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/config-sys/1216150741?i=1216150835&uo=4"
-        },
-        {
-          "id": "band-1792480438607",
-          "artist": "Fulci",
-          "stageTime": "",
-          "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
-        },
-        {
-          "id": "band-1792480443397",
-          "artist": "Arottenbit",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/a0/17/43a01728-f6b8-8a92-4df5-cce5c9c3cc1b/mzaf_14120620966325104140.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/specimen-uno-probe-1162011/1770001819?i=1770001823&uo=4"
-        }
-      ]
-    },
-    {
       "id": "manual-1791723145782",
       "title": "Anvil (CAN), Killer (BE)",
       "date": "2026-12-01T17:00:00.000Z",
