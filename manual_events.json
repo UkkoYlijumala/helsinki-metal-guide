@@ -3271,5 +3271,27 @@
     "image": "",
     "ageLimit": "",
     "addedDate": "2026-11-27T11:38:21.781Z"
+  },
+  {
+    "id": "manual-1796160216599",
+    "title": "Dream Theater",
+    "date": "2027-10-20T17:00:00.000Z",
+    "venue": {
+      "name": "Veikkaus Arena",
+      "address": ""
+    },
+    "lineup": [
+      {
+        "id": "band-1796160347704",
+        "artist": "Dream Theater",
+        "stageTime": ""
+      }
+    ],
+    "description": "",
+    "price": "",
+    "ticketUrl": "https://www.ticketmaster.fi/event/dream-theater-lippuja/41199262",
+    "image": "",
+    "ageLimit": "",
+    "addedDate": "2026-12-01T21:23:36.599Z"
   }
 ]
