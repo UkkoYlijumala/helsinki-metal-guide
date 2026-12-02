@@ -1,61 +1,6 @@
 {
   "events": [
     {
-      "id": "manual-1791723145782",
-      "title": "Anvil (CAN), Killer (BE)",
-      "date": "2026-12-01T17:00:00.000Z",
-      "venue": {
-        "name": "On The Rocks",
-        "address": "Mikonkatu 15, Helsinki"
-      },
-      "description": "Jo vuonna 1978 ensiaskeleensa ottanut ja sittemmin legendaariseksi kasvanut kanadalainen Anvil saapuu Suomeen erikoiskiertueelle joulukuussa. Keikat ovat osa laajempaa “Pounding the Past” -kiertuetta, jolla yhtye keskittyy kolmen ensimmäisen albuminsa biiseihin. Anvil aloitti levytysuransa vuonna 1981 julkaistulla “Hard 'N' Heavy” -albumilla ja ajan hengen mukaisesti pitkäsoittoja ladeltiin ulos yksi per vuosi -vauhtia. Debyytti sekä sitä seuranneet studioalbumit “Metal On Metal” (1982) ja “Forged in Fire” (1983) nostivat bändin myös Kanadan rajojen ulkopuolisten metallifanien tietoisuuteen – esimerkiksi Metallica on avoimesti kertonut Anvillin olleen yksi bändin esikuvista yhtyeen alkutaipaleella.\n\nAnvil on julkaissut levyjä koko uransa ajan ja matka musikkibisneksessä on ollut vähintäänkin tapahtumien täyteinen. Välillä kapuloita rattaisiin heittäneiden musiikkitrendien muuttumisesta huolimatta bändi on pitänyt pintansa, ja Anvilin suosio koki täysin uuden tulemisen vuonna 2009 julkaistun \"Anvil, tosielämän Spinal Tap\" -dokumenttielokuvan myötä. Sacha Gervasin ohjaama dokumentti nousi kansainväliseen megasuosioon ja näytti, miten sinnikkäästi Steve \"Lips\" Kudlow, Robb Reiner ja Chris Robertson pitivät ja pitävät edelleen unelmaansa elossa.\n\nKolmeen ensimmäiseen levyyn liittyvää kiertuetta Euroopassa on suunniteltu pitkään, ja viimein Anvil pääsee myös toteuttamaan sen.\n\n\"Ajoitus kolmeen ensimmäiseen albumiin keskittyviin kappaleisiin ei voisi olla parempi. Olemme sellaisessa harvinaisessa tilanteessa uusien albumien välissä, että tälle oli nyt aikaa, ja saimme vapauden juhlistaa myös bändin menneisyyttä\", Anvil kertoo.\n\n\"Suuntaamme 21. albumimme äänityksiin Saksaan syyskuussa, ja sen jälkeen on mahdollista jatkaa Pounding the Past -kiertuetta Euroopassa aina joulukuuhun saakka. Mukana matkaa myös ystäviämme Belgiasta eli Killer.\"",
-      "price": "37,50 €",
-      "ticketUrl": "https://www.tiketti.fi/anvil-can-killer-be-on-the-rocks-helsinki-lippuja/117803",
-      "image": "",
-      "ageLimit": "K-18",
-      "lineup": [
-        {
-          "id": "band-1792480883912",
-          "artist": "Anvil",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/40/c1/a1/40c1a108-4a1d-e192-94fb-afd08664faa8/mzaf_14770977210785410449.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/metal-on-metal/282837728?i=282837739&uo=4"
-        },
-        {
-          "id": "band-1792480889388",
-          "artist": "Killer",
-          "stageTime": "",
-          "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
-        }
-      ]
-    },
-    {
-      "id": "manual-1791722973040",
-      "title": "THE HARDKISS (UA)",
-      "date": "2026-12-01T17:00:00.000Z",
-      "venue": {
-        "name": "Tavastia klubi",
-        "address": "Urho Kekkosen katu 4-6, Helsinki"
-      },
-      "description": "Ukrainalainen rock-sensaatio The Hardkiss palaa Tavastialle, Helsinkiin 1. joulukuuta 2026 – luvassa on jälleen unohtumaton ilta täynnä yhtyeen omaleimaista rockin, elektronisen ja popin yhdistelmää. Edellinen Helsingin-keikka vuonna 2024 oli loppuunmyyty.\n\nEuropean Anniversary Tour 2026 juhlistaa The Hardkissin yli vuosikymmenen mittaista uraa, jonka aikana yhtye on hurmannut yleisöjä ympäri Eurooppaa. Tunnettu elokuvallisista visuaaleistaan, sähköisestä lavaesiintymisestään ja genrejä rikkovasta soundistaan, The Hardkiss jatkaa rajoja rikkovaa matkaansa. Tämän perinnön viimeisin ilmentymä on uusi single “Tenderness”, vaikuttavan tunnepitoinen kappale, joka on jo kerännyt kansainvälistä huomiota.Liput ovat nyt myynnissä.",
-      "price": "52,50 €",
-      "ticketUrl": "https://www.tiketti.fi/the-hardkiss-ua-tavastia-klubi-helsinki-lippuja/112283",
-      "image": "",
-      "ageLimit": "K-18",
-      "lineup": [
-        {
-          "id": "band-1792480454332",
-          "artist": "The Hardkiss",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/28/d8/1128d822-9812-81d5-9c77-bb047349a45f/mzaf_8492246085904561563.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/%D0%BA%D0%BE%D0%B1%D1%80%D0%B0-feat-monatik/1822567497?i=1822567502&uo=4"
-        }
-      ]
-    },
-    {
       "id": "on-the-rocks-20261203-aeonian-sorrow-fin-gre-as-the-sun-falls-ha",
       "title": "AEONIAN SORROW (FIN/GRE), AS THE SUN FALLS, HALLS OF OBLIVION (GER)",
       "venue": {
@@ -3857,6 +3802,31 @@
       "image": "",
       "ageLimit": "",
       "addedDate": "2026-11-27T11:38:21.781Z"
+    },
+    {
+      "id": "manual-1796160216599",
+      "title": "Dream Theater",
+      "date": "2027-10-20T17:00:00.000Z",
+      "venue": {
+        "name": "Veikkaus Arena",
+        "address": ""
+      },
+      "lineup": [
+        {
+          "id": "band-1796160347704",
+          "artist": "Dream Theater",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/10/f0/8010f066-3aa2-9235-6c53-3c737769d86b/mzaf_7752380623203424349.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-02",
+          "appleMusicUrl": "https://music.apple.com/us/album/pull-me-under/282703578?i=282703594&uo=4"
+        }
+      ],
+      "description": "",
+      "price": "",
+      "ticketUrl": "https://www.ticketmaster.fi/event/dream-theater-lippuja/41199262",
+      "image": "",
+      "ageLimit": "",
+      "addedDate": "2026-12-01T21:23:36.599Z"
     },
     {
       "id": "manual-1793824944653",
