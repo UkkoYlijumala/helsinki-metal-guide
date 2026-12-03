@@ -292,7 +292,7 @@
       "address": "Mikonkatu 15, Helsinki"
     },
     "description": "Vuonna 2020 Ruotsin Karlskogassa perustettu, tyylikästä progressiivista metalcorea runnova Allt saapuu Helsingin On The Rocksiin 4. joulukuuta. Tuskassakin tulevana kesänä esiintyvä Allt yhdistelee matalavireisiä riffejä, vaeltavia melodioita ja orkestraalisia sovituksia luoden tunnistettavan, tumman ja tunnepitoisen soundin. Yhtyeen jäsenet jakavat rakkauden luontoon ja elokuvataiteeseen, ja se on vahvasti läsnä myös Alltin musiikissa. Monet kappaleet ja sanoitukset ovatkin saaneet inspiraationsa kirjallisuudesta tai elokuvista. Menneiden muistojen, kokemusten tai kuvien pukeminen musiikiksi on yksi bändin tärkeimmistä inspiraation lähteistä.\n\nErikoisvieraina keikalla nähdään saksalaiset metalcore-lähettiläät Avralize sekä ruotsalainen Bite Down.",
-    "price": "",
+    "price": "Sold out",
     "ticketUrl": "https://www.tiketti.fi/allt-swe-avralize-ger-bite-down-swe-on-the-rocks-helsinki-lippuja/116078",
     "image": "",
     "ageLimit": "K-18",
@@ -999,7 +999,7 @@
     "ticketUrl": "https://www.ticketmaster.fi/event/mental-cruelty-lippuja/585297311",
     "image": "https://s1.ticketm.net/dam/a/b7e/6281c75b-d546-4e46-b157-fec024563b7e_RETINA_LANDSCAPE_16_9.jpg",
     "ageLimit": "K-18",
-    "price": "",
+    "price": "41,50€",
     "lineup": [
       {
         "id": "band-1792480660798",
@@ -1036,7 +1036,7 @@
     "ticketUrl": "https://www.ticketmaster.fi/event/tyr-lippuja/386000473",
     "image": "https://s1.ticketm.net/dam/e/8fa/d863cdf0-8600-4b33-89cc-41a3ad3af8fa_SOURCE",
     "ageLimit": "K-18",
-    "price": "",
+    "price": "44,90 €",
     "lineup": [
       {
         "id": "band-1792492629345",
@@ -1192,7 +1192,8 @@
         "artist": "Rabbit Cult",
         "stageTime": ""
       }
-    ]
+    ],
+    "price": "59€ - 79€"
   },
   {
     "id": "le-helsinkiagptzdjfga",
@@ -1212,7 +1213,8 @@
         "artist": "Tarja Turunen",
         "stageTime": ""
       }
-    ]
+    ],
+    "price": "31-49 €"
   },
   {
     "id": "le-helsinkiagqvqgayey",
@@ -1226,8 +1228,8 @@
     "description": "Kolmatta kertaa järjestettävä Toxic Fest laajenee kaksipäiväiseksi festivaaliksi, kun tapahtuma valtaa Lepakkomiehen ensi maaliskuussa.\n\nFestivaali kokoaa yhteen suomalaisen death metalin, grindcoren ja muun äärimmäisemmän metallin kiinnostavimpia nimiä sekä kansainvälisiä vieraita.\n\nVuoden 2027 festivaalin ulkomaisena päävierailijana nähdään ruotsalainen grindcore-legenda The Arson Project, joka palaa Suomeen peräti 16 vuoden tauon jälkeen. Yhtye esiintyi Suomessa viimeksi Tuska-festivaalilla vuonna 2010.\n\nKotimaisesta kattauksesta mukana ovat viime vuosina ahkerasti Suomen festivaalilavoja kiertänyt Cumbeast sekä Unknown Subject, Sonic Poison, Refusal, Putrid Defecation, Grave Hex, Frigid Winter ja Deathfuckingwound.\n\nLepakkomies\n\n12.-13.3.2027\n\nLiput 36 € 2 pv, 20 € 1 pv, K-18",
     "ticketUrl": "https://www.facebook.com/events/4447868932206338",
     "image": "https://api.hel.fi/linkedevents/media/images/Toxic_Fest_2027_IG.jpg",
-    "price": "36 € 2 pv, 20 € 1 pv",
-    "ageLimit": "18",
+    "price": "20 - 36 €",
+    "ageLimit": "K-18",
     "lineup": [
       {
         "id": "band-1792565715771",
@@ -1486,7 +1488,7 @@
     "price": "10 €",
     "ticketUrl": "https://www.elektrikproducts.com/club-underground",
     "image": "",
-    "ageLimit": ""
+    "ageLimit": "K-18"
   },
   {
     "id": "manual-1792831692466",
@@ -2278,7 +2280,7 @@
     "price": "20 €",
     "ticketUrl": "https://www.tiketti.fi/dawn-of-solace-on-the-rocks-helsinki-lippuja/121971",
     "image": "",
-    "ageLimit": "",
+    "ageLimit": "K-18",
     "addedDate": "2026-11-09T21:06:25.214Z"
   },
   {
@@ -2619,7 +2621,7 @@
     "description": "",
     "ticketUrl": "https://www.tiketti.fi/tapahtuma/122132",
     "image": "https://www.rocks.fi/wp-content/uploads/2026/11/otr-tiketti-768x470-reflexion-435x326.jpg",
-    "ageLimit": "",
+    "ageLimit": "K-18",
     "price": "22 €",
     "lineup": [
       {
@@ -2710,7 +2712,7 @@
     "description": "",
     "ticketUrl": "https://www.lepis.fi/tapahtumat/toxic-club-vol-100-kryptareflat-refusal-kantamus-surya/",
     "image": "https://www.lepis.fi/wp-content/uploads/2026/10/851800489-1443785074634354-6206806510319545835-n-435x326.jpg",
-    "ageLimit": "",
+    "ageLimit": "K-18",
     "price": "10 €",
     "lineup": [
       {
@@ -2747,7 +2749,7 @@
     "description": "",
     "ticketUrl": "https://www.lepis.fi/tapahtumat/piritori-debauchery-hoc-est-bellum-aamutahti-hautaveri-earthly-form/",
     "image": "https://www.lepis.fi/wp-content/uploads/2026/11/1000013149-435x326.jpg",
-    "ageLimit": "",
+    "ageLimit": "K-18",
     "price": "10 €",
     "lineup": [
       {
@@ -2828,7 +2830,7 @@
     "description": "",
     "ticketUrl": "https://www.tiketti.fi/tapahtuma/121975",
     "image": "https://www.rocks.fi/wp-content/uploads/2026/11/otr-tiketti-768x470-plusminuszero-435x326.jpg",
-    "ageLimit": "",
+    "ageLimit": "K-18",
     "price": "13 €",
     "lineup": [
       {
@@ -2877,7 +2879,7 @@
     "description": "",
     "ticketUrl": "https://www.tiketti.fi/tapahtuma/121098",
     "image": "https://www.rocks.fi/wp-content/uploads/2026/09/otr-tiketti-768x470-shirazlane-435x326.jpg",
-    "ageLimit": "",
+    "ageLimit": "K-18",
     "price": "25 €",
     "lineup": [
       {
@@ -2980,7 +2982,7 @@
     "description": "",
     "ticketUrl": "https://www.lepis.fi/tapahtumat/nordic-metal-exchange-prestige-sgt-slime-torp-bloodblind/",
     "image": "https://www.lepis.fi/wp-content/uploads/2026/11/nme-facebook-cover-11-435x326.jpg",
-    "ageLimit": "",
+    "ageLimit": "K-18",
     "price": "12 €",
     "lineup": [
       {
@@ -3045,7 +3047,7 @@
     "ticketUrl": "https://www.lepis.fi/tapahtumat/toxic-fest-2027-2/",
     "image": "https://www.lepis.fi/wp-content/uploads/2026/09/821699052-1421187286894133-5723802363402292516-n-435x326.jpg",
     "ageLimit": "",
-    "price": "36 €",
+    "price": "20 - 36 €",
     "lineup": [],
     "addedDate": "2026-11-15T18:59:57.349Z"
   },
