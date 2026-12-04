@@ -1,80 +1,6 @@
 {
   "events": [
     {
-      "id": "on-the-rocks-20261203-aeonian-sorrow-fin-gre-as-the-sun-falls-ha",
-      "title": "AEONIAN SORROW (FIN/GRE), AS THE SUN FALLS, HALLS OF OBLIVION (GER)",
-      "venue": {
-        "name": "On The Rocks",
-        "address": "Mikonkatu 15, Helsinki"
-      },
-      "date": "2026-12-03T17:00:00.000Z",
-      "description": "",
-      "ticketUrl": "https://www.tiketti.fi/tapahtuma/122043",
-      "image": "https://www.rocks.fi/wp-content/uploads/2026/11/0312-helsinki-tiketti-435x326.png",
-      "ageLimit": "",
-      "price": "15 €",
-      "lineup": [
-        {
-          "id": "band-50fbc61c",
-          "artist": "Aeonian Sorrow",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/63/24/ea6324f5-3a72-29dd-643f-18d0f3c2656e/mzaf_12302396850975663202.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/the-endless-fall-of-grief/1490696002?i=1490696003&uo=4"
-        },
-        {
-          "id": "band-2a7af7e9",
-          "artist": "As The Sun Falls",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fb/49/a7/fb49a79d-a51b-3b7d-3dbf-0db6647c6927/mzaf_14152626960628384660.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/among-the-stars/1727569784?i=1727569997&uo=4"
-        },
-        {
-          "id": "band-86033112",
-          "artist": "Halls Of Oblivion",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d9/91/b2/d991b279-1311-bedb-e207-c64263af9f24/mzaf_7777683894799726377.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/last-glance-of-the-sun-feat-timo-fielker/1462753239?i=1462753247&uo=4"
-        }
-      ],
-      "addedDate": "2026-11-15T16:41:55.472Z"
-    },
-    {
-      "id": "bandsintown-109000474",
-      "title": "Lavina",
-      "venue": {
-        "name": "Kuudes Linja",
-        "address": "Hämeentie 13 B, Helsinki"
-      },
-      "date": "2026-12-03T17:30:00.000Z",
-      "description": "",
-      "ticketUrl": "https://gotobeat.com/gig/lavina-live-in-helsinki-Jp/",
-      "image": "https://media.bandsintown.com/200x200/26379775.webp",
-      "ageLimit": "",
-      "price": "",
-      "lineup": [
-        {
-          "id": "band-1001f95c",
-          "artist": "Lavina",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/c0/96/e9c09616-6aa6-2f8c-2a82-e48b0c06d3c8/mzaf_289031504186257549.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/kraj-mene/1874309855?i=1874310098&uo=4"
-        },
-        {
-          "id": "band-1794776227393",
-          "artist": "Numento",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/25/a7/2625a7d0-a6ba-ccf5-13fc-8e5cd31eb437/mzaf_17373961729068983503.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/equinox/1747703941?i=1747703946&uo=4"
-        }
-      ],
-      "addedDate": "2026-11-15T16:41:55.472Z"
-    },
-    {
       "id": "kuudeslinja-2026-12-04-1800-vacuous-uk-dome-runner-throat-sisar",
       "title": "Vacuous (UK) + Dome Runner + Throat + Sisar",
       "venue": {
@@ -109,7 +35,7 @@
           "artist": "Throat",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-c8656ede",
@@ -157,7 +83,7 @@
           "artist": "Bite Down",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ]
     },
@@ -183,7 +109,7 @@
           "artist": "Rylos",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792831469004",
@@ -307,21 +233,21 @@
           "artist": "Forever Failures",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1a4c3ec9",
           "artist": "Diablerie",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-e8235205",
           "artist": "Disgrave",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ],
       "addedDate": "2026-11-15T18:59:57.349Z"
@@ -340,7 +266,7 @@
           "artist": "Kotiteollisuus",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ],
       "description": "Kotiteollisuus on koko uransa ajan keikkaillut ahkerasti muun muassa festareilla ja kiertueilla. Jouni Hynynen summaa: ”Keikkailussa on parasta se, että silloin ollaan aidossa kontaktissa faneihin. Keikoista saa valtavasti virtaa, vaikka meidän energiatasolla sitä haihtuu samalla myös hikenä ja pieruina taivaan tuuliin. Mutta tietääpähän ainakin tehneensä jotain, kun valumme keikkojen jälkeen takahuoneeseen puuskuttamaan ja puristamaan hikeä läpimäristä paidoistamme. Mutta kontakti yleisöön, se on tärkeintä ja antavinta”",
@@ -369,14 +295,14 @@
           "artist": "Kryptareflat",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-ee2326c1",
           "artist": "Refusal",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-e29f285c",
@@ -391,7 +317,7 @@
           "artist": "Surya",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ],
       "addedDate": "2026-11-15T18:59:57.349Z"
@@ -431,7 +357,7 @@
           "artist": "Animora",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ],
       "addedDate": "2026-11-15T18:59:57.349Z"
@@ -553,7 +479,7 @@
           "artist": "Arcranius",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ]
     },
@@ -624,7 +550,7 @@
           "artist": "Aamutähti",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-a0e1d3bd",
@@ -664,14 +590,14 @@
           "artist": "Kill With Cover plays Manowar",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1794777555023",
           "artist": "BoneButton plays Iron Maiden",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ],
       "addedDate": "2026-11-15T18:59:57.349Z",
@@ -691,14 +617,14 @@
           "artist": "Iron Wings",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792832406041",
           "artist": "Barrel",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792832413261",
@@ -758,14 +684,14 @@
           "artist": "The Ocean",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792480928913",
           "artist": "Psychonaut",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792480931463",
@@ -903,7 +829,7 @@
           "artist": "Vanaheim",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792492672657",
@@ -1081,7 +1007,7 @@
           "artist": "Venunum Dei",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ]
     },
@@ -1104,7 +1030,7 @@
           "artist": "BISA",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792492881035",
@@ -1192,7 +1118,7 @@
           "artist": "Azatoth",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792492916269",
@@ -1215,7 +1141,7 @@
           "artist": "Impurity",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ]
     },
@@ -1246,7 +1172,7 @@
           "artist": "Sunniva",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792498981216",
@@ -1358,7 +1284,7 @@
           "artist": "Unkind",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792499086142",
@@ -1403,7 +1329,7 @@
           "artist": "Prestige",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-e64af509",
@@ -1418,7 +1344,7 @@
           "artist": "Torp",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-3a6b2f44",
@@ -1450,7 +1376,7 @@
           "artist": "Whispered",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1794778847545",
@@ -1506,14 +1432,14 @@
           "artist": "Rare Maiden",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-fd11b9f5",
           "artist": "Superunknowns",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ],
       "addedDate": "2026-11-15T18:59:57.349Z"
@@ -1537,7 +1463,7 @@
           "artist": "Sara",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ]
     },
@@ -1560,7 +1486,7 @@
           "artist": "Azgaroth",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792499202565",
@@ -1832,8 +1758,9 @@
           "id": "band-1792499452836",
           "artist": "Ten56",
           "stageTime": "",
-          "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/9a/97/789a9728-9ca1-67e5-7287-867725567eb4/mzaf_18018170568804986305.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-04",
+          "appleMusicUrl": "https://music.apple.com/us/album/snapped-neck/1822526657?i=1822526944&uo=4"
         },
         {
           "id": "band-1792499460534",
@@ -1848,7 +1775,7 @@
           "artist": "Face Yourself",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ]
     },
@@ -1887,7 +1814,7 @@
           "artist": "elijah",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         }
       ]
     },
@@ -2015,14 +1942,15 @@
           "artist": "Uncle Acid and The Deadbeats",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792565473634",
           "artist": "Conan",
           "stageTime": "",
-          "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/f3/9e/1cf39e65-e00b-1343-7f77-3561b9e61b60/mzaf_16104614129371650997.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-04",
+          "appleMusicUrl": "https://music.apple.com/us/album/teil-10-folge-5-natohk-der-verschleierte/6796847961?i=6796848405&uo=4"
         },
         {
           "id": "band-1792565477331",
@@ -2280,14 +2208,14 @@
           "artist": "Brujeria",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792565642925",
           "artist": "Criminal",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792565648926",
@@ -2373,7 +2301,7 @@
           "artist": "Refusal",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1792565745658",
@@ -2965,7 +2893,7 @@
           "artist": "Unkind",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1794259344080",
@@ -3027,7 +2955,7 @@
           "artist": "Sunniva",
           "stageTime": "",
           "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewCheckedAt": "2026-12-04"
         },
         {
           "id": "band-1794259394107",
@@ -3274,8 +3202,9 @@
           "id": "band-1794220970151",
           "artist": "Conan",
           "stageTime": "",
-          "previewUrl": null,
-          "previewCheckedAt": "2026-11-20"
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/f3/9e/1cf39e65-e00b-1343-7f77-3561b9e61b60/mzaf_16104614129371650997.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-04",
+          "appleMusicUrl": "https://music.apple.com/us/album/teil-10-folge-5-natohk-der-verschleierte/6796847961?i=6796848405&uo=4"
         },
         {
           "id": "band-1794220975846",
