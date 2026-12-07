@@ -249,27 +249,6 @@
     ]
   },
   {
-    "id": "manual-1791713645372",
-    "title": "Stam1na",
-    "date": "2026-12-05T11:14:00.000Z",
-    "venue": {
-      "name": "Espoon kulttuurikeskus",
-      "address": ""
-    },
-    "description": "Kotimaisen metallin kulmakivi Stam1na juhlistaa 30-vuotista uraansa syksyllä ja alkutalvella Dirty Years 2026 -kiertueella.\n\nTuoreeltaan 11. studioalbuminsa Apnean julkaissut Stam1na palaa juhlakiertueellaan myös kymmenen vuoden taakse. Vuonna 2016 ilmestynyt Elokuutio on yksi yhtyeen rakastetuimmista albumeista, ja sen materiaali nousee merkittävään rooliin syksyn konserteissa. Luvassa on lisäksi harvemmin kuultuja kappaleita koko uran varrelta sekä yllätyksiä pitkäaikaisille faneille.\n\n\"Likaiset asfalttisoturit palaavat tien päälle! Syksyn pukukoodi on oranssi ja musta. Jyräämme tällä rundilla bändin kolmekymppisten lisäksi vuoden 2016 Elokuutio-albumin tahtiin. Tulemme soittamaan keikoilla erittäin harvinaista materiaalia, plus jopa cover-matskua. Itse odotan erityisellä innolla Lemin avauskeikkaa... Sieltähän tämä kaikki mielipuolisuus sai alkunsa.”",
-    "price": "35 €",
-    "ticketUrl": "https://www.lippu.fi/artist/stam1na/stam1na-dirty-years-2026-kiertue-4226888/?cityname=Espoo",
-    "image": "",
-    "ageLimit": "",
-    "lineup": [
-      {
-        "id": "band-1792480498414",
-        "artist": "Stam1na",
-        "stageTime": ""
-      }
-    ]
-  },
-  {
     "id": "manual-1791713945920",
     "title": "Timo Kotipelto & Robustik",
     "date": "2027-01-22T17:00:00.000Z",
@@ -282,37 +261,6 @@
     "ticketUrl": "https://www.lippu.fi/artist/timo-kotipelto/timo-kotipelto-robustik-4199362/?cityname=Espoo",
     "image": "",
     "ageLimit": ""
-  },
-  {
-    "id": "manual-1791723211860",
-    "title": "Allt (SWE), Avralize (GER), Bite Down (SWE)",
-    "date": "2026-12-04T18:00:00.000Z",
-    "venue": {
-      "name": "On The Rocks",
-      "address": "Mikonkatu 15, Helsinki"
-    },
-    "description": "Vuonna 2020 Ruotsin Karlskogassa perustettu, tyylikästä progressiivista metalcorea runnova Allt saapuu Helsingin On The Rocksiin 4. joulukuuta. Tuskassakin tulevana kesänä esiintyvä Allt yhdistelee matalavireisiä riffejä, vaeltavia melodioita ja orkestraalisia sovituksia luoden tunnistettavan, tumman ja tunnepitoisen soundin. Yhtyeen jäsenet jakavat rakkauden luontoon ja elokuvataiteeseen, ja se on vahvasti läsnä myös Alltin musiikissa. Monet kappaleet ja sanoitukset ovatkin saaneet inspiraationsa kirjallisuudesta tai elokuvista. Menneiden muistojen, kokemusten tai kuvien pukeminen musiikiksi on yksi bändin tärkeimmistä inspiraation lähteistä.\n\nErikoisvieraina keikalla nähdään saksalaiset metalcore-lähettiläät Avralize sekä ruotsalainen Bite Down.",
-    "price": "Sold out",
-    "ticketUrl": "https://www.tiketti.fi/allt-swe-avralize-ger-bite-down-swe-on-the-rocks-helsinki-lippuja/116078",
-    "image": "",
-    "ageLimit": "K-18",
-    "lineup": [
-      {
-        "id": "band-1792480481015",
-        "artist": "Allt",
-        "stageTime": ""
-      },
-      {
-        "id": "band-1792480485020",
-        "artist": "Avralize",
-        "stageTime": ""
-      },
-      {
-        "id": "band-1792480489048",
-        "artist": "Bite Down",
-        "stageTime": ""
-      }
-    ]
   },
   {
     "id": "manual-1791723390048",
@@ -1165,37 +1113,6 @@
     ]
   },
   {
-    "id": "le-helsinkiagpucpka7y",
-    "title": "Beast in Black",
-    "venue": {
-      "name": "Helsingin jäähalli",
-      "address": "Nordenskiöldinkatu 11-13, Helsinki"
-    },
-    "date": "2026-12-05T16:00:00Z",
-    "endTime": "2026-12-05T21:59:00Z",
-    "description": "Beast in Black - Return of the Beast + The 69 Eyes, Rabbit Cult\n\nKotimaisen metallimusiikin kansainvälisiin kärkinimiin lukeutuva Beast In Black tekee näyttävän paluun Helsingin jäähallin lavalle.\n\nJäähallissa nähdään Beast In Blackin vuoden 2026 ainoa keikka pääkaupunkiseudulla, ja lavalle nousevat myös goottirock-legenda The 69 Eyes sekä kovassa nousussa oleva Rabbit Cult. \n\n Return Of The Beast -nimeä kantava heavy metal -spektaakkeli avaa uuden luvun parhaillaan uutta albumia valmistelevan yhtyeen tarinassa. \n\nBeast In Black on noussut vajaassa kymmenessä vuodessa kotimaisesta lupauksesta kansainvälisesti menestyneeksi yhtyeeksi, joka on rakentanut vahvan live-maineensa laajoilla kiertueilla muun muassa Nightwishin ja Helloweenin kaltaisten areenaluokan nimien kiertuekaverina. \n\n Yhtye palkittiin Vuoden Metalli -Emmalla vuonna 2022, ja se lukeutuu nykyisin Suomen merkittävimpiin musiikkivientimenestyksiin. \n\n Beast In Blackin kaksi ensimmäistä albumia, Berserker ja From Hell With Love, ovat molemmat myyneet platinaa, ja viimeisin albumi Dark Connection lähestyy samaa tasoa. \n\n Helsingin jäähalli\n\n 5.12.2026\n\n 18.00, kesto avoin\n\n Liput alk. 59€ Lippupisteestä",
-    "ticketUrl": "https://www.lippu.fi/artist/beast-in-black/",
-    "image": "https://api.hel.fi/linkedevents/media/images/BIB_chains.jpg",
-    "lineup": [
-      {
-        "id": "band-1792480520026",
-        "artist": "Beast in Black",
-        "stageTime": ""
-      },
-      {
-        "id": "band-1792480532528",
-        "artist": "The 69 Eyes",
-        "stageTime": ""
-      },
-      {
-        "id": "band-1792480537120",
-        "artist": "Rabbit Cult",
-        "stageTime": ""
-      }
-    ],
-    "price": "59€ - 79€"
-  },
-  {
     "id": "le-helsinkiagptzdjfga",
     "title": "Tarja Turunen",
     "venue": {
@@ -1458,58 +1375,6 @@
     "ticketUrl": "https://www.lippu.fi/event/kanonenfieber-kriegstage-2027-tour-helsingin-kulttuuritalo-21965323/",
     "image": "",
     "ageLimit": ""
-  },
-  {
-    "id": "manual-1792831342432",
-    "title": "Dreadsight + Rylos + Nuutti Hannula Radianssi",
-    "date": "2026-12-04T18:00:00.000Z",
-    "venue": {
-      "name": "Club Underground",
-      "address": "Muusantori 5, Helsinki"
-    },
-    "lineup": [
-      {
-        "id": "band-1792831457833",
-        "artist": "Dreadsight",
-        "stageTime": ""
-      },
-      {
-        "id": "band-1792831463511",
-        "artist": "Rylos",
-        "stageTime": ""
-      },
-      {
-        "id": "band-1792831469004",
-        "artist": "Nuutti Hannula Radianssi",
-        "stageTime": ""
-      }
-    ],
-    "description": "",
-    "price": "10 €",
-    "ticketUrl": "https://www.elektrikproducts.com/club-underground",
-    "image": "",
-    "ageLimit": "K-18"
-  },
-  {
-    "id": "manual-1792831692466",
-    "title": "Stråle",
-    "date": "2026-12-04T20:00:00.000Z",
-    "venue": {
-      "name": "Ravintola West Side Story",
-      "address": "Kivivuorentie 4, Vantaa"
-    },
-    "lineup": [
-      {
-        "id": "band-1792831804302",
-        "artist": "Stråle",
-        "stageTime": ""
-      }
-    ],
-    "description": "",
-    "price": "Free enrty",
-    "ticketUrl": "",
-    "image": "",
-    "ageLimit": "K-18"
   },
   {
     "id": "manual-1792832392765",
@@ -1996,28 +1861,6 @@
     "addedDate": "2026-11-06T22:52:47.610Z"
   },
   {
-    "id": "manual-1794006701367",
-    "title": "Uli Jon Roth (GER) - Virgin Killer 50th Anniversary Tour",
-    "date": "2026-12-06T17:00:00.000Z",
-    "venue": {
-      "name": "On The Rocks",
-      "address": ""
-    },
-    "lineup": [
-      {
-        "id": "band-1794006746722",
-        "artist": "Uli Jon Roth",
-        "stageTime": ""
-      }
-    ],
-    "description": "Kitaristilegenda ja rock-visionääri Uli Jon Roth esiintyy On The Rocksissa itsenäisyyspäivänä!\n\nOmaleimaisesta soittotyylistään sekä innovatiivisista kitarasoundeistaan tunnettu Uli Jon Roth juhlistaa vuonna 2026 Scorpionsin legendaarisen “Virgin Killer” -albumin 50-vuotista taivalta. Vuosina 1974–1978 Scorpionsin soolokitaristina toiminut saksalainen oli mukana luomassa sellaisia ​​klassikkoalbumeita kuin “Fly To The Rainbow”, “In Trance” sekä tietenkin maailmanlaajuisesti kultaa myynyt Virgin Killer. Hänen virtuoosimaiset soolonsa ja melodiakulkunsa tekivät hänestä paitsi uusklassisen rockin uranuurtajan, myös yhden aikansa vaikutusvaltaisimmista kitaristeista, joka inspiroi soittajasukupolvia ympäri maailmaa.\n\nVirgin Killer -50-vuotisjuhlakiertueella albumi esitetään ensimmäistä ja viimeistä kertaa kokonaisuudessaan – kyseessä on ainutlaatuinen tapahtuma, jota ei ole aiemmin nähty eikä tulla enää koskaan näkemään. Skandinavian halki kulkeva kiertue lupaa unohtumattomia hetkiä, jotka täyttyvät voimakkaista kitarariffeistä, tunteikkaista melodioista ja spontaaneista improvisaatioista – eli sellaisista inspiroituneista esityksistä, joihin vain Rothin tasoinen artisti kykenee.\n\nUli Jon Roth esittelee keikoilla myös ajankohtaista ohjelmistoaan ja avaa illan taiteellisesti kunnianhimoisella “Pictures Of Destiny” -kokonaisuudellaan. Luvassa on siis ilta täynnä historiaa, intohimoa ja vertaansa vailla olevaa musiikkia!",
-    "price": "37,50 €",
-    "ticketUrl": "https://www.tiketti.fi/uli-jon-roth-ger-on-the-rocks-helsinki-tickets/120881",
-    "image": "",
-    "ageLimit": "K-18",
-    "addedDate": "2026-11-06T23:11:41.367Z"
-  },
-  {
     "id": "manual-1794219452918",
     "title": "Hellsinki Metal Festival 2027",
     "date": "2027-08-06T10:00:00.000Z",
@@ -2427,28 +2270,6 @@
     "addedDate": "2026-11-09T21:17:26.762Z"
   },
   {
-    "id": "manual-1794260100150",
-    "title": "Kotiteollisuus",
-    "date": "2026-12-05T18:00:00.000Z",
-    "venue": {
-      "name": "On The Rocks",
-      "address": ""
-    },
-    "lineup": [
-      {
-        "id": "band-1794260112136",
-        "artist": "Kotiteollisuus",
-        "stageTime": ""
-      }
-    ],
-    "description": "Kotiteollisuus on koko uransa ajan keikkaillut ahkerasti muun muassa festareilla ja kiertueilla. Jouni Hynynen summaa: ”Keikkailussa on parasta se, että silloin ollaan aidossa kontaktissa faneihin. Keikoista saa valtavasti virtaa, vaikka meidän energiatasolla sitä haihtuu samalla myös hikenä ja pieruina taivaan tuuliin. Mutta tietääpähän ainakin tehneensä jotain, kun valumme keikkojen jälkeen takahuoneeseen puuskuttamaan ja puristamaan hikeä läpimäristä paidoistamme. Mutta kontakti yleisöön, se on tärkeintä ja antavinta”",
-    "price": "37 €",
-    "ticketUrl": "https://www.tiketti.fi/kotiteollisuus-on-the-rocks-helsinki-lippuja/121251",
-    "image": "",
-    "ageLimit": "K-18",
-    "addedDate": "2026-11-09T21:35:00.150Z"
-  },
-  {
     "id": "manual-1794393326306",
     "title": "Spirit Possession (USA)",
     "date": "2027-04-14T16:00:00.000Z",
@@ -2469,102 +2290,6 @@
     "image": "",
     "ageLimit": "K-18",
     "addedDate": "2026-11-11T10:35:26.306Z"
-  },
-  {
-    "id": "on-the-rocks-20261203-aeonian-sorrow-fin-gre-as-the-sun-falls-ha",
-    "title": "AEONIAN SORROW (FIN/GRE), AS THE SUN FALLS, HALLS OF OBLIVION (GER)",
-    "venue": {
-      "name": "On The Rocks",
-      "address": "Mikonkatu 15, Helsinki"
-    },
-    "date": "2026-12-03T17:00:00.000Z",
-    "description": "",
-    "ticketUrl": "https://www.tiketti.fi/tapahtuma/122043",
-    "image": "https://www.rocks.fi/wp-content/uploads/2026/11/0312-helsinki-tiketti-435x326.png",
-    "ageLimit": "",
-    "price": "15 €",
-    "lineup": [
-      {
-        "id": "band-50fbc61c",
-        "artist": "Aeonian Sorrow",
-        "stageTime": ""
-      },
-      {
-        "id": "band-2a7af7e9",
-        "artist": "As The Sun Falls",
-        "stageTime": ""
-      },
-      {
-        "id": "band-86033112",
-        "artist": "Halls Of Oblivion",
-        "stageTime": ""
-      }
-    ],
-    "addedDate": "2026-11-15T16:41:55.472Z"
-  },
-  {
-    "id": "bandsintown-109000474",
-    "title": "Lavina",
-    "venue": {
-      "name": "Kuudes Linja",
-      "address": "Hämeentie 13 B, Helsinki"
-    },
-    "date": "2026-12-03T17:30:00.000Z",
-    "description": "",
-    "ticketUrl": "https://gotobeat.com/gig/lavina-live-in-helsinki-Jp/",
-    "image": "https://media.bandsintown.com/200x200/26379775.webp",
-    "ageLimit": "",
-    "price": "",
-    "lineup": [
-      {
-        "id": "band-1001f95c",
-        "artist": "Lavina",
-        "stageTime": ""
-      },
-      {
-        "id": "band-1794776227393",
-        "artist": "Numento",
-        "stageTime": ""
-      }
-    ],
-    "addedDate": "2026-11-15T16:41:55.472Z"
-  },
-  {
-    "id": "kuudeslinja-2026-12-04-1800-vacuous-uk-dome-runner-throat-sisar",
-    "title": "Vacuous (UK) + Dome Runner + Throat + Sisar",
-    "venue": {
-      "name": "Kuudes Linja",
-      "address": "Hämeentie 13 B, Helsinki"
-    },
-    "date": "2026-12-04T16:00:00.000Z",
-    "description": "",
-    "ticketUrl": "https://www.tiketti.fi/vacuous-uk-dome-runner-throat-sisar-kuudes-linja-helsinki-lippuja/121140",
-    "image": "",
-    "ageLimit": "K-18",
-    "price": "20 €",
-    "lineup": [
-      {
-        "id": "band-3de1702f",
-        "artist": "Vacuous",
-        "stageTime": ""
-      },
-      {
-        "id": "band-bfb035c1",
-        "artist": "Dome Runner",
-        "stageTime": ""
-      },
-      {
-        "id": "band-2ec6e1f3",
-        "artist": "Throat",
-        "stageTime": ""
-      },
-      {
-        "id": "band-c8656ede",
-        "artist": "Sisar",
-        "stageTime": ""
-      }
-    ],
-    "addedDate": "2026-11-15T16:41:55.472Z"
   },
   {
     "id": "bandsintown-109141743",
@@ -2637,107 +2362,6 @@
       {
         "id": "band-e92e0da3",
         "artist": "Melankolia",
-        "stageTime": ""
-      }
-    ],
-    "addedDate": "2026-11-15T18:59:57.349Z"
-  },
-  {
-    "id": "bandsintown-108957725",
-    "title": "Varjo Konsertti",
-    "venue": {
-      "name": "Skenesali",
-      "address": "Jönsaksentie 6, Vantaa"
-    },
-    "date": "2026-12-05T18:00:00.000Z",
-    "description": "Tulevaisuus kasvaa varjoissa\nJärjestyksessään toinen Varjo Konsertti on vaihtoehtoisen monitaiteen ilta, jossa esiintyvät raskaan musiikin rihmastovaikuttajat Unredeemer ja Agarwaen. Illan lämmittää Animora elokuvallisen dystooppisilla äänimaisemillaan.\n\nVarjo Konsertti tuo näkyväksi Shadow Room ry:n jäsenten toimintaa ja yhteistyöprojekteja.\n\nUnredeemer\n\nVuonna 2019 perustettu Unredeemer yhdistää death- ja groove-metallin raskaat rytmit synkkiin melodioihin ja blackened thrash -vaikutteisiin. Yhtyeen musiikissa lunastuksen ja armon käsitteet kääntyvät päälaelleen: jokainen kantaa itse vastuun elämästään ja teoistaan. Näyttävästä lavaesiintymisestään tunnettu yhtye on jakanut lavan Euroopassa muun muassa Heaven Shall Burnin, Destructionin ja Cryptopsyn kanssa.\n\nReject redemption. Unredeem yourself.\n\nAgarwaen\n\nAgarwaen on suomalainen avantgarde extreme metal -yhtye, joka on keikkaillut laajasti Suomessa, kiertänyt Eurooppaa ja esiintynyt Tuskassa vuonna 2024. Kesällä 2026 yhtye julkaisi kolmannen albuminsa The Murder Trend italialaisen Over the Border Recordsin kautta.\n\nAgarwaen tarjoaa villejä ja sekopäisiä äänimaisemia tarttuvien riffien ja huikeiden tunnelmien kera. Teatraaliset keikat ovat kuin kohtauksia mielisairaalaan sijoittuvasta kauhuelokuvasta! Bändi on outo kummajainen, joka sekoittaa kaikenlaisia metallityylejä yhdeksi raivokkaaksi ja hulluksi kokonaisuudeksi.\n\nAnimora\n\nAnimora rakentaa kuulokuvia klassisista techno-elementeistä, vierailee pimeissä ambient-maailmoissa ja palaa dystooppisen trancen pariin. Synkkyys ja toiveikkuus kulkevat äänimaisemissa rinnakkain, ja kuulija saa itse päättää, kumman hän päästää pintaan.\n\nSuomessa tuotettu yhdeksän kappaleen albumi vie kuulijan elokuvalliselle matkalle pimeyden ja valon välimaastoon. Albumi julkaistiin 4.9.2026, ja sen voi kuunnella kokonaisuudessaan SoundCloudissa.",
-    "ticketUrl": "https://www.tiketti.fi/unredeemer-agarwaen-animora-skenesali-vantaa-lippuja/122441",
-    "image": "https://media.bandsintown.com/200x200/23483247.webp",
-    "ageLimit": "K-18",
-    "price": "15 €",
-    "lineup": [
-      {
-        "id": "band-a89e2f6d",
-        "artist": "Unredeemer",
-        "stageTime": ""
-      },
-      {
-        "id": "band-1794776805480",
-        "artist": "Agarwaen",
-        "stageTime": ""
-      },
-      {
-        "id": "band-1794776825749",
-        "artist": "Animora",
-        "stageTime": ""
-      }
-    ],
-    "addedDate": "2026-11-15T18:59:57.349Z"
-  },
-  {
-    "id": "vernissa-20261205-december-doom-diablerie-disgrave-forever-failu",
-    "title": "December Doom: Forever Failures plays Paradise Lost 91-95, Diablerie, Disgrave",
-    "venue": {
-      "name": "Kulttuuritehdas Vernissa",
-      "address": "Tikkurilantie 36, Vantaa"
-    },
-    "date": "2026-12-05T17:30:00.000Z",
-    "description": "FOREVER FAILURES (plays Paradise Lost era ’91-95) takes you back to the 90s with iconic (pun intended!) sound. Their set is based on the classic Paradise Lost albums: Gothic, Shades of God, Icon and Draconian Times. Members are known from bands like Shape of Despair Official, Hanging Garden, Counting Hours and The Chant.\n\nDIABLERIE\n\nThe industrial death metal juggernaut Diablerie has just released ”Alternate”, the long-awaited second chapter of ”The Catalyst” trilogy. Diablerie will blast out live versions of selected tracks, tearing through a soundscape that fuses aggressive thrash with the textures of modern electronic music, all delivered at an approriate bpm.\n\nDISGRAVE, the death ’n’ roll outfit from Helsinki, offers you legendary HM-2 sound with punk attitude and nihilistic approach. The members have long history in Finnish underground scene, having played in bands like RUKOUS, WINTERWOLF, DEATHCHAIN and GHOST OF NEW YORK.\n\nIf you are into bands like ENTOMBED and DISFEAR, you’re in for a treat.",
-    "ticketUrl": "https://www.tiketti.fi/december-doom-vernissa-vantaa-tickets/122016",
-    "image": "",
-    "ageLimit": "K-18",
-    "price": "15 €",
-    "lineup": [
-      {
-        "id": "band-864fd252",
-        "artist": "Forever Failures",
-        "stageTime": ""
-      },
-      {
-        "id": "band-1a4c3ec9",
-        "artist": "Diablerie",
-        "stageTime": ""
-      },
-      {
-        "id": "band-e8235205",
-        "artist": "Disgrave",
-        "stageTime": ""
-      }
-    ],
-    "addedDate": "2026-11-15T18:59:57.349Z"
-  },
-  {
-    "id": "lepakkomies-toxic-club-vol-100-kryptareflat-refusal-kantamus-surya",
-    "title": "TOXIC CLUB VOL. 100: Kryptareflat + Refusal + Kantamus + Surya",
-    "venue": {
-      "name": "Lepakkomies",
-      "address": "Helsinginkatu 1, Helsinki"
-    },
-    "date": "2026-12-05T18:00:00.000Z",
-    "description": "",
-    "ticketUrl": "https://www.lepis.fi/tapahtumat/toxic-club-vol-100-kryptareflat-refusal-kantamus-surya/",
-    "image": "https://www.lepis.fi/wp-content/uploads/2026/10/851800489-1443785074634354-6206806510319545835-n-435x326.jpg",
-    "ageLimit": "K-18",
-    "price": "10 €",
-    "lineup": [
-      {
-        "id": "band-ce6b83cf",
-        "artist": "Kryptareflat",
-        "stageTime": ""
-      },
-      {
-        "id": "band-ee2326c1",
-        "artist": "Refusal",
-        "stageTime": ""
-      },
-      {
-        "id": "band-e29f285c",
-        "artist": "Kantamus",
-        "stageTime": ""
-      },
-      {
-        "id": "band-47e2fabf",
-        "artist": "Surya",
         "stageTime": ""
       }
     ],
