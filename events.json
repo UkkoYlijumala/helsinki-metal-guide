@@ -1950,6 +1950,55 @@
       ]
     },
     {
+      "id": "manual-1796644145394",
+      "title": "MetalKULT: Assemble The Chariots",
+      "date": "2027-03-13T17:00:00.000Z",
+      "venue": {
+        "name": "KULT",
+        "address": ""
+      },
+      "lineup": [
+        {
+          "id": "band-1796644265157",
+          "artist": "Assemble The Chariots",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/9e/dc/bc9edc8e-154c-ef2c-58fa-7d5a4cdeb4a2/mzaf_17047348469428568901.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-07",
+          "appleMusicUrl": "https://music.apple.com/us/album/departure/1746224686?i=1746224852&uo=4"
+        },
+        {
+          "id": "band-1796644278430",
+          "artist": "Enemies Everywhere",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/4c/6c/614c6c8f-77cf-2cbd-2740-afc60cb69a25/mzaf_1746981767054048687.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-07",
+          "appleMusicUrl": "https://music.apple.com/us/album/my-vengeance/6770659244?i=6770659577&uo=4"
+        },
+        {
+          "id": "band-1796644286214",
+          "artist": "Omnivortex",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/90/c1/76/90c17657-7167-ff19-658f-0b11aa4c1155/mzaf_10619559488177570273.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-07",
+          "appleMusicUrl": "https://music.apple.com/us/album/transforming-to-pale-mist/1706119275?i=1706119852&uo=4"
+        },
+        {
+          "id": "band-1796644292070",
+          "artist": "Ashen Sky",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/0b/1c/7e0b1cb7-c20c-e49c-6f64-fddf7de678df/mzaf_3543568773852806604.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-07",
+          "appleMusicUrl": "https://music.apple.com/us/album/burn-my-creation/1895010266?i=6762785340&uo=4"
+        }
+      ],
+      "description": "MetalKULTin tyylisuunnat vaihtelevat extreme metalista deathcoreen ja death metalista metalcoreen. Vaikka kaikki illan esiintyjät kulkevat omia polkujaan, kokonaisuus on myös äärimmäisen linjakas.\n\nAssemble The Chariots vie rankkaa mättöään omalaatuiseen suuntaan. Vuonna 2008 perustettu extreme metal -yhtye värittää soundiaan mahtipontisilla orkestraatioilla ja avaruudellisilla teemoilla.\n\nEnemies Everywhere julkaisi debyyttialbuminsa elokuussa 2026 ja lunasti samalla itseensä kohdistuneet korkeat odotukset. Kansainvälistäkin tunnettuutta nauttiva yhtye on rytmillisesti yllättävä, tarttuva ja sinfoninen.\n\nOmnivortex esittää blackened death metalia raivokkaalla ja armottomalla otteella. Raa'asta blast beat -riffittelystä puhtaisiin, svengaaviin osuuksiin vaihteleva musiikki tarjoaa kuulijalle jatkuvasti uusia ideoita ja koukkuja. Omnivortexilla on kaksi vokalistia, joista toinen on rumpali.\n\nAshen Sky julkaisi toisen albuminsa The Broken Era toukokuussa. Levy on voimakas ja vakaa kokonaisuus aggressiivisuutta, melodisuutta ja melankoliaa. Metalcoresta ponnistava yhtye on nälkäinen ja monipuolinen: räjähtävät riffit, maalailevat melodiat sekä puhtaan ja raa'an laulusoundin dynamiikka tarjoavat ainutlaatuisen kokemuksen.",
+      "price": "29 €",
+      "ticketUrl": "https://www.lippu.fi/artist/metalkult/",
+      "image": "",
+      "ageLimit": "K-18",
+      "addedDate": "2026-12-07T11:49:05.394Z"
+    },
+    {
       "id": "lepakkomies-toxic-fest-2027-2",
       "title": "Toxic Fest 2027",
       "venue": {
