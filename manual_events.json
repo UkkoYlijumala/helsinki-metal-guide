@@ -2877,5 +2877,42 @@
     "image": "",
     "ageLimit": "",
     "addedDate": "2026-12-01T21:23:36.599Z"
+  },
+  {
+    "id": "manual-1796644145394",
+    "title": "MetalKULT: Assemble The Chariots",
+    "date": "2027-03-13T17:00:00.000Z",
+    "venue": {
+      "name": "KULT",
+      "address": ""
+    },
+    "lineup": [
+      {
+        "id": "band-1796644265157",
+        "artist": "Assemble The Chariots",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1796644278430",
+        "artist": "Enemies Everywhere",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1796644286214",
+        "artist": "Omnivortex",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1796644292070",
+        "artist": "Ashen Sky",
+        "stageTime": ""
+      }
+    ],
+    "description": "MetalKULTin tyylisuunnat vaihtelevat extreme metalista deathcoreen ja death metalista metalcoreen. Vaikka kaikki illan esiintyjät kulkevat omia polkujaan, kokonaisuus on myös äärimmäisen linjakas.\n\nAssemble The Chariots vie rankkaa mättöään omalaatuiseen suuntaan. Vuonna 2008 perustettu extreme metal -yhtye värittää soundiaan mahtipontisilla orkestraatioilla ja avaruudellisilla teemoilla.\n\nEnemies Everywhere julkaisi debyyttialbuminsa elokuussa 2026 ja lunasti samalla itseensä kohdistuneet korkeat odotukset. Kansainvälistäkin tunnettuutta nauttiva yhtye on rytmillisesti yllättävä, tarttuva ja sinfoninen.\n\nOmnivortex esittää blackened death metalia raivokkaalla ja armottomalla otteella. Raa'asta blast beat -riffittelystä puhtaisiin, svengaaviin osuuksiin vaihteleva musiikki tarjoaa kuulijalle jatkuvasti uusia ideoita ja koukkuja. Omnivortexilla on kaksi vokalistia, joista toinen on rumpali.\n\nAshen Sky julkaisi toisen albuminsa The Broken Era toukokuussa. Levy on voimakas ja vakaa kokonaisuus aggressiivisuutta, melodisuutta ja melankoliaa. Metalcoresta ponnistava yhtye on nälkäinen ja monipuolinen: räjähtävät riffit, maalailevat melodiat sekä puhtaan ja raa'an laulusoundin dynamiikka tarjoavat ainutlaatuisen kokemuksen.",
+    "price": "29 €",
+    "ticketUrl": "https://www.lippu.fi/artist/metalkult/",
+    "image": "",
+    "ageLimit": "K-18",
+    "addedDate": "2026-12-07T11:49:05.394Z"
   }
 ]
