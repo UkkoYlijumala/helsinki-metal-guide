@@ -1,30 +1,6 @@
 {
   "events": [
     {
-      "id": "manual-1791723390048",
-      "title": "Kausti",
-      "date": "2026-12-08T17:00:00.000Z",
-      "venue": {
-        "name": "On The Rocks",
-        "address": "Mikonkatu 15, Helsinki"
-      },
-      "description": "",
-      "price": "16 €",
-      "ticketUrl": "https://www.tiketti.fi/kausti-on-the-rocks-helsinki-lippuja/121286",
-      "image": "",
-      "ageLimit": "K-18",
-      "lineup": [
-        {
-          "id": "band-1792480585694",
-          "artist": "Kausti",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/52/31/c75231dd-bdd5-5971-6838-ebc6731bcbf2/mzaf_13831000909931408161.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/russian-roulette/1778166163?i=1778166164&uo=4"
-        }
-      ]
-    },
-    {
       "id": "manual-1791723882202",
       "title": "Marianas Rest – The Last Dance: A Night of Remembrance",
       "date": "2026-12-10T17:00:00.000Z",
@@ -2891,6 +2867,37 @@
           "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d1/ab/3e/d1ab3efe-a646-09dd-b989-1858c33034a2/mzaf_4731371086416963387.plus.aac.p.m4a",
           "previewCheckedAt": "2026-11-20",
           "appleMusicUrl": "https://music.apple.com/us/album/life-on-repeat/1676980118?i=1676980375&uo=4"
+        },
+        {
+          "id": "band-1796764586916",
+          "artist": "Brymir",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/12/05/ee120529-3aa3-c2aa-87d1-c609b068b7b5/mzaf_14362628721016319643.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-11-20",
+          "appleMusicUrl": "https://music.apple.com/us/album/sleipnir/6776294462?i=6776294468&uo=4"
+        },
+        {
+          "id": "band-1796764593021",
+          "artist": "Mariana's Rest",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/30/a1/5d30a1a1-50f3-5eed-68fe-2d6f65e4382d/mzaf_6133219768347913038.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-11-20",
+          "appleMusicUrl": "https://music.apple.com/us/album/light-reveals-our-wounds/1659124393?i=1659125262&uo=4"
+        },
+        {
+          "id": "band-1796764605226",
+          "artist": "Krypta",
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-09"
+        },
+        {
+          "id": "band-1796764614343",
+          "artist": "Devenial Verdict",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/73/17/247317e2-4e30-4130-3201-64a9d3708459/mzaf_12554867586175214301.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-09",
+          "appleMusicUrl": "https://music.apple.com/us/album/i-have-become-the-sun/1756750575?i=1756750914&uo=4"
         }
       ]
     },
@@ -2996,6 +3003,53 @@
           "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/9e/e2/6d9ee21d-9fbd-bfd8-e889-70b718e7acd3/mzaf_17332473801887710278.plus.aac.p.m4a",
           "previewCheckedAt": "2026-11-20",
           "appleMusicUrl": "https://music.apple.com/us/album/suffer/6782059455?i=6782059461&uo=4"
+        },
+        {
+          "id": "band-1796764737232",
+          "artist": "Suicidal Tendencies",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/9e/6a/8d9e6a2c-51d3-0624-d75b-4a400c35281f/mzaf_13195809909668318133.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-09",
+          "appleMusicUrl": "https://music.apple.com/us/album/institutionalized/498742982?i=498742988&uo=4"
+        },
+        {
+          "id": "band-1796764745608",
+          "artist": "Jinjer",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/1a/6f/fb1a6f48-271e-0ddd-6ac2-7a4f0aa57954/mzaf_14112093607827916172.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-09",
+          "appleMusicUrl": "https://music.apple.com/us/album/pisces/1183567164?i=1183567528&uo=4"
+        },
+        {
+          "id": "band-1796764758485",
+          "artist": "Blind Channel",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/b1/62/51b16246-51bb-6583-23ab-b199ba931342/mzaf_16740226369663280057.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-09",
+          "appleMusicUrl": "https://music.apple.com/us/album/diana/6791537517?i=6791537531&uo=4"
+        },
+        {
+          "id": "band-1796764777193",
+          "artist": "Humanity’s Last Breath",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/d8/e1/8bd8e126-3976-937c-d3f9-5e4e85c76fcc/mzaf_843630841599616647.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-09",
+          "appleMusicUrl": "https://music.apple.com/us/album/godhood/1862177821?i=1862177830&uo=4"
+        },
+        {
+          "id": "band-1796764816220",
+          "artist": "Edenjaw",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/c8/96/eac8963f-389d-6f00-9586-9d772ae29f96/mzaf_13422016601797934608.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-09",
+          "appleMusicUrl": "https://music.apple.com/us/album/h-a-l-o-s-n-a-p/6828421179?i=6828421403&uo=4"
+        },
+        {
+          "id": "band-1796764817972",
+          "artist": "Radien",
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-04"
         }
       ],
       "description": "Heinäkuun ensimmäisenä viikonloppuna Helsingin Suvilahdessa porskuttava, Judas Priestin, Lorna Shoren ja Children Of Bodomin tähdittämä Tuska 2027 ottaa aimo harppauksen kohti ensi kesää. Artistien esiintymispäivät on nyt julkaistu ja kaikki lippukategoriat ovat saatavilla. Lisäksi on lisätty 14 uutta artistiryhmää jo valmiiksi tavarajunan painoluokassa mittelevään ohjelmistoon.\n\nKansainvälistä tähtipölyä, klassikoita ja uusia kykyjä\nUusia lisäyksiä ensi kesän ohjelmaan ovat modernin metalcoren kirkkaimpaan kärkeen lukeutuva amerikkalainen I Prevail, groovaavaa ja modernia melodista death metallia toimittava ruotsalainen Orbit Culture, Teksasin metalcore-mörssäri Fit For A King sekä goottimetallin uranuurtaja, englantilainen Paradise Lost.\n\nMuita englantia edustavia taiteilijaryhmiä ovat luolamiesmäisen raskaasti louhiva Conan, death metal -lupaus Celestial Sanctuary sekä korkeaoktaanista rokkia tarjoileva Split Dogs.\n\nAustralian värien puolesta liputtavat kovan nosteen aallonharjalla ratsastava hardcore-ylpeys Speed sekä naamion ja mystisyyden savuverhon taakse piiloutuva Cenobia.\n\nLänsinaapurimme osaamista esittelee Orbit Culturen lisäksi Tukholman katurock-poppoo The Baboon Show.\n\nKeskieurooppalaisen metalliperinteen jatkumoa ilmentää tarttuvia kertosakeitä, äkkiväärää ja orgaanista riffittelyä tarjoava ranskalaistaiteilija SUN. Kotimaista metalliasiantuntemusta edustavat juuri uuden “Resondance”-pitkäsoiton julkaissut rakastettu ja palkittu savolaisrevohka Turmion Kätilöt, lähiöbaarien tupakkapaikoilla pyörivä death metal -porukka Tukkanuotta sekä moderni mutta mystinen metalcore -ryhmä Atlas.\n\nVahvistuneet Tuska 2027 -esiintyjät esiintymispäivittäin:\n\nPerjantai 2.7.2027\nChildren Of Bodom\nHeaven Shall Burn, Stratovarius, Smash Into Pieces\nGuilt Trip, Gaerea, Fox Lake, Conan, The Baboon Show, Sinizter\n\nLauantai 3.7.2027\nJudas Priest\nI Prevail\nTurmion Kätilöt, Danko Jones, Kanonenfieber, Speed\nTukkanuotta, Atlas, Celestial Sanctuary, Green Lung, Avralize, Split Dogs\n\nSunnuntai 4.7.2027\nLorna Shore\nOrbit Culture, The Devil Wears Prada, Paradise Lost\nFit For A King, Cenobia, SUN\n\nTarkat soittoaikataulut ilmoitetaan lähempänä festivaaliajankohtaa.\nLisää esiintyjiä julkaistaan myöhemmin.",
@@ -3068,6 +3122,67 @@
           "stageTime": "",
           "previewUrl": null,
           "previewCheckedAt": "2026-12-04"
+        },
+        {
+          "id": "band-1796764878143",
+          "artist": "Beast In Black",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/2a/8c/942a8c83-7e7e-0cb6-04bb-71dd2ea1f6c1/mzaf_10187418627358981008.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-09",
+          "appleMusicUrl": "https://music.apple.com/us/album/they-dont-care-about-us/1580370124?i=1580371087&uo=4"
+        },
+        {
+          "id": "band-1796764890505",
+          "artist": "Insomnium",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/1d/8e/771d8ed0-09f7-c11b-b56b-9c5a7dad75fc/mzaf_4750179381248828301.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-09",
+          "appleMusicUrl": "https://music.apple.com/us/album/while-we-sleep/1045292640?i=1045293836&uo=4"
+        },
+        {
+          "id": "band-1796764898170",
+          "artist": "Thrown",
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-09"
+        },
+        {
+          "id": "band-1796764931847",
+          "artist": "Fulci",
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-09"
+        },
+        {
+          "id": "band-1796764949337",
+          "artist": "Rotten Sound",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c2/8f/51/c28f5199-f3f5-41c8-0713-b2db072e7e6d/mzaf_5057265217109171255.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-09",
+          "appleMusicUrl": "https://music.apple.com/us/album/burden/1660370894?i=1660371364&uo=4"
+        },
+        {
+          "id": "band-1796764960628",
+          "artist": "Sisar",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/7b/9c/eb7b9c68-ff99-d1cb-aadd-fbc1084af5ca/mzaf_2966139209985071545.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-09",
+          "appleMusicUrl": "https://music.apple.com/us/album/vougo/6817269748?i=6817269762&uo=4"
+        },
+        {
+          "id": "band-1796764984039",
+          "artist": "The Ghoulstars",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/6b/97/8d6b97ce-84d4-5378-0c60-2d79cd33b0bc/mzaf_17757906345635639103.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-11-20",
+          "appleMusicUrl": "https://music.apple.com/us/album/the-dead-in-purgatory/1872811127?i=1872811145&uo=4"
+        },
+        {
+          "id": "band-1796765009735",
+          "artist": "Hyljätyt",
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-09"
         }
       ],
       "description": "Heinäkuun ensimmäisenä viikonloppuna Helsingin Suvilahdessa porskuttava, Judas Priestin, Lorna Shoren ja Children Of Bodomin tähdittämä Tuska 2027 ottaa aimo harppauksen kohti ensi kesää. Artistien esiintymispäivät on nyt julkaistu ja kaikki lippukategoriat ovat saatavilla. Lisäksi on lisätty 14 uutta artistiryhmää jo valmiiksi tavarajunan painoluokassa mittelevään ohjelmistoon.\n\nKansainvälistä tähtipölyä, klassikoita ja uusia kykyjä\nUusia lisäyksiä ensi kesän ohjelmaan ovat modernin metalcoren kirkkaimpaan kärkeen lukeutuva amerikkalainen I Prevail, groovaavaa ja modernia melodista death metallia toimittava ruotsalainen Orbit Culture, Teksasin metalcore-mörssäri Fit For A King sekä goottimetallin uranuurtaja, englantilainen Paradise Lost.\n\nMuita englantia edustavia taiteilijaryhmiä ovat luolamiesmäisen raskaasti louhiva Conan, death metal -lupaus Celestial Sanctuary sekä korkeaoktaanista rokkia tarjoileva Split Dogs.\n\nAustralian värien puolesta liputtavat kovan nosteen aallonharjalla ratsastava hardcore-ylpeys Speed sekä naamion ja mystisyyden savuverhon taakse piiloutuva Cenobia.\n\nLänsinaapurimme osaamista esittelee Orbit Culturen lisäksi Tukholman katurock-poppoo The Baboon Show.\n\nKeskieurooppalaisen metalliperinteen jatkumoa ilmentää tarttuvia kertosakeitä, äkkiväärää ja orgaanista riffittelyä tarjoava ranskalaistaiteilija SUN. Kotimaista metalliasiantuntemusta edustavat juuri uuden “Resondance”-pitkäsoiton julkaissut rakastettu ja palkittu savolaisrevohka Turmion Kätilöt, lähiöbaarien tupakkapaikoilla pyörivä death metal -porukka Tukkanuotta sekä moderni mutta mystinen metalcore -ryhmä Atlas.\n\nVahvistuneet Tuska 2027 -esiintyjät esiintymispäivittäin:\n\nPerjantai 2.7.2027\nChildren Of Bodom\nHeaven Shall Burn, Stratovarius, Smash Into Pieces\nGuilt Trip, Gaerea, Fox Lake, Conan, The Baboon Show, Sinizter\n\nLauantai 3.7.2027\nJudas Priest\nI Prevail\nTurmion Kätilöt, Danko Jones, Kanonenfieber, Speed\nTukkanuotta, Atlas, Celestial Sanctuary, Green Lung, Avralize, Split Dogs\n\nSunnuntai 4.7.2027\nLorna Shore\nOrbit Culture, The Devil Wears Prada, Paradise Lost\nFit For A King, Cenobia, SUN\n\nTarkat soittoaikataulut ilmoitetaan lähempänä festivaaliajankohtaa.\nLisää esiintyjiä julkaistaan myöhemmin.",
