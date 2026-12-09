@@ -1473,6 +1473,31 @@
       ]
     },
     {
+      "id": "manual-1796805215930",
+      "title": "The 69 Eyes - Tour Acustica 2027",
+      "date": "2027-02-19T17:00:00.000Z",
+      "venue": {
+        "name": "Savoy-teatteri",
+        "address": "Kasarmikatu 46-48, Helsinki"
+      },
+      "lineup": [
+        {
+          "id": "band-1796805220467",
+          "artist": "The 69 Eyes",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c4/64/c4/c464c47f-455d-b757-5639-09c7eaea73a6/mzaf_8029076353628809278.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-09",
+          "appleMusicUrl": "https://music.apple.com/us/album/lost-boys/713627511?i=713627814&uo=4"
+        }
+      ],
+      "description": "The 69 Eyes tuo itsestään esiin uuden puolen akustisena ja suuntaa konserttisaleihin\n\nGoottirockbändi The 69 Eyes tuo melodisen puolensa esiin julkaisemalla vuoden 2027 alussa akustisten Acustica- albumin ja tuomalla musiikkinsa uusin sävyin keikkayleisölle koko Suomen kattavan konserttisalikiertueen muodossa helmikuussa 2027. Tour Acustica saapuu Helsinkiin Savoy-teatteriin perjantaina 19. helmikuuta.\n\n- Olemme rundanneet tauotta ympäri maailmaan viimeiset kolme-neljä vuotta. Tsekkasin kesällä että meillä on ollut vuoden sisään 89 keikkaa 22 maassa. Rokki on parasta livenä, mutta nyt on aika vaihtaa vaihdetta. Akustinen konserttisalikiertue sopii juuri tähän hetkeen. Esimakuna sille teimme uudet sovitukset monesta tutusta 69-biisistä levylle asti. Acustica on kutsu tulla kuuntelemaan meitä akustisesti, Jyrki 69 sanoo.\n\nKesto n. 2 h, sisältää väliajan",
+      "price": "42,90 €",
+      "ticketUrl": "https://www.lippu.fi/event/the-69-eyes-tour-acustica-2027-savoy-teatteri-22135118/",
+      "image": "",
+      "ageLimit": "",
+      "addedDate": "2026-12-09T08:33:35.930Z"
+    },
+    {
       "id": "le-helsinkiagpe5q2ata",
       "title": "Five Finger Death Punch ",
       "venue": {
@@ -2878,7 +2903,7 @@
         },
         {
           "id": "band-1796764593021",
-          "artist": "Mariana's Rest",
+          "artist": "Marianas Rest",
           "stageTime": "",
           "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/30/a1/5d30a1a1-50f3-5eed-68fe-2d6f65e4382d/mzaf_6133219768347913038.plus.aac.p.m4a",
           "previewCheckedAt": "2026-11-20",
