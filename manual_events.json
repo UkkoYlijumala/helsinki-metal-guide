@@ -290,27 +290,6 @@
     "ageLimit": ""
   },
   {
-    "id": "manual-1791723390048",
-    "title": "Kausti",
-    "date": "2026-12-08T17:00:00.000Z",
-    "venue": {
-      "name": "On The Rocks",
-      "address": "Mikonkatu 15, Helsinki"
-    },
-    "description": "",
-    "price": "16 €",
-    "ticketUrl": "https://www.tiketti.fi/kausti-on-the-rocks-helsinki-lippuja/121286",
-    "image": "",
-    "ageLimit": "K-18",
-    "lineup": [
-      {
-        "id": "band-1792480585694",
-        "artist": "Kausti",
-        "stageTime": ""
-      }
-    ]
-  },
-  {
     "id": "manual-1791723882202",
     "title": "Marianas Rest – The Last Dance: A Night of Remembrance",
     "date": "2026-12-10T17:00:00.000Z",
