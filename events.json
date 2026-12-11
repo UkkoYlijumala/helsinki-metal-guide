@@ -1,36 +1,6 @@
 {
   "events": [
     {
-      "id": "manual-1791723882202",
-      "title": "Marianas Rest – The Last Dance: A Night of Remembrance",
-      "date": "2026-12-10T17:00:00.000Z",
-      "venue": {
-        "name": "On The Rocks",
-        "address": "Mikonkatu 15, Helsinki"
-      },
-      "description": "The Last Dance: A Night of Remembrance” on matka menetyksen, surun ja ajan kulun halki. Illan aikana käydään läpi Marianas Restin koko viiden albumin mittainen matka ja ohjelmisto kattaa kappaleita uran jokaisesta vaiheesta.\n\nVain yhden illan ajan Marianas Rest esittää kaksi erilaista kokonaisuutta – intiimi puoliakustinen setti näyttää yhtyeestä riisutumman ja herkemmän puolen. Kappaleiden tarinat saavat käsittelyssä uuden elämän, antaen laulujen tarinoille ja tunteille tilaa hengittää. Illan sähköinen osuus puolestaan sisältää niin tutut yleisön suosikit kuin myös joukon harvinaisuuksia, syviä albumiraitoja sekä kauan unohduksissa olleita kappaleita. Osa näistä ei ole soinut livenä vuosiin, eikä yhtye lähde lupaamaan, milloin niitä seuraavan kerran kuullaan.\n\n“Tervetuloa tanssimaan kanssamme viimeiset hitaat, ja ehkä myös muutama nopea”, yhtye kommentoi.",
-      "price": "20 €",
-      "ticketUrl": "https://www.tiketti.fi/marianas-rest-on-the-rocks-helsinki-lippuja/120876",
-      "image": "",
-      "ageLimit": "K-18",
-      "lineup": [
-        {
-          "id": "band-1794777435564",
-          "artist": "Marianas Rest",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/30/a1/5d30a1a1-50f3-5eed-68fe-2d6f65e4382d/mzaf_6133219768347913038.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/light-reveals-our-wounds/1659124393?i=1659125262&uo=4"
-        }
-      ],
-      "descriptions": {
-        "en": "“The Last Dance: A Night of Remembrance” is a journey through loss, grief and the passing of time. Over the course of the evening, Marianas Rest will go through the whole five-album journey of the band, and the set list covers songs from every era of their career.\n\nFor one night only, Marianas Rest will perform two different sets. The intimate semi-acoustic set shows a more stripped-back and tender side of the band. The stories of the songs are given new life in these arrangements, leaving room for the songs and their emotions to breathe. The electric part of the evening, in turn, includes both the familiar crowd favourites and a selection of rarities, deep album cuts and songs that have long been forgotten. Some of these have not been played live for years, and the band won't promise when they will be heard next.\n\n“Come and dance the last slow ones with us, and perhaps a few fast ones too,” the band comments.",
-        "fi": "The Last Dance: A Night of Remembrance” on matka menetyksen, surun ja ajan kulun halki. Illan aikana käydään läpi Marianas Restin koko viiden albumin mittainen matka ja ohjelmisto kattaa kappaleita uran jokaisesta vaiheesta.\n\nVain yhden illan ajan Marianas Rest esittää kaksi erilaista kokonaisuutta – intiimi puoliakustinen setti näyttää yhtyeestä riisutumman ja herkemmän puolen. Kappaleiden tarinat saavat käsittelyssä uuden elämän, antaen laulujen tarinoille ja tunteille tilaa hengittää. Illan sähköinen osuus puolestaan sisältää niin tutut yleisön suosikit kuin myös joukon harvinaisuuksia, syviä albumiraitoja sekä kauan unohduksissa olleita kappaleita. Osa näistä ei ole soinut livenä vuosiin, eikä yhtye lähde lupaamaan, milloin niitä seuraavan kerran kuullaan.\n\n“Tervetuloa tanssimaan kanssamme viimeiset hitaat, ja ehkä myös muutama nopea”, yhtye kommentoi.",
-        "sv": "”The Last Dance: A Night of Remembrance” är en resa genom förlust, sorg och tidens gång. Under kvällen går Marianas Rest igenom hela resan genom sina fem album, och repertoaren omfattar låtar från alla skeden av karriären.\n\nBara en enda kväll framför Marianas Rest två olika helheter. Ett intimt halvakustiskt set visar upp bandets mer avskalade och ömtåligare sida. Låtarnas berättelser får nytt liv i bearbetningarna, och sångernas historier och känslor får utrymme att andas. Kvällens elektriska del innehåller i sin tur både de välkända publikfavoriterna och ett urval rariteter, djupa albumspår och låtar som länge legat bortglömda. Vissa av dem har inte spelats live på flera år, och bandet vill inte lova när de hörs nästa gång.\n\n”Välkomna att dansa de sista långsamma med oss, och kanske några snabba också”, kommenterar bandet.",
-        "es": "“The Last Dance: A Night of Remembrance” es un viaje a través de la pérdida, el duelo y el paso del tiempo. A lo largo de la noche, Marianas Rest recorrerá todo el camino de sus cinco álbumes, y el repertorio incluye canciones de todas las etapas de su carrera.\n\nSolo por una noche, Marianas Rest presentará dos propuestas distintas. Un set íntimo y semiacústico muestra el lado más desnudo y delicado de la banda. Las historias de las canciones cobran nueva vida en estos arreglos, dejando espacio para que las canciones y sus emociones respiren. La parte eléctrica de la noche, por su parte, incluye tanto los favoritos conocidos del público como una selección de rarezas, temas profundos de los discos y canciones olvidadas desde hace mucho tiempo. Algunas de ellas no se han tocado en directo en años, y la banda no promete cuándo volverán a oírse.\n\n“Bienvenidos a bailar con nosotros los últimos lentos, y quizá también unos cuantos rápidos”, comenta la banda."
-      }
-    },
-    {
       "id": "tm-Z698xZ8KZ1kpA19Go",
       "title": "Mental Cruelty",
       "venue": {
