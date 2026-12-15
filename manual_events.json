@@ -3473,5 +3473,43 @@
       "sv": "The 69 Eyes visar upp en ny sida som akustiskt band och ger sig ut på konsertsalsturné\n\nGotharrockbandet The 69 Eyes lyfter fram sin melodiska sida genom att i början av 2027 släppa det akustiska albumet Acustica och genom att låta sin musik höras i nya nyanser för livepubliken i form av en konsertsalsturné som täcker hela Finland i februari 2027. Tour Acustica kommer till Helsingfors, till Savoy-teatern, fredagen den 19 februari.\n\n- Vi har turnerat oavbrutet runt hela världen de senaste tre–fyra åren. Jag kollade i somras och på ett år hade vi spelat 89 spelningar i 22 länder. Rock är bäst live, men nu är det dags att växla om. En akustisk konsertsalsturné passar precis i det här skedet. Som en försmak gjorde vi nya arrangemang av många välkända 69-låtar och tog dem hela vägen till en skiva. Acustica är en inbjudan att komma och lyssna på oss akustiskt, säger Jyrki 69.\n\nLängd ca 2 tim, inklusive paus",
       "es": "The 69 Eyes muestran una nueva faceta de sí mismos en acústico y salen de gira por salas de conciertos\n\nLa banda de rock gótico The 69 Eyes saca a la luz su lado melódico al publicar a principios de 2027 el álbum acústico Acustica y al llevar su música con nuevos matices al público en directo en forma de una gira por salas de conciertos que recorrerá toda Finlandia en febrero de 2027. Tour Acustica llega a Helsinki, al teatro Savoy, el viernes 19 de febrero.\n\n- Hemos estado de gira sin parar por todo el mundo durante los últimos tres o cuatro años. En verano comprobé que en un año habíamos hecho 89 conciertos en 22 países. El rock es mejor en directo, pero ahora es el momento de cambiar de marcha. Una gira acústica por salas de conciertos encaja justo en este momento. Como adelanto, hicimos nuevos arreglos de muchas canciones conocidas de los 69 y los llevamos hasta el disco. Acustica es una invitación a venir a escucharnos en acústico, dice Jyrki 69.\n\nDuración aprox. 2 h, incluye descanso"
     }
+  },
+  {
+    "id": "manual-1797358325283",
+    "title": "Ryujin - Heavy Metal Attack 2027",
+    "date": "2027-03-24T17:00:00.000Z",
+    "venue": {
+      "name": "On The Rocks",
+      "address": ""
+    },
+    "lineup": [
+      {
+        "id": "band-1797358410807",
+        "artist": "Ryujin",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797358421035",
+        "artist": "Suotana",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797358429578",
+        "artist": "I am Your God",
+        "stageTime": ""
+      }
+    ],
+    "description": "",
+    "price": "27 €",
+    "ticketUrl": "https://www.tiketti.fi/ryujin-jpn-suotana-i-am-your-god-on-the-rocks-helsinki-lippuja/123357",
+    "image": "",
+    "ageLimit": "K-18",
+    "addedDate": "2026-12-15T18:12:05.284Z",
+    "descriptions": {
+      "en": "A rare treat is in store in spring 2027 as Japan's Ryujin arrives on Finnish soil for a spring tour. Spanning six dates, the Heavy Metal Attack tour hits On The Rocks on Wednesday, March 24.\n\nFronted by Hokkaido native Ryoji Shinomoto, Ryujin made a successful Finnish debut at Kaaos Festival in summer 2026 and now returns to the North for their first headline club shows. Expect fast, seamless melodic death metal blending the band's own tracks—infused with traditional Japanese elements—alongside Children of Bodom covers.\n\nDomestic support on the tour comes from melodic death metal masters Suotana and I Am Your God, hailing from the Finnish borderlands.",
+      "fi": "Keväällä 2027 on tarjolla harvinaista herkkua, kun japanilainen Ryujin saapuu Suomen kamaralle kevätkiertueen muodossa. Kuusi keikkaa kattava Heavy Metal Attack -kiertue saapuu On The Rocksiin keskiviikkona 24. maaliskuuta.\n\nHokkaidon saarelta lähtöisin olevan Ryoji Shinomoton luotsaama Ryujin teki onnistuneen Suomen ensiesiintymisensä Kaaos Festivalilla kesällä 2026 ja palaa nyt pohjolaan ensimmäisille omille klubikeikoilleen. Luvassa on nopeaa ja saumatonta melodista death metalia, johon sekoitellaan yhtyeen japanilaisia perinne-elementtejä sisältävää omaa tuotantoa sekä Children of Bodom -tulkintoja.\n\nKotimaisesta vahvistuksesta kiertueella vastaavat susirajalta saapuvat melodisen death metalin taitajat Suotana ja I Am Your God.",
+      "sv": "Våren 2027 bjuder på en sällsynt godbit när japanska Ryujin intar finländsk mark för en vårturné. Den sex spelningar långa turnén Heavy Metal Attack landar på On The Rocks onsdagen den 24 mars.\n\nLedda av Ryoji Shinomoto från ön Hokkaido gjorde Ryujin sin lyckade Finlandsdebut på Kaaos Festival sommaren 2026 och återvänder nu till Norden för sina första egna klubbspelningar. Det utlovas snabb och sömlös melodisk death metal där bandets egna låtar – kryddade med traditionella japanska inslag – blandas med tolkningar av Children of Bodom.\n\nFör den inhemska förstärkningen på turnén står de melodiska death metal-mästarna Suotana och I Am Your God från de finländska gränsmarkerna.",
+      "es": "En la primavera de 2027 llega una auténtica joya cuando la banda japonesa Ryujin desembarque en tierras finlandesas con una gira primaveral. Con un total de seis fechas, el tour Heavy Metal Attack aterrizará en On The Rocks el miércoles 24 de marzo.\n\nLiderados por Ryoji Shinomoto, originario de la isla de Hokkaido, Ryujin debutaron con éxito en Finlandia en el Kaaos Festival en verano de 2026 y regresan ahora al norte para sus primeros conciertos propios en salas. Se espera un melodic death metal rápido e impecable que combina los temas propios de la banda —con elementos tradicionales japoneses— junto con versiones de Children of Bodom.\n\nEl respaldo nacional de la gira correrá a cargo de los maestros del melodic death metal Suotana e I Am Your God, llegados desde las tierras fronterizas de Finlandia."
+    }
   }
 ]
