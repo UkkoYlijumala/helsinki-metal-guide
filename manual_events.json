@@ -3543,5 +3543,89 @@
     "image": "",
     "ageLimit": "",
     "addedDate": "2026-12-16T22:20:25.917Z"
+  },
+  {
+    "id": "manual-1797459907704",
+    "title": "Animae Noctis III",
+    "date": "2027-01-23T17:00:00.000Z",
+    "venue": {
+      "name": "Pub Olarin Ossi",
+      "address": ""
+    },
+    "lineup": [
+      {
+        "id": "band-1797459927345",
+        "artist": "Azaghal",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797459933958",
+        "artist": "Black Crucifixion",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797459941978",
+        "artist": "Black Beast",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797459947846",
+        "artist": "Witchcraft",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797459956261",
+        "artist": "Hellgate Necrosodomy",
+        "stageTime": ""
+      }
+    ],
+    "description": "",
+    "price": "35 €",
+    "ticketUrl": "https://olariannihilation.bigcartel.com/product/animae-noctis-iii",
+    "image": "",
+    "ageLimit": "K-18",
+    "addedDate": "2026-12-16T22:25:07.704Z"
+  },
+  {
+    "id": "manual-1797460235132",
+    "title": "Animae Noctis IV",
+    "date": "2027-02-13T17:00:00.000Z",
+    "venue": {
+      "name": "Pub Olarin Ossi",
+      "address": ""
+    },
+    "lineup": [
+      {
+        "id": "band-1797460252129",
+        "artist": "Morgal",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797460258138",
+        "artist": "Nightside",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797460264463",
+        "artist": "Victimarum",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797460269292",
+        "artist": "Aihos",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797460275641",
+        "artist": "Legio Abrasax",
+        "stageTime": ""
+      }
+    ],
+    "description": "",
+    "price": "30 €",
+    "ticketUrl": "https://olariannihilation.bigcartel.com/product/animae-noctis-iv",
+    "image": "",
+    "ageLimit": "K-18",
+    "addedDate": "2026-12-16T22:30:35.132Z"
   }
 ]
