@@ -2164,6 +2164,51 @@
       }
     },
     {
+      "id": "manual-1797358325283",
+      "title": "Ryujin - Heavy Metal Attack 2027",
+      "date": "2027-03-24T17:00:00.000Z",
+      "venue": {
+        "name": "On The Rocks",
+        "address": ""
+      },
+      "lineup": [
+        {
+          "id": "band-1797358410807",
+          "artist": "Ryujin",
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-16"
+        },
+        {
+          "id": "band-1797358421035",
+          "artist": "Suotana",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ff/3b/91/ff3b915e-20cb-62a3-9b37-d820de1bdd23/mzaf_5294451706394236470.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-11-20",
+          "appleMusicUrl": "https://music.apple.com/us/album/todays-world/1047605668?i=1047605670&uo=4"
+        },
+        {
+          "id": "band-1797358429578",
+          "artist": "I am Your God",
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-16"
+        }
+      ],
+      "description": "",
+      "price": "27 €",
+      "ticketUrl": "https://www.tiketti.fi/ryujin-jpn-suotana-i-am-your-god-on-the-rocks-helsinki-lippuja/123357",
+      "image": "",
+      "ageLimit": "K-18",
+      "addedDate": "2026-12-15T18:12:05.284Z",
+      "descriptions": {
+        "en": "A rare treat is in store in spring 2027 as Japan's Ryujin arrives on Finnish soil for a spring tour. Spanning six dates, the Heavy Metal Attack tour hits On The Rocks on Wednesday, March 24.\n\nFronted by Hokkaido native Ryoji Shinomoto, Ryujin made a successful Finnish debut at Kaaos Festival in summer 2026 and now returns to the North for their first headline club shows. Expect fast, seamless melodic death metal blending the band's own tracks—infused with traditional Japanese elements—alongside Children of Bodom covers.\n\nDomestic support on the tour comes from melodic death metal masters Suotana and I Am Your God, hailing from the Finnish borderlands.",
+        "fi": "Keväällä 2027 on tarjolla harvinaista herkkua, kun japanilainen Ryujin saapuu Suomen kamaralle kevätkiertueen muodossa. Kuusi keikkaa kattava Heavy Metal Attack -kiertue saapuu On The Rocksiin keskiviikkona 24. maaliskuuta.\n\nHokkaidon saarelta lähtöisin olevan Ryoji Shinomoton luotsaama Ryujin teki onnistuneen Suomen ensiesiintymisensä Kaaos Festivalilla kesällä 2026 ja palaa nyt pohjolaan ensimmäisille omille klubikeikoilleen. Luvassa on nopeaa ja saumatonta melodista death metalia, johon sekoitellaan yhtyeen japanilaisia perinne-elementtejä sisältävää omaa tuotantoa sekä Children of Bodom -tulkintoja.\n\nKotimaisesta vahvistuksesta kiertueella vastaavat susirajalta saapuvat melodisen death metalin taitajat Suotana ja I Am Your God.",
+        "sv": "Våren 2027 bjuder på en sällsynt godbit när japanska Ryujin intar finländsk mark för en vårturné. Den sex spelningar långa turnén Heavy Metal Attack landar på On The Rocks onsdagen den 24 mars.\n\nLedda av Ryoji Shinomoto från ön Hokkaido gjorde Ryujin sin lyckade Finlandsdebut på Kaaos Festival sommaren 2026 och återvänder nu till Norden för sina första egna klubbspelningar. Det utlovas snabb och sömlös melodisk death metal där bandets egna låtar – kryddade med traditionella japanska inslag – blandas med tolkningar av Children of Bodom.\n\nFör den inhemska förstärkningen på turnén står de melodiska death metal-mästarna Suotana och I Am Your God från de finländska gränsmarkerna.",
+        "es": "En la primavera de 2027 llega una auténtica joya cuando la banda japonesa Ryujin desembarque en tierras finlandesas con una gira primaveral. Con un total de seis fechas, el tour Heavy Metal Attack aterrizará en On The Rocks el miércoles 24 de marzo.\n\nLiderados por Ryoji Shinomoto, originario de la isla de Hokkaido, Ryujin debutaron con éxito en Finlandia en el Kaaos Festival en verano de 2026 y regresan ahora al norte para sus primeros conciertos propios en salas. Se espera un melodic death metal rápido e impecable que combina los temas propios de la banda —con elementos tradicionales japoneses— junto con versiones de Children of Bodom.\n\nEl respaldo nacional de la gira correrá a cargo de los maestros del melodic death metal Suotana e I Am Your God, llegados desde las tierras fronterizas de Finlandia."
+      }
+    },
+    {
       "id": "manual-1794393326306",
       "title": "Spirit Possession (USA)",
       "date": "2027-04-14T16:00:00.000Z",
