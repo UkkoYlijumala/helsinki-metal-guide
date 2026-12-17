@@ -895,6 +895,27 @@
       }
     },
     {
+      "id": "le-helsinkiagrhvoc3w4",
+      "title": "Purple Night 2027",
+      "venue": {
+        "name": "On the Rocks",
+        "address": "Mikonkatu 15, Helsinki"
+      },
+      "date": "2027-01-30T17:00:00Z",
+      "endTime": "2027-01-30T21:15:00Z",
+      "description": "Purple Night-illan aikana kuullaan musiikkia Deep Purplelta, Whitesnakelta, Uriah Heepiltä sekä Stefan Berggrenin soolotuotannosta.\n\n Tällä kertaa ilta on omistettu Deep Purplen edesmenneille muusikoille Tommy Bolinille, John Lordille sekä muusikkouransa terveydellisistä syistä lopettaneille David Coverdalelle ja Glenn Hughesille.\n\n Samalla kunnioitetaan myös Uriah Heep-yhtyeen edesmenneitä muusikoita; mm. David Byron, Gary Thain, Lee Kerslake ja Ken Hensley.\n\n Illan aloittaa kotkalainen, perinteistä hard rockia niin coverina kuin myös omina sävellyksinä esittävä Hard Rockin’ Group - HRG. Tämä viisikko rokkasi yhdessä nimellä Mannerheim jo vuonna 2018 Haminassa jättimäisellä Deep Purple-keikalla toimien lämppärinä, solistinaan Anssi Stenberg. \n\n Tänä iltana HRG:ltä kuullaan musiikkia Deep Purplelta ja Uriah Heepiltä, ja saadaan lisäksi kuulla myös Mannerheim-bändin musaa. \n\n Illan jatkaa Sunrise Band, jonka solistina nähdään Stefan Berggren (SE). Sunrise Band koostuu solistia lukuun ottamatta, Uriah Heep-musiikkia esittävästä The Innocent Victims-bändistä. \n\n Stefan Berggren on yksi Ruotsin suurista rockäänistä, joka on noussut suuren yleisön tietoisuuteen ruotsalaisen Snakes in Paradise -yhtyeen laulajana. \n\n On The Rocks\n\n 30.1.2027\n\n 19.00-23.15\n\n Liput 24/27€ Tiketistä, K-18",
+      "descriptions": {
+        "en": "The Purple Night event offers music by Deep Purple, Whitesnake and Uriah Heep, as well as songs from the solo repertoires of Stefan Berggren and the band Mannerheim.\n\n On The Rocks\n\n 30.1.2027\n\n 19.00-23.15\n\n Tickets 24/27€ from Tiketti, age limit 18 yrs",
+        "fi": "Purple Night-illan aikana kuullaan musiikkia Deep Purplelta, Whitesnakelta, Uriah Heepiltä sekä Stefan Berggrenin soolotuotannosta.\n\n Tällä kertaa ilta on omistettu Deep Purplen edesmenneille muusikoille Tommy Bolinille, John Lordille sekä muusikkouransa terveydellisistä syistä lopettaneille David Coverdalelle ja Glenn Hughesille.\n\n Samalla kunnioitetaan myös Uriah Heep-yhtyeen edesmenneitä muusikoita; mm. David Byron, Gary Thain, Lee Kerslake ja Ken Hensley.\n\n Illan aloittaa kotkalainen, perinteistä hard rockia niin coverina kuin myös omina sävellyksinä esittävä Hard Rockin’ Group - HRG. Tämä viisikko rokkasi yhdessä nimellä Mannerheim jo vuonna 2018 Haminassa jättimäisellä Deep Purple-keikalla toimien lämppärinä, solistinaan Anssi Stenberg. \n\n Tänä iltana HRG:ltä kuullaan musiikkia Deep Purplelta ja Uriah Heepiltä, ja saadaan lisäksi kuulla myös Mannerheim-bändin musaa. \n\n Illan jatkaa Sunrise Band, jonka solistina nähdään Stefan Berggren (SE). Sunrise Band koostuu solistia lukuun ottamatta, Uriah Heep-musiikkia esittävästä The Innocent Victims-bändistä. \n\n Stefan Berggren on yksi Ruotsin suurista rockäänistä, joka on noussut suuren yleisön tietoisuuteen ruotsalaisen Snakes in Paradise -yhtyeen laulajana. \n\n On The Rocks\n\n 30.1.2027\n\n 19.00-23.15\n\n Liput 24/27€ Tiketistä, K-18",
+        "sv": "Kvällen erbjuder musik av Deep Purple, Whitesnake och Uriah Heep samt låtar ur Stefan Berggrens och bandet Mannerheims soloproduktioner.\n\n On The Rocks\n\n 30.1.2027\n\n 19.00-23.15\n\n Biljetter 24/27€ från Tiketti, åldersgräns 18 år"
+      },
+      "ticketUrl": "https://www.tiketti.fi/tapahtuma/122473",
+      "image": "https://api.hel.fi/linkedevents/media/images/PN_2027_Poster_Final.jpg",
+      "price": "24/27 €",
+      "ageLimit": "18",
+      "addedDate": "2026-12-15T17:20:32.246046Z"
+    },
+    {
       "id": "manual-1791727392350",
       "title": "Azgaroth, Karelian Warcry, Withering Emptiness",
       "date": "2027-01-30T18:00:00.000Z",
