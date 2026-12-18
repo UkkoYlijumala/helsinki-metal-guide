@@ -671,22 +671,6 @@
       }
     },
     {
-      "id": "kuudeslinja-2027-01-09-1900-bad-apples-plays-guns-n-roses-museo-plays-muse",
-      "title": "BAD APPLES PLAYS GUNS N’ ROSES + MUSEO PLAYS MUSE",
-      "venue": {
-        "name": "Kuudes Linja",
-        "address": "Hämeentie 13 B, Helsinki"
-      },
-      "date": "2027-01-09T17:00:00.000Z",
-      "description": "",
-      "ticketUrl": "https://www.tiketti.fi/bad-apples-plays-guns-n-roses-museo-plays-muse-kuudes-linja-lippuja/121701",
-      "image": "",
-      "ageLimit": "K-18",
-      "price": "14 €",
-      "lineup": [],
-      "addedDate": "2026-12-18T22:04:35.961Z"
-    },
-    {
       "id": "manual-1791726936877",
       "title": "BISA + Irrational Cause + Admire The Grim",
       "date": "2027-01-09T18:00:00.000Z",
@@ -2600,29 +2584,6 @@
       "addedDate": "2026-12-18T22:04:35.961Z"
     },
     {
-      "id": "bandsintown-109284156",
-      "title": "Abhorrence",
-      "venue": {
-        "name": "Ääniwalli",
-        "address": "Pälkäneentie 13, Helsinki"
-      },
-      "date": "2027-02-20T17:00:00.000Z",
-      "description": "",
-      "ticketUrl": "",
-      "image": "",
-      "ageLimit": "",
-      "price": "",
-      "lineup": [
-        {
-          "id": "band-7930d18c",
-          "artist": "Abhorrence",
-          "stageTime": ""
-        }
-      ],
-      "addedDate": "2026-12-18T22:04:35.961Z",
-      "endTime": "2027-02-20T21:30:00.000Z"
-    },
-    {
       "id": "barloose-9384",
       "title": "See You In Hell: Corpsessed, Unearthly Rites, Concrete Icon",
       "venue": {
@@ -4184,28 +4145,6 @@
       "addedDate": "2026-12-18T22:04:35.961Z"
     },
     {
-      "id": "bandsintown-1041036527",
-      "title": "Monolord",
-      "venue": {
-        "name": "Blackbox, Helsingin Jäähalli",
-        "address": "Helsinki"
-      },
-      "date": "2027-04-16T15:30:00.000Z",
-      "description": "",
-      "ticketUrl": "",
-      "image": "",
-      "ageLimit": "",
-      "price": "",
-      "lineup": [
-        {
-          "id": "band-a48f8796",
-          "artist": "Monolord",
-          "stageTime": ""
-        }
-      ],
-      "addedDate": "2026-12-18T22:04:35.961Z"
-    },
-    {
       "id": "bandsintown-109197638",
       "title": "Mastodon",
       "venue": {
@@ -4412,38 +4351,6 @@
         "sv": "Den finländska metalens fackelbärare Amorphis ger sig åter ut på vägarna runt om i Finland våren 2027.",
         "es": "Amorphis, el abanderado del metal finlandés, vuelve a la carretera por toda Finlandia en la primavera de 2027."
       }
-    },
-    {
-      "id": "on-the-rocks-20270430-sleaze-on-wheels-steve-vincent-band-dharma",
-      "title": "SLEAZE ON WHEELS: STEVE VINCENT BAND, DHARMA GUNS, PRETTY AFFAIR",
-      "venue": {
-        "name": "On The Rocks",
-        "address": "Mikonkatu 15, Helsinki"
-      },
-      "date": "2027-04-30T17:00:00.000Z",
-      "description": "",
-      "ticketUrl": "https://www.tiketti.fi/tapahtuma/123409",
-      "image": "https://www.rocks.fi/wp-content/uploads/2026/12/otr-tiketti-768x470-sleazeonwheels-435x326.jpg",
-      "ageLimit": "",
-      "price": "16 €",
-      "lineup": [
-        {
-          "id": "band-bd35a179",
-          "artist": "STEVE VINCENT BAND",
-          "stageTime": ""
-        },
-        {
-          "id": "band-2a3ec5f5",
-          "artist": "DHARMA GUNS",
-          "stageTime": ""
-        },
-        {
-          "id": "band-bdaa10ed",
-          "artist": "PRETTY AFFAIR",
-          "stageTime": ""
-        }
-      ],
-      "addedDate": "2026-12-18T22:04:35.961Z"
     },
     {
       "id": "manual-1792591883409",
