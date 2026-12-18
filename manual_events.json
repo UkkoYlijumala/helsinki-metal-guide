@@ -3399,5 +3399,1163 @@
         "stageTime": ""
       }
     ]
+  },
+  {
+    "id": "lepakkomies-bloodstained-metal-batfest-friday",
+    "title": "BLOODSTAINED METAL BATFEST – FRIDAY",
+    "venue": {
+      "name": "Lepakkomies",
+      "address": "Helsinginkatu 1, Helsinki"
+    },
+    "date": "2027-01-01T18:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-friday/",
+    "image": "https://www.lepis.fi/wp-content/uploads/2026/11/891209294-122303323700033455-6237920568766810511-n-435x326.jpg",
+    "ageLimit": "",
+    "price": "20 €",
+    "lineup": [
+      {
+        "id": "band-1797636568076",
+        "artist": "Putrid Defecation",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797636575669",
+        "artist": "55Gore",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797636589324",
+        "artist": "Korpsesoturi",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797636598150",
+        "artist": "Diarrhectomy",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797636607563",
+        "artist": "Funeral Home",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797636616100",
+        "artist": "Fatal Renal Failure",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "en": "This two-day indoor festival brings together a total of 12 up-and-coming metal bands from Finland and Estonia!\nFriday delivers an uncompromisingly extreme death metal experience, spanning everything from old-school death metal to brutal and slam death metal, all the way to sickening goregrind.\nSaturday brings a diverse lineup of modern metal, combining the heaviness and aggression of metalcore with the raw edge of groove and thrash metal, alongside the dark theatricality of asylum metal.",
+      "fi": "Kaksipäiväinen sisäfestivaali kokoaa lavalle yhteensä 12 nousevaa metalliyhtyettä Suomesta ja Virosta!\nPerjantaina on tarjolla tinkimättömän äärimmäinen death metal -ilta, joka kulkee vanhan koulukunnan kuolonmetallista brutal- ja slam death metalin kautta aina sairaalloiseen goregrindiin.\nLauantaina on vuorossa monipuolinen modernin metallin kattaus, jossa metalcoren raskaus ja aggressiivisuus yhdistyvät groove- ja thrash metalin rouheuteen sekä asylum metalin synkkään teatraalisuuteen."
+    }
+  },
+  {
+    "id": "lepakkomies-bloodstained-metal-batfest-saturday",
+    "title": "BLOODSTAINED METAL BATFEST – SATURDAY",
+    "venue": {
+      "name": "Lepakkomies",
+      "address": "Helsinginkatu 1, Helsinki"
+    },
+    "date": "2027-01-02T17:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-saturday/",
+    "image": "https://www.lepis.fi/wp-content/uploads/2026/11/891209294-122303323700033455-6237920568766810511-n-435x326.jpg",
+    "ageLimit": "",
+    "price": "20 €",
+    "lineup": [
+      {
+        "id": "band-1797636638145",
+        "artist": "Vahinkolapsi",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797636644417",
+        "artist": "Agarwaen",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797636650766",
+        "artist": "Wasteland Six",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797636656153",
+        "artist": "Ashes of Perishing",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797636662293",
+        "artist": "The Primer",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797636669071",
+        "artist": "Spring of Arda",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "en": "This two-day indoor festival brings together a total of 12 up-and-coming metal bands from Finland and Estonia!\nFriday delivers an uncompromisingly extreme death metal experience, spanning everything from old-school death metal to brutal and slam death metal, all the way to sickening goregrind.\nSaturday brings a diverse lineup of modern metal, combining the heaviness and aggression of metalcore with the raw edge of groove and thrash metal, alongside the dark theatricality of asylum metal.",
+      "fi": "Kaksipäiväinen sisäfestivaali kokoaa lavalle yhteensä 12 nousevaa metalliyhtyettä Suomesta ja Virosta!\nPerjantaina on tarjolla tinkimättömän äärimmäinen death metal -ilta, joka kulkee vanhan koulukunnan kuolonmetallista brutal- ja slam death metalin kautta aina sairaalloiseen goregrindiin.\nLauantaina on vuorossa monipuolinen modernin metallin kattaus, jossa metalcoren raskaus ja aggressiivisuus yhdistyvät groove- ja thrash metalin rouheuteen sekä asylum metalin synkkään teatraalisuuteen."
+    }
+  },
+  {
+    "id": "on-the-rocks-20270213-metsatoll-est",
+    "title": "METSATÖLL (EST)",
+    "venue": {
+      "name": "On The Rocks",
+      "address": "Mikonkatu 15, Helsinki"
+    },
+    "date": "2027-02-13T18:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/tapahtuma/122425",
+    "image": "https://www.rocks.fi/wp-content/uploads/2026/11/otr-tiketti-768x470-metsatoll-435x326.jpg",
+    "ageLimit": "18",
+    "price": "27 €",
+    "lineup": [
+      {
+        "id": "band-aec8d8fc",
+        "artist": "METSATÖLL",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Vuonna 1999 perustettu Metsatöll on noussut pitkän uransa aikana yhdeksi folk metallin omaleimaisimmista nimistä ja saavuttanut vankan kulttimaineen myös Suomessa. Metsatöll yhdistelee musiikissaan raskasta metallia, pohjoista kansanperinnettä sekä virolaista mytologiaa ja kappaleissa kuullaan folkille tyypillisesti myös erilaisia soittimia, joka tuo heidän musiikkiinsa oman tunnistettavan sävynsä."
+    }
+  },
+  {
+    "id": "on-the-rocks-20270218-wolf-moon-rising-a-tribute-to-rainbow",
+    "title": "WOLF MOON RISING – A TRIBUTE TO RAINBOW",
+    "venue": {
+      "name": "On The Rocks",
+      "address": "Mikonkatu 15, Helsinki"
+    },
+    "date": "2027-02-18T17:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/tapahtuma/123190",
+    "image": "https://www.rocks.fi/wp-content/uploads/2026/12/otr-tiketti-768x470-wolfmoonrising-435x326.jpg",
+    "ageLimit": "18",
+    "price": "20 €",
+    "lineup": [
+      {
+        "id": "band-14a4caac",
+        "artist": "WOLF MOON RISING",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Wolf Moon Rising tuo lavalle 70-luvun Rainbow'n legendaarisen tunnelman: suuret riffit, eeppiset tarinat ja Dion ikoniset laulumelodiat. Luvassa klassikoita kuten “Stargazer”, “Man on the Silver Mountain” ja “Long Live Rock 'n' Roll” – soitettuna intohimolla ja kunnioituksella alkuperäisiä kohtaan.\n\nWolf Moon Rising on kotimaisen heavy metal -yhtye LEVERAGEn sivuprojekti. Leveragella on takanaan 20 vuoden ura ja kuusi kehuttua albumia."
+    }
+  },
+  {
+    "id": "aaniwalli-2027-02-20-room-1-helsinki-deathfest-caught-in-a-death-metal-vortex",
+    "title": "HELSINKI DEATHFEST – CAUGHT IN A DEATH METAL VORTEX",
+    "venue": {
+      "name": "Ääniwalli",
+      "address": "Pälkäneentie 13, Helsinki"
+    },
+    "date": "2027-02-20T17:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/helsinki-deathfest-aaniwalli-helsinki-tickets/123233",
+    "image": "https://aaniwalli.fi/_astro/death_metal_gest27_aw_www.Co_dQ9ui_Z2l1DU7.jpg",
+    "ageLimit": "K-18",
+    "price": "25 €",
+    "lineup": [
+      {
+        "id": "band-1797632842696",
+        "artist": "Abhorrence",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797632852457",
+        "artist": "Rippikoulu",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797632866713",
+        "artist": "Cometerium",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Death Metal Vortex imaisee helmikuussa märkivät loskan liottamat kropat Ääniwalliin! Pyörteissä tahdin määrittää kotimaiset legendat Abhorrence ja Rippikoulu. 90-luvun pölyyn ja mönjään sekoittuu myös tuoretta verta, kun Cometerium pyyhkäistään mukaan visvapyörteisiin levyjulkkareiden myötä! Tapahtumaan lisätään vielä kaksi bändiä. Jokaisella sielulla on oikeus hakeutua lippukaupoille!"
+    }
+  },
+  {
+    "id": "barloose-9309",
+    "title": "Svartkonst (SE) + support",
+    "venue": {
+      "name": "Bar Loose",
+      "address": "Annankatu 21, Helsinki"
+    },
+    "date": "2027-02-25T17:30:00.000Z",
+    "description": "SVARTKONST (SE) • 25.2.2027. Bar Loose, Helsinki\n\nRuotsalainen black metal yhtye Svartkonst kiertää Suomea helmikuussa! Svartkonstin tuhoisassa mustassa metalissa yhdistyy black metalin voima ja death metalin raivokkuus tavalla joka jää takuulla mieleen. Yhtyeen esiintyy Helsingissä Bar Loosessa 25 päivä helmikuuta.\n\nIllan muut yhtyeet julkaistaan myöhemmin.\n\nLiput myynnissä perjantaina 11.12.2026.",
+    "ticketUrl": "https://www.tiketti.fi/svartkonst-swe-support-bar-loose-helsinki-lippuja/123454",
+    "image": "https://barloose.com/wp-content/uploads/2026/12/Svartkonst.jpg",
+    "ageLimit": "K-18",
+    "price": "18 €",
+    "lineup": [
+      {
+        "id": "band-2d88fea5",
+        "artist": "Svartkonst",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "endTime": "2027-02-25T20:30:00.000Z",
+    "descriptions": {
+      "fi": "SVARTKONST (SE) • 25.2.2027. Bar Loose, Helsinki\n\nRuotsalainen black metal yhtye Svartkonst kiertää Suomea helmikuussa! Svartkonstin tuhoisassa mustassa metalissa yhdistyy black metalin voima ja death metalin raivokkuus tavalla joka jää takuulla mieleen. Yhtyeen esiintyy Helsingissä Bar Loosessa 25 päivä helmikuuta.\n\nIllan muut yhtyeet julkaistaan myöhemmin.\n\nLiput myynnissä perjantaina 11.12.2026."
+    }
+  },
+  {
+    "id": "barloose-9388",
+    "title": "See You In Hell: Numento, Oddland, Soulcage",
+    "venue": {
+      "name": "Bar Loose",
+      "address": "Annankatu 21, Helsinki"
+    },
+    "date": "2027-03-20T18:00:00.000Z",
+    "description": "Maaliskuun See You In Hell -klubi kokoaa Bar Looseen kolme laadukasta kotimaista progressiivisen metallin nimeä, jotka lähestyvät raskasta musiikkia täysin omista kulmistaan. Lavalle nousee kolme omaleimaista yhtyettä, jotka edustavat suomalaisen progemetallin terävintä kärkeä.\n\nNUMENTO\n\nPääkaupunkiseudulta ponnistava Numento on yksi suomalaisen modernin progressiivisen melodisen death metalin kiinnostavimmista nimistä. Yhtyeen tavaramerkkejä ovat voimakaslatauksiset sävellykset, äärimetallista ammentava ilmaisu sekä vokalisti Katrin poikkeuksellinen monipuolisuus, jossa oopperalaulu, puhtaat vokaalit ja vaikuttavat örinät kohtaavat. Myös sähkökanteleella on oma tärkeä roolinsa yhtyeen tunnistettavassa soundimaailmassa. Numento on kerännyt ylistystä energisistä live-esiintymisistään, voittanut Tuska-torstai -bändikilpailun sekä saavuttanut kansainvälistä menestystä Wacken Metal Battlen finaalissa. Vuonna 2024 julkaistu The Antimatter Fantasy nosti yhtyeen uudelle tasolle, ja loppuvuodesta 2026 julkaistu The Crown of Malevolence -EP osoittaa nousukiidon jatkuvan edelleen.\n\nODDLAND\n\nTurkulainen Oddland on kotimaisen progressiivisen metallin arvostetuimpia nimiä. Vuodesta 2003 asti toiminut yhtye tunnetaan kunnianhimoisesta musiikistaan, jossa raskaat riffit, tekninen soitanta, vahvat melodiat ja suuret tunnelmat yhdistyvät saumattomasti. Useita Euroopan-kiertueita tehnyt yhtye on julkaissut neljä studioalbumia, joista tuorein Unilluminate to Illuminate ilmestyi vuonna 2026 Frontiers Musicin kautta. Albumi esittelee Oddlandin voimakkaimmillaan: samaan aikaan raskaana, herkkänä, teknisenä ja helposti lähestyttävänä. Yhtye on jakanut lavoja muun muassa Soenin, Persefonen, Wolverinen ja Mother of Millionsin kanssa, ja See You In Hell –klubilla luvassa on täysimittainen annos progressiivista metallia kansainvälisellä tasolla.\n\nSOULCAGE\n\nHelsinkiläinen Soulcage tekee paluun pitkän tauon jälkeen uudistuneella kokoonpanolla. Yhtyeen musiikissa progressiivinen rock, raskaat riffit, elektroniset äänimaisemat ja tarttuvat melodiat yhdistyvät persoonalliseksi kokonaisuudeksi, joka ei kumarra turhia raja-aitoja. Kokoonpanon jäsenillä on kokemusta muun muassa yhtyeistä Apocalyptica, The Solitude, Malpractice, Fireal ja Overhead, ja bändi valmistautuu julkaisemaan uuden albuminsa vuoden 2027 aikana. See You In Hell –klubi tarjoaa harvinaisen mahdollisuuden nähdä Soulcagen uuden aikakauden livenä.\n\nLiput ennakkoon 15 €: https://www.tiketti.fi/numento-oddland-soulcage-bar-loose-helsinki-lippuja/123578\n\n. . .ovelta 18 € (+3,5 € eteispalvelumaksu).",
+    "ticketUrl": "https://www.tiketti.fi/numento-oddland-soulcage-bar-loose-helsinki-lippuja/123578",
+    "image": "https://barloose.com/wp-content/uploads/2026/12/1200-x-630-Maalis-2026.jpg",
+    "ageLimit": "K-18",
+    "price": "15 €",
+    "lineup": [
+      {
+        "id": "band-dec31bdd",
+        "artist": "Numento",
+        "stageTime": "",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/25/a7/2625a7d0-a6ba-ccf5-13fc-8e5cd31eb437/mzaf_17373961729068983503.plus.aac.p.m4a",
+        "previewCheckedAt": "2026-12-17",
+        "appleMusicUrl": "https://music.apple.com/us/album/equinox/1747703941?i=1747703946&uo=4"
+      },
+      {
+        "id": "band-33cf9778",
+        "artist": "Oddland",
+        "stageTime": ""
+      },
+      {
+        "id": "band-bce87a40",
+        "artist": "Soulcage",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "endTime": "2027-03-20T21:30:00.000Z",
+    "descriptions": {
+      "fi": "Maaliskuun See You In Hell -klubi kokoaa Bar Looseen kolme laadukasta kotimaista progressiivisen metallin nimeä, jotka lähestyvät raskasta musiikkia täysin omista kulmistaan. Lavalle nousee kolme omaleimaista yhtyettä, jotka edustavat suomalaisen progemetallin terävintä kärkeä.\n\nNUMENTO\n\nPääkaupunkiseudulta ponnistava Numento on yksi suomalaisen modernin progressiivisen melodisen death metalin kiinnostavimmista nimistä. Yhtyeen tavaramerkkejä ovat voimakaslatauksiset sävellykset, äärimetallista ammentava ilmaisu sekä vokalisti Katrin poikkeuksellinen monipuolisuus, jossa oopperalaulu, puhtaat vokaalit ja vaikuttavat örinät kohtaavat. Myös sähkökanteleella on oma tärkeä roolinsa yhtyeen tunnistettavassa soundimaailmassa. Numento on kerännyt ylistystä energisistä live-esiintymisistään, voittanut Tuska-torstai -bändikilpailun sekä saavuttanut kansainvälistä menestystä Wacken Metal Battlen finaalissa. Vuonna 2024 julkaistu The Antimatter Fantasy nosti yhtyeen uudelle tasolle, ja loppuvuodesta 2026 julkaistu The Crown of Malevolence -EP osoittaa nousukiidon jatkuvan edelleen.\n\nODDLAND\n\nTurkulainen Oddland on kotimaisen progressiivisen metallin arvostetuimpia nimiä. Vuodesta 2003 asti toiminut yhtye tunnetaan kunnianhimoisesta musiikistaan, jossa raskaat riffit, tekninen soitanta, vahvat melodiat ja suuret tunnelmat yhdistyvät saumattomasti. Useita Euroopan-kiertueita tehnyt yhtye on julkaissut neljä studioalbumia, joista tuorein Unilluminate to Illuminate ilmestyi vuonna 2026 Frontiers Musicin kautta. Albumi esittelee Oddlandin voimakkaimmillaan: samaan aikaan raskaana, herkkänä, teknisenä ja helposti lähestyttävänä. Yhtye on jakanut lavoja muun muassa Soenin, Persefonen, Wolverinen ja Mother of Millionsin kanssa, ja See You In Hell –klubilla luvassa on täysimittainen annos progressiivista metallia kansainvälisellä tasolla.\n\nSOULCAGE\n\nHelsinkiläinen Soulcage tekee paluun pitkän tauon jälkeen uudistuneella kokoonpanolla. Yhtyeen musiikissa progressiivinen rock, raskaat riffit, elektroniset äänimaisemat ja tarttuvat melodiat yhdistyvät persoonalliseksi kokonaisuudeksi, joka ei kumarra turhia raja-aitoja. Kokoonpanon jäsenillä on kokemusta muun muassa yhtyeistä Apocalyptica, The Solitude, Malpractice, Fireal ja Overhead, ja bändi valmistautuu julkaisemaan uuden albuminsa vuoden 2027 aikana. See You In Hell –klubi tarjoaa harvinaisen mahdollisuuden nähdä Soulcagen uuden aikakauden livenä."
+    }
+  },
+  {
+    "id": "tavastia-2027-03-24-1900-crownshift",
+    "title": "CROWNSHIFT",
+    "venue": {
+      "name": "Tavastia-klubi",
+      "address": "Urho Kekkosen katu 4-6, Helsinki"
+    },
+    "date": "2027-03-24T17:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/crownshift-tavastia-klubi-helsinki-lippuja/123480",
+    "image": "",
+    "ageLimit": "K-18",
+    "price": "28 €",
+    "lineup": [
+      {
+        "id": "band-7ecfc36b",
+        "artist": "Crownshift",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Suomalaisen metallin kokeneet tekijät yhdistävät melodisen ja modernin teknisen metallin omaksi tunnistettavaksi soundikseen. Yhtyeen odotettu kakkosalbumi \"The Shadows We Buried” julkaistaan Nuclear Blastin kautta 29.1.2027. Albumi soi livenä täydellä voimalla keväällä 2027.\n\nCrownshift on nelihenkinen yhtye, jonka jäsenillä on vuosien kokemus kotimaisen metallin eturivistä, muun muassa Northerista, Children of Bodomista, Finntrollista ja Wintersunista. Bändin soundi rakentuu tarttuvien melodioiden ja tinkimättömän live-soiton varaan. Tekninen tarkkuus on kasvanut yhtyeen omaksi allekirjoitukseksi, joka erottuu selvästi muusta kotimaisesta kentästä."
+    }
+  },
+  {
+    "id": "aaniwalli-2027-03-25-room-1-hatefeast-metal-festival",
+    "title": "Hatefeast Metal Festival",
+    "venue": {
+      "name": "Ääniwalli",
+      "address": "Pälkäneentie 13, Helsinki"
+    },
+    "date": "2027-03-25T16:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/hatefeast-metal-festival-aaniwalli-helsinki-lippuja/123204",
+    "image": "https://aaniwalli.fi/_astro/hatefeast_27.BZsIsS-1_1O1BOs.jpg",
+    "ageLimit": "K-18",
+    "price": "39 €",
+    "lineup": [
+      {
+        "id": "band-1797633278436",
+        "artist": "NAILED TO OBSCURITY",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797633285429",
+        "artist": "SHAPE OF DESPAIR",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797633291595",
+        "artist": "VERMILIA",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797633295976",
+        "artist": "SHADE EMPIRE",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Suomessa vuonna 2022 Helsingin jäähallissa edellisen kerran esiintynyt saksalaisen death/doom-metallin kärkinimi Nailed to Obscurity toimii kiertueen pääesiintyjänä. Kyseessä on yhtyeen ensivisiitti Suomessa viimeisimmän Generation of the Void - albumin julkaisun jälkeen.\n\nKotimaista funeral doom -osastoa kiertueella edustava Shape of Despair on genressään tunnetuimpia ja arvostetuimpia yhtyeitä. Festivaalin järjestäjänä toimiva Shade Empire juhlii kymmenen vuoden ikään ennättänyttä Poetry of the Ill-Minded -levyä, ja esittää sen ensimmäistä kertaa livenä kokonaisuudessaan.\n\nVuoden 2025 Hatefeastistakin tuttu Vermilia tuo iltoihin pohjoisen luonnon mystiikkaa black metalin sävyihin puettuna."
+    }
+  },
+  {
+    "id": "clubunderground-2027-03-19-warfarer-tba-tba",
+    "title": "Warfarer",
+    "venue": {
+      "name": "Club Underground",
+      "address": "Muusantori 5, Helsinki"
+    },
+    "date": "2027-03-19",
+    "description": "",
+    "ticketUrl": "",
+    "image": "",
+    "ageLimit": "K-18",
+    "price": "10 €",
+    "lineup": [
+      {
+        "id": "band-ea62131e",
+        "artist": "Warfarer",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z"
+  },
+  {
+    "id": "barloose-8829",
+    "title": "KAFF – The Celebration of 40 Years of Crazy Nights and 50 Years of Love Gun",
+    "venue": {
+      "name": "Bar Loose",
+      "address": "Annankatu 21, Helsinki"
+    },
+    "date": "2027-03-26T18:00:00.000Z",
+    "description": "KAFF juhlistaa ensi vuonna pyöreitä vuosia täyttäviä KISS-klassikkolevyjä esittämällä ne molemmat kokonaisuudessaan, höystettyinä muutamilla kumpaankin levyyn liittyvillä harvinaisuuksilla. Lavalla tullaan illan aikana näkemään myös vierailevia vokalisteja, joista ilmoitellaan lisää myöhemmin.",
+    "ticketUrl": "https://barloose.com/live/kaff-the-celebration-of-40-years-of-crazy-nights-and-50-years-of-love-gun/",
+    "image": "https://barloose.com/wp-content/uploads/2026/09/KAFF.jpg",
+    "ageLimit": "K-18",
+    "price": "",
+    "lineup": [
+      {
+        "id": "band-d54eab9a",
+        "artist": "KAFF",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "KAFF juhlistaa ensi vuonna pyöreitä vuosia täyttäviä KISS-klassikkolevyjä esittämällä ne molemmat kokonaisuudessaan, höystettyinä muutamilla kumpaankin levyyn liittyvillä harvinaisuuksilla. Lavalla tullaan illan aikana näkemään myös vierailevia vokalisteja, joista ilmoitellaan lisää myöhemmin."
+    }
+  },
+  {
+    "id": "aaniwalli-2027-04-03-room-1-havukruunu-surujen-suomi-tour-2027-cryptic-hatred",
+    "title": "HAVUKRUUNU – SURUJEN SUOMI TOUR 2027 + Cryptic Hatred",
+    "venue": {
+      "name": "Ääniwalli",
+      "address": "Pälkäneentie 13, Helsinki"
+    },
+    "date": "2027-04-03T15:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/havukruunu-cryptic-hatred-aaniwalli-helsinki-lippuja/123467",
+    "image": "https://aaniwalli.fi/_astro/havukruunu_aw_www.w5REQGG6_ZS802J.jpg",
+    "ageLimit": "K-18",
+    "price": "28 €",
+    "lineup": [
+      {
+        "id": "band-3b41cb9f",
+        "artist": "Havukruunu",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797633656490",
+        "artist": "Cryptic Hatred",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Suomessa ja maailmalla jatkuvasti kasvavaa kulttisuosiota nauttiva Havukruunu on omalaatuinen nimi, jonka musiikin vetovoima pohjautuu perinteisen heavy metalin yhdistämisestä vahvoihin black metal -vaikutteisiin. Tämä itsepäisesti omaa polkuaan kulkeva yhtye tunnetaan ilmaisuvoimastaan, joka pääsee parhaiten oikeuksiinsa live-esiintymisissä.\n\nHavukruunu on julkaissut urallaan neljä pitkäsoittoa, joista viimeisin Tavastland ilmestyi vuonna 2025. Levy palkittiin seuraavana vuonna Vuoden metalli -Emmalla. Yhtyeen seuraava julkaisu on livelevy, joka ilmestyy pitkäperjantaina 26. maaliskuuta 2027.\n\nVuosi 2027 on Havukruunun toisen täyspitkän albumin Kelle Surut Soi (2017) 10-vuotisjuhlavuosi. Merkkipaalua kunnioittaakseen yhtye tuo settilistaan takaisin pitkään poissa olleita kappaleita kyseiseltä levyltä.\n\nKieroutuneina apumiehinä maamme väkivahvan ja armottoman väestön riivaamisessa toimii koko kiertueen ajan Cryptic Hatred.\n\nCryptic Hatred juhlii kiertueella 2. huhtikuuta ilmestyvää albumiaan Existential Aggression. Tulevalla levyllä on mukana tiukkaa ja raakaa energiaa sekä riffipainotteisuutta ja tarkkaa ilmaisua.\n\nCryptic Hatred on kehittänyt ilmaisuaan kaikissa suunnissa. Tulevasta levystä on tehty iso, väkevä ja väkivaltainen sekä samalla kolkko ja aggressiivinen."
+    }
+  },
+  {
+    "id": "bandsintown-109197638",
+    "title": "Mastodon",
+    "venue": {
+      "name": "Helsingin jäähalli",
+      "address": "Nordenskiöldinkatu 11-13, Helsinki"
+    },
+    "date": "2027-04-16T16:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.ticketmaster.fi/event/mastodon-the-poisonous-weapons-tour-lippuja/1027388145",
+    "image": "",
+    "ageLimit": "",
+    "price": "79 €",
+    "lineup": [
+      {
+        "id": "band-953f6ab0",
+        "artist": "Mastodon",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797633787772",
+        "artist": "Monolord",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Yhdysvaltalainen metalliyhtye Mastodon saapuu Helsingin jäähalliin perjantaina 16. huhtikuuta 2027. Grammy-palkittu yhtye nähtiin Suomessa viimeksi vuonna 2017, jolloin se esiintyi yhtenä Tuska-festivaalin pääesiintyjänä.\n\nAtlantasta lähtöisin oleva Mastodon tunnetaan raskasta metallia ja progressiivista rockia yhdistelevästä omaleimaisesta soundistaan sekä kunnianhimoisista albumeistaan. Vuonna 2000 perustettu yhtye on noussut yhdeksi aikamme arvostetuimmista raskaan musiikin kokoonpanoista.\n\nMastodonin läpimurtolevyihin kuuluva Leviathan nousi Rolling Stonen kaikkien aikojen parhaiden metallialbumien listalle. Yhtye on sittemmin julkaissut muun muassa albumit Crack the Skye, The Hunter, Once More ’Round the Sun ja Emperor of Sand. Viimeksi mainitulta albumilta löytyvä ”Sultan’s Curse” palkittiin Grammylla parhaana metalliesityksenä.\n\nVuonna 2024 Mastodon juhlisti Leviathanin 20-vuotista taivalta areenakiertueella Lamb of Godin kanssa. Yhtyeen tuorein albumi Marrow Deep ilmestyi vuonna 2026, ja sen single ”Your Ghost Again” sai Grammy-ehdokkuuden.\n\nMastodonin lämmittelijänä nähdään ruotsalainen heavy rock- ja doom-yhtye Monolord. Göteborgista ponnistava kolmikko tunnetaan massiivisista riffeistään, murskaavasta fuzz-soundistaan ja hypnoottisen toisteisesta, raskaasta ilmaisustaan."
+    }
+  },
+  {
+    "id": "bandsintown-109230600",
+    "title": "Brymir",
+    "venue": {
+      "name": "Kannusali",
+      "address": ""
+    },
+    "date": "2027-05-08T16:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.lippu.fi/artist/brymir/brymir-support-k-18-4304042/#calendar-start=2027-05",
+    "image": "",
+    "ageLimit": "18",
+    "price": "24 €",
+    "lineup": [
+      {
+        "id": "band-39f2b885",
+        "artist": "Brymir",
+        "stageTime": "",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/12/05/ee120529-3aa3-c2aa-87d1-c609b068b7b5/mzaf_14362628721016319643.plus.aac.p.m4a",
+        "previewCheckedAt": "2026-11-20",
+        "appleMusicUrl": "https://music.apple.com/us/album/sleipnir/6776294462?i=6776294468&uo=4"
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Melodisen death metalin nopeimpiin, kauneimpiin ja raskaimpiin yhtyeisiin kuuluva Brymir suuntaa kattavalle Euroopan kiertueelle keväällä 2027, unohtamatta kuitenkaan kotimaisia fanejaan. Suomessa yhtye tekee myös muutaman headline-vedon keväällä 2027. Kiertue päättyy Espoon Kannusaliin 8. päivä toukokuuta 2027. Illan avaajabändi julkaistaan myöhemmin. Liput keikalle ovat myynnissä nyt!\n\nMahtipontisista melodioista, hengästyttävän nopeista temmoista ja sopivan typerästä hölmöilystä tunnettu Brymir on palannut ryminällä keikkalavoille. Yhtyeen viides täysimittainen albumi “What We Leave Behind” ilmestyi 2. päivä lokakuuta 2026, täyttäen kaikki odotukset ja enemmänkin. Hanki liput ja hyppää mukaan Fish Pittiin!"
+    }
+  },
+  {
+    "id": "bandsintown-109104656",
+    "title": "David Reece, Bangalore Choir",
+    "venue": {
+      "name": "On The Rocks",
+      "address": "Mikonkatu 15, Helsinki"
+    },
+    "date": "2027-05-14T16:00:00.000Z",
+    "description": "",
+    "ticketUrl": "",
+    "image": "",
+    "ageLimit": "",
+    "price": "",
+    "lineup": [
+      {
+        "id": "band-13641758",
+        "artist": "David Reece",
+        "stageTime": ""
+      },
+      {
+        "id": "band-0e3a1c98",
+        "artist": "Bangalore Choir",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "endTime": "2027-05-14T20:30:00.000Z"
+  },
+  {
+    "id": "tavastia-2027-05-17-1900-sunn-o-amplify-life-2027-tour",
+    "title": "SUNN O))) - 'AMPLIFY LIFE' 2027 TOUR",
+    "venue": {
+      "name": "Tavastia-klubi",
+      "address": "Urho Kekkosen katu 4-6, Helsinki"
+    },
+    "date": "2027-05-17T16:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/sunn-o-tavastia-klubi-helsinki-lippuja/123031",
+    "image": "",
+    "ageLimit": "K-18",
+    "price": "53,50 €",
+    "lineup": [
+      {
+        "id": "band-050966a2",
+        "artist": "SUNN O)))",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Vuonna 1988 Los Angelesissa perustettu Sunn O))) julkaisi kymmenennen, yhtyeen omaa nimeä kantavan studioalbumin viime keväänä Sub Pop -levymerkin kautta. Washingtonissa tuottaja Brad Woodin kanssa taltioitu albumi on O'Malleyn ja Andersonin mukaan saanut inspiraationsa mm. äänitysstudiota ympäröivästä luonnosta sekä brittikirjailija Robert Macfarlanen Is A River Alive?-teoksesta. Duon mukaan levyn äänittämiseen syntyi rutiini, jossa aamut ja päivät kuluivat metsässä patikoiden ja illalla musiikkia äänittäen. Levylle päätyi myös luonnon ääniä ja ympäröiviä metsiä käytettiin luonnon omana studiona. Albumi on ensimmäinen Sunn O)))-albumi jolla ei kuulla vierailevia artisteja, vaan O'Malley ja Anderson vastaavat kaikista instrumenteista. Levyn kansitaide on legendaarisen taidemaalarin Mark Rothkon käsialaa."
+    }
+  },
+  {
+    "id": "clubunderground-2027-06-04-stormgrey-lt-bloodride-tba",
+    "title": "Stormgrey (LT), Bloodride",
+    "venue": {
+      "name": "Club Underground",
+      "address": "Muusantori 5, Helsinki"
+    },
+    "date": "2027-06-04",
+    "description": "",
+    "ticketUrl": "",
+    "image": "",
+    "ageLimit": "K-18",
+    "price": "10 €",
+    "lineup": [
+      {
+        "id": "band-0fe06d63",
+        "artist": "Stormgrey",
+        "stageTime": ""
+      },
+      {
+        "id": "band-26df156c",
+        "artist": "Bloodride",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z"
+  },
+  {
+    "id": "on-the-rocks-20270731-blaze-bayley-gbr-iron-maiden-anniversary-t",
+    "title": "BLAZE BAYLEY (GBR) – IRON MAIDEN ANNIVERSARY TOUR 2027, ABSOLVA (GBR)",
+    "venue": {
+      "name": "On The Rocks",
+      "address": "Mikonkatu 15, Helsinki"
+    },
+    "date": "2027-07-31T17:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.rocks.fi/tapahtumat/blaze-bayley-gbr-iron-maiden-anniversary-tour-2027-absolva-gbr/",
+    "image": "https://www.rocks.fi/wp-content/uploads/2026/12/blazebayley-tiketti2-435x326.jpg",
+    "ageLimit": "",
+    "price": "36 €",
+    "lineup": [
+      {
+        "id": "band-efd59742",
+        "artist": "Blaze Bayley",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797634690450",
+        "artist": "Absolva",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Legendaarisen Iron Maidenin vokalistina tunnetuksi tulleen Blaze Bayleyn ”Iron Maiden Anniversary” -keikoilla kuullaan kappaleita albumeilta “The X Factor”, “Virtual XI” sekä “Best of the Beast”. Liput nyt myynnissä Tiketissä!\n\nBlaze Bayley (s. 1963) aloitti ammattimaisen musiikkiuransa Wolfsbane -yhtyeessä vuonna 1984. Englantilaislaulaja nousi maailmanlaajuiseen suosioon, kun hänet valittiin satojen ehdokkaiden joukosta Iron Maidenin laulajaksi vuonna 1994. Hän oli mukana ”The X Factor” ja ”Virtual XI” -albumeilla ja kiersi yhtyeen kanssa vuosina 1994-1999.\n\nIron Maidenin jälkeen Bayley on luonut soolouraa, jonka aikana hän on julkaissut 14 täyspitkää studioalbumia sekä lukuisia livealbumeja, live-DVD -julkaisuja ja kokoelmia. Hän on myös saavuttanut arvostusta yhtenä musiikkikentän ahkerimmista kiertueartisteista. Bayley tunnetaankin itsenäisenä artistina, joka on omistautunut työlleen ja luonut poikkeuksellisen vahvan yhteyden faneihinsa.\n\nBlaze Bayley vieraili On The Rocksissa viimeksi syksyllä 2025, jolloin molemmat “The X Factor” -albumin 30-vuotisjuhlakeikat myytiin nopeasti loppuun. Nyt kannattaa siis olla ajoissa liikkeellä!\n\nIllan avaa brittiläinen hard rock/melodinen metalliyhtye ABSOLVA. Seitsemän albumia ja kaksi livelevyä julkaissut yhtye on kiertänyt jo 15 vuoden ajan ympäri Isoa-Britanniaa, Eurooppaa ja Etelä-Amerikkaa ja kerännyt itselleen vankan ja uskollisen fanikunnan."
+    }
+  },
+  {
+    "id": "bandsintown-109218419",
+    "title": "Meshuggah",
+    "venue": {
+      "name": "Helsingin jäähalli",
+      "address": "Nordenskiöldinkatu 11-13, Helsinki"
+    },
+    "date": "2027-08-25T15:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.ticketmaster.fi/event/meshuggah-the-forty-year-anomaly-w-cult-of-luna-vildhjarta-lippuja/1722152315",
+    "image": "",
+    "ageLimit": "",
+    "price": "73 €",
+    "lineup": [
+      {
+        "id": "band-977e19e9",
+        "artist": "Meshuggah",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797634775022",
+        "artist": "Cult of Luna",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797634803099",
+        "artist": "Vildhjarta",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Meshuggah kuuluu modernin metallimusiikin vaikutusvaltaisimpiin yhtyeisiin. Yhtyeen tunnistettavassa soundissa yhdistyvät monimutkaiset rytmit, raskaat riffit ja hypnoottinen toisto.\n\nUumajassa vuonna 1987 perustettu yhtye on lähes neljän vuosikymmenen ajan haastanut raskaan musiikin rajoja. Albumit Destroy Erase Improve, Chaosphere ja Nothing loivat pohjaa Meshuggahin omaleimaiselle ilmaisulle, ja kappaleista kuten Bleed, Rational Gaze ja Demiurge on tullut yhtyeen tuotannon tunnettuja teoksia.\n\nYhtyeen yhdeksäs studioalbumi Immutable julkaistiin vuonna 2022. Meshuggah tunnetaan myös voimakkaasta live-esityksestään, jossa raskas äänimaailma ja tarkasti musiikin mukana kulkeva valoshow tekevät konserteista kokonaisvaltaisen elämyksen.\n\nHelsingin konsertin vieraina esiintyvät Cult of Luna ja Vildhjarta."
+    }
+  },
+  {
+    "id": "kulttuuritalo-2027-09-30-moi-dix-mois-25e-anniversaire-the-world-tour-2027",
+    "title": "MOI DIX MOIS – 25E ANNIVERSAIRE THE WORLD TOUR 2027",
+    "venue": {
+      "name": "Kulttuuritalo",
+      "address": "Sturenkatu 4, Helsinki"
+    },
+    "date": "2027-09-30T16:00:00.000Z",
+    "description": "",
+    "ticketUrl": "",
+    "image": "",
+    "ageLimit": "",
+    "price": "50 €",
+    "lineup": [
+      {
+        "id": "band-1eb11050",
+        "artist": "MOI DIX MOIS",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "en": "Moi dix Mois is a sound project whose lyrics, composition, programming and arrangements are created by Mana (guitar), leader of MALICE MIZER, currently on hiatus. Moi dix Mois was launched on March 19, 2002, Mana’s birthday.\n\n”Moi dix Mois” is French. ”Moi” means ”me”, meaning Mana. ”Dix” stands for the number 10: the 1 represents a beginning, and the 0 represents eternity and infinite possibilities. ”Dix mois” means ten months, the time a fetus takes to grow before it is born, and so it signifies birth and a new beginning. Moi dix Mois is a name coined by Mana.\n\nIn pursuit of his own music, Mana fuses opposites (the classical and the avant-garde, elegance and madness, construction and destruction) to create stimulating music unlike anything before. Mana Project expresses a unique, fantastical world through symphonic sound of violent and beautiful sorrow. It blends dark, gothic, classical, metal and industrial elements.",
+      "fi": "Moi dix Mois on musiikkiprojekti, jonka sanoituksista, sävellyksistä, ohjelmoinnista ja sovituksista vastaa Mana (kitara). Mana tunnetaan myös toistaiseksi tauolla olevan MALICE MIZER -yhtyeen johtohahmona. Moi dix Mois perustettiin 19. maaliskuuta 2002, Manan syntymäpäivänä.\n\nNimi ”Moi dix Mois” on peräisin ranskan kielestä. ”Moi” tarkoittaa ”minua” ja viittaa Manaan. ”Dix” tarkoittaa lukua kymmenen: numero 1 symboloi alkua ja 0 ikuisuutta sekä rajattomia mahdollisuuksia. ”Dix mois” tarkoittaa kymmentä kuukautta, mikä viittaa lapsen kehitykseen kohdussa ennen syntymää. Näin nimi symboloi syntymää ja uutta alkua. Moi dix Mois on Manan itse keksimä nimi.\n\nOmaa musiikillista näkemystään toteuttaessaan Mana yhdistelee vastakohtia, kuten klassista ja avantgardistista, eleganssia ja hulluutta sekä rakentamista ja tuhoa. Näistä aineksista syntyy ainutlaatuista ja kiehtovaa musiikkia, jollaista ei ole aiemmin kuultu. Manan projekti luo väkevän sinfonisen sointimaailman kautta omanlaisensa, fantasianomaisen todellisuuden, jossa kauneus ja raastava suru kietoutuvat yhteen. Musiikissa yhdistyvät tummanpuhuvat goottivaikutteet sekä klassisen musiikin, metallin ja industrialin elementit."
+    }
+  },
+  {
+    "id": "aaniwalli-2027-11-14-room-1-septicflesh-gr-old-man-s-child-no-hellripper-sco",
+    "title": "Septicflesh (GR), Old Man’s Child (NO), Hellripper (SCO)",
+    "venue": {
+      "name": "Ääniwalli",
+      "address": "Pälkäneentie 13, Helsinki"
+    },
+    "date": "2027-11-14T17:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/septicflesh-old-man-s-child-hellripper-aaniwalli-helsinki-lippuja/123226",
+    "image": "https://aaniwalli.fi/_astro/septicflesh27-www.KadQxLqJ_Z1iMRWt.jpg",
+    "ageLimit": "18",
+    "price": "39,90 €",
+    "lineup": [
+      {
+        "id": "band-1206c6cd",
+        "artist": "Septicflesh",
+        "stageTime": ""
+      },
+      {
+        "id": "band-5eab966b",
+        "artist": "Old Man’s Child",
+        "stageTime": ""
+      },
+      {
+        "id": "band-f523db6a",
+        "artist": "Hellripper",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Raskas musiikki ei ole sunnuntaina 14. marraskuuta tavanomaista, yksinkertaista tai edes “kivaa” Helsingin Ääniwallissa. Kansainvälisen ja miellyttävän haastavan tapahtuman tähdet ovat kreikkalainen Septicflesh, norjalainen Old Man’s Child ja skotlantilainen Hellripper.\n\nVuonna 1990 perustettu Septicflesh yhdistää musiikissaan raskaan death metal -pohjan ja sinfonisen mahtipontisuuden. Yhtyeen vahvuus on luoda elokuvamainen tunnelma, jossa yhdistyvät itämaiset sävyt, synkkyys, aggressiivisuus ja melodisuus.\n\nSepticflesh työstää tällä hetkellä seuraavaa pitkäsoittoaan, joten on hyvin mahdollista, että marraskuussa Helsingissä kuullaan myös aivan upouutta kreikkalaista heavyä.\n\nOld Man’s Child on soittanut sitä itseään, eli norjalaista black metal -paahtoa vuodesta 1993. Urallaan bändi on ollut pitkillä tauoilla, koska Old Man’s Childin kitaristi ja biisintekijä Galder vaikutti myös mustan metallin superbändissä Dimmu Borgir vuosina 2000-2024.\n\nGalder ja Old Man’s Child palasivat keikkalavoille vuonna 2025. Yhtye on kiertänyt maailmaa aktiivisesti sen jälkeen. Mukana bändissä on myös toinen alkuperäisjäsen, rumpali Tjodalv. Huhujen mukaan Old Man’s Child suunnittelee uutta albumia, mikä olisi ensimmäinen sitten vuoden 2009.\n\nVuonna 2014 Skotlannin ylämailla perustettu yhden miehen black- ja speed metal -yhtye Hellripper pohjaa materiaalinsa klassiseen 1980-luvun mustaan metalliin. Mies Hellripper-nimen takana on James McBain, joka maustaa biisejään ylämaan taioilla.\n\nHellripperin maailmassa on noituutta ja yliluonnollisia asioita. Myös Skotlannin historia, legendat ja jylhä maisema kuuluvat kappaleissa. Nopea, kovaääninen ja periksiantamaton black’n’roll varmistaa, että Helsingin marraskuussa kaikki aistit pysyvät avoinna."
+    }
+  },
+  {
+    "id": "aaniwalli-2027-03-20-room-1-kaunis-kuolematon-aeonian-sorrow",
+    "title": "Kaunis Kuolematon, Aeonian Sorrow",
+    "venue": {
+      "name": "Ääniwalli",
+      "address": "Pälkäneentie 13, Helsinki"
+    },
+    "date": "2027-03-20T16:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/kaunis-kuolematon-aeonian-sorrow-aaniwalli-helsinki-lippuja/123014",
+    "image": "https://aaniwalli.fi/_astro/kaunis_kuolematon_aw_www.BSLTE4IG_yzMF0.jpg",
+    "ageLimit": "K-18",
+    "price": "26 €",
+    "lineup": [
+      {
+        "id": "band-f42ab385",
+        "artist": "Kaunis Kuolematon",
+        "stageTime": ""
+      },
+      {
+        "id": "band-5249562d",
+        "artist": "Aeonian Sorrow",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Kiertueen livesettiin sekoitetaan nykytuotannon lisäksi normaalia painokkaammin ’Vapaus’ levyn tuotantoa, joka luo ainutlaatuisen livekokemuksen ja juhlistaa albumin kymmenvuotista taivalta."
+    }
+  },
+  {
+    "id": "skenesali-20270319-androids-devil-dog-road-karahka",
+    "title": "Androids, Devil Dog Road, Karahka",
+    "venue": {
+      "name": "Skenesali",
+      "address": "Jönsaksentie 6, Vantaa"
+    },
+    "date": "2027-03-19T18:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/androids-devil-dog-road-karahka-skenesali-vantaa-lippuja/123506",
+    "image": "",
+    "ageLimit": "18",
+    "price": "12 €",
+    "lineup": [
+      {
+        "id": "band-d0f8cbad",
+        "artist": "Androids",
+        "stageTime": ""
+      },
+      {
+        "id": "band-00da944e",
+        "artist": "Devil Dog Road",
+        "stageTime": ""
+      },
+      {
+        "id": "band-8fc76eaa",
+        "artist": "Karahka",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "ANDROIDS\n\nAndroids oli 1980-luvun lopulla aikansa edelläkävijä – yksi Suomen ensimmäisistä kansainvälisen tason melodista hard rockia ja glamia esittäneistä bändeistä. Yhtyeen ammatillinen laatu valettiin jo vuonna 1986 yhteisalbumilla \"Daydreamer\" rock-visionääri Johnny Lee Michaelsin kanssa. Levy julkaistiin Hanoi Rocks- ja HIM-manageri Seppo Vesterisen Yahoo-levymerkillä, ja bändi hioutui timanttiseksi live-esiintyjäksi Suosikki-lehden jättimäisellä Ms Young Finland '87 -kesäkiertueella.\n\nVaikka levy-yhtiön konkurssi keskeytti debyyttialbumin \"Let It All Out\" (1988) alkuperäisen lennon, vuonna 2008 australialainen SunCity Records julkaisi albumin uudelleen, ja se nousi genren harrastajien keskuudessa maailmanlaajuiseksi kulttiklassikoksi.\n\nVuonna 2026 Androids teki näyttävän paluun legendaarisen Tavastia-klubin lavalla. Alkuperäisjäsenten Tommy \"Scarlette\" Erikssonin (laulu/koskettimet) ja Yaran (rummut) luotsaama huippuryhmä osoitti, että bändi soi nyt energisemmin ja nälkäisemmin kuin koskaan. Täydellä Tavastialla loistavasti vastaanotetut uudet kappaleet todistivat bändin olevan huippuvedossa. Yhtye viimeistelee parhaillaan täysin uutta materiaalia sisältävää studioalbumiaan, jolta jo julkaistut sinkut ovat löytäneet nopeasti kuulijansa.\n\nVuosikymmenten jälkeen Androids ei tyydy pelkkään nostalgiaan. Uusi musiikki jatkaa 80-luvulla alkanutta tarinaa tuoreella otteella, alkuperäistä rockhenkeä unohtamatta.\n\nDEVIL DOG ROAD\n\nDevil Dog Road on rockyhtye Helsingistä, joka perustettiin vuonna 2009. Nimi on peräisin tienviitasta, jonka laulaja/kitaristi Hynde näki ajaessaan historiallista Route 66 -tietä lähellä Arizonassa, Yhdysvalloissa. Yhtye on julkaissut viisi albumia: Devil Dog Road (2014), Next Exit (2017), Drive And Out (2018), Keep Rock'n'Roll Alive (2021) ja Shut Up and Spin It (2026). Next Exit- ja Drive And Out -albumit äänitettiin molemmat Helsingissä, ne miksasi Eric \"Roscoe\" Ambel ja masteroi Mario Viele Brooklynissa, New Yorkissa. Keep Rock'n'Roll Alive -albumin miksauksen ja masteroinnin teki ruotsalainen Ola Ersfjord, joka on työskennellyt mm. yhtyeiden kuten Imperial State Electricin ja Lucifer kanssa. Uusimman albumin miksasi ja masteroi Petri Majuri, joka on työskennellyt mm. Hanoi Rocksin, Havana Blackin ja Michael Monroen kanssa.\n\nPerustamisestaan lähtien yhtye on keikkaillut tiiviisti ympäri Suomea klubeilla, ravintoloissa, festareilla ja yksityistilaisuuksissa. Devil Dog Road on rosoista soundia, tiukkaa soittoa ja katu-uskottavaa rock'n'roll-asennetta – ilman turhaa kiillotusta!\n\nKokoonpano:\n- Hynde Hynönen – laulu & kitara (The Zönk!, Back In Black)\n- Arto \"Pieni\" Iso-Antila – basso & taustalaulu (Hangman Jury, Juliet Jonesin Sydän)\n- Tommi Manninen – rummut & taustalaulu (The Milestones, Joe Doakes)\n\nKARAHKA\n\nKarahka on vuonna 2020 Järvenpäässä perustettu, raskasta rockia stoner- ja punk-vivahtein soittava yhtye.\n\nNelikko on julkaissut kaksi albumia: \"Dark side Of The Night\" vuonna 2024 sekä \"Modern Fanfares\" 2025, jolta julkaistiin myös musiikkivideo \"Try Harder\", joka on kerännyt YouTubessa satojatuhansia katselukertoja.\n\nTällä hetkellä bändi taltioi uutta albumiaan. Kyseiseltä albumilta jo julkaistu single \"Summer Hell\" nousi Spotifyn virallisen Local Pulse Houston -listan ykkössijalle.\n\nKotimaan keikkojen lisäksi Karahka tekee marraskuussa-26 minikiertueen Briteissä, ja tähtäin on vahvasti myös ulkomailla."
+    }
+  },
+  {
+    "id": "aaniwalli-2027-03-03-room-1-mikkey-dee-with-friends",
+    "title": "Mikkey Dee with Friends",
+    "venue": {
+      "name": "Ääniwalli",
+      "address": "Pälkäneentie 13, Helsinki"
+    },
+    "date": "2027-03-03T17:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/mikkey-dee-friends-aaniwalli-helsinki-lippuja/121939",
+    "image": "https://aaniwalli.fi/_astro/mikkeydeeawwwww.B-I9eYVz_Z2pxIqp.jpg",
+    "ageLimit": "K-18",
+    "price": "49 €",
+    "lineup": [
+      {
+        "id": "band-35ceff59",
+        "artist": "Mikkey Dee with Friends",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Yli 20 vuotta Motörheadin riveissä vaikuttanut ja nykyisin Scorpionsissa soittava rumpalilegenda Mikkey Dee tuo kokoonpanonsa Mikkey Dee with Friends Suomeen keväällä 2027.\n\nMikkey Dee tuo Motörheadin ikonisimmat kappaleet takaisin lavoille yhdessä basistina ja laulajana nähtävän Viktor Skattin sekä kitaristi William Dickbornin kanssa tarjoten ainutlaatuisen ja autenttisen mahdollisuuden nauttia Motörheadin kappaleista.\n\nMikkey Dee kiersi maailmaa Motörheadin riveissä yli kahden vuosikymmenen ajan ja oli mukana rakentamassa yhtyeen maailmanlaajuista menestystä. Yhtyeen tarinan päätyttyä Mikkey siirtyi Scorpionsin riveihin, jossa hän on jatkanut esiintymistä loppuunmyydyillä areenoilla ympäri maailmaa.\n\nMikkey Dee with Friends kunnioittaa Motörheadin perintöä energisillä ja tinkimättömillä live-esiintymisillä, joiden aikana kuullaan tutut kappaleet asenteella, voimalla ja alkuperäistä soundia kunnioittaen."
+    }
+  },
+  {
+    "id": "semifinal-2027-02-19-2000-lowhill-levyjulkkarit-in-thorns",
+    "title": "LOWHILL (LEVYJULKKARIT), IN THORNS",
+    "venue": {
+      "name": "Semifinal",
+      "address": "Urho Kekkosen katu 4-6, Helsinki"
+    },
+    "date": "2027-02-19T18:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/lowhill-levyjulkkarit-in-thorns-semifinal-helsinki-tickets/123479",
+    "image": "",
+    "ageLimit": "K-18",
+    "price": "15 €",
+    "lineup": [
+      {
+        "id": "band-fe109d24",
+        "artist": "Lowhill",
+        "stageTime": ""
+      },
+      {
+        "id": "band-9b295281",
+        "artist": "In Thorns",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z"
+  },
+  {
+    "id": "skenesali-20270206-grisforum-whisper-enragement-intubation-s-k18",
+    "title": "Grisforum, Whisper, Enragement, Intubation",
+    "venue": {
+      "name": "Skenesali",
+      "address": "Jönsaksentie 6, Vantaa"
+    },
+    "date": "2027-02-06T17:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/grisforum-whisper-enragement-intubation-skenesali-vantaa-lippuja/122411",
+    "image": "",
+    "ageLimit": "",
+    "price": "12 €",
+    "lineup": [
+      {
+        "id": "band-52e8ff02",
+        "artist": "Grisforum",
+        "stageTime": ""
+      },
+      {
+        "id": "band-dca258cd",
+        "artist": "Whisper",
+        "stageTime": ""
+      },
+      {
+        "id": "band-fb733dd0",
+        "artist": "Enragement",
+        "stageTime": ""
+      },
+      {
+        "id": "band-8e51d804",
+        "artist": "Intubation",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "GRISFORUM\n\nJuvanmalmilta nouseva GRISFORUM on vuonna 2024 perustettu espoolainen death-metal yhtye. Heidän musiikissaan on vaikutteita teknisestä ja brutaalista death metalista höystettynä progressiivisilla rakenteilla ja vanhan liiton riffagella. Oleelliset osat Grisforumin soundia on nopeat blastbeatit, slammahtavat riffit ja slap-bass -fillit.\n\nHeidän esikoisalbuminsa \"The Chronophage\" on reilut 50 minuuttia teknistä, armotonta prog-deathia joka sulattaa naamat ja pirstoo luut.\n\nWHISPER\n\nHelsingin syvistä onkaloista nouseva WHISPER soittaa vanhan liiton death metallia, johon on sekoitettu vivahteita progressiivisesta metallista ja melodisesta death metalista. Yhtye tarjoaa raikkaan ja uudenlaisen – mutta silti äärimmäisen synkän ja makaaberin näkemyksen genreen, joka on mädäntynyt jo vuosikymmenten ajan. Yhtyeen äänimaailmaa voisi parhaiten kuvailla yhdistelmäksi 90-luvun suomalaisen vanhan liiton death metalin tunnelmaa sekä suomalaista progressiivista metallia, melodista death metalia ja modernimpaa, kosmisia teemoja käsittelevää death metalia.\n\nENRAGEMENT\n\nVuonna 2014 julkaistusta Omnimalevolence of Man -debyytistään asti Enragement on löylyttänyt yleisöjä vihtaa säästämättä Suomessa ja useissa Euroopan maissa.\n\nEnragement sävyttää brutal death metallia monipuolisilla cross over -vaikuitteilla sekä kolmen vokalistin örinöillä, ärinöillä ja kurlutuksilla. Genrerajat rikkovalla lähestymistavallaan bändi luo biisejä, joissa itseään toistava monotonisuus on kaukana mutta äänimaailman äärirajat lähellä.\n\nValmistaudu säälimättömään mättöön, väännä nupit kaakkoon ja anna palaa. Enragement tarjoilee äänielämyksen, joka repii lihat luiden päältä ja tärykalvot korvista. Mielipuoliset blästit, suoliston suoristavat slämmit ja bläkkistä henkivä tunnelma tyydyttävät paatuneimmankin pitkätukan verenhimon.\n\nINTUBATION\n\nKuhmosta, kainuun syövereista nouseva INTUBATION räjäyttää tajunnan rajulla, rallaavalla ja harmonissella vanhan liiton old-school death metalilla. Yhtye on noussut suosioon suomen OSDM-piirejen nuorena lupauksena, ja he ovat jotain mitä ei kannata jättää välistä."
+    }
+  },
+  {
+    "id": "aaniwalli-2027-02-05-room-1-waltari-universum",
+    "title": "Waltari Universum",
+    "venue": {
+      "name": "Ääniwalli",
+      "address": "Pälkäneentie 13, Helsinki"
+    },
+    "date": "2027-02-05T17:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/waltari-universum-aaniwalli-helsinki-lippuja/122959",
+    "image": "https://aaniwalli.fi/_astro/waltari_universum_27_www.DRnW53Wg_Z1gIy8Y.jpg",
+    "ageLimit": "K-18",
+    "price": "36 €",
+    "lineup": [
+      {
+        "id": "band-2419f834",
+        "artist": "Waltari Universum",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Waltari jatkaa 40-vuotisen uransa juhlintaa marssittamalla lavalle tähtiä koko universumin täydeltä! Waltari Universum -keikoilla tutkitaan Waltarin avaruuksien syvyyksistä esiin nousevia helmiä sekä musiikillisesti että soittajien ja vierailijoiden muodossa. Tässä illassa lavalle nousee Waltarin nykyisen kokoonpanon lisäksi legendaariset kitaristit Sami Yli-Sirniö (Kreator), Jariot Lehtinen ja yllätysvieraana Cradle Of Filthin rumpali Martin Skaroupka!\n\nIllan aikana koetaan kaksi ainutlaatuista erikoissettiä:\n\nRARITIES – Nyt yleisö pääsee vaikuttamaan! Toivo harvemmin livenä kuultavia Waltari-biisejä ja saatat päästä kuulemaan oman suosikkisi lavalla.\n\nJAM & DUET WITH WALTARI – Waltarin omat hitit ja muut tutut biisit saavat uuden elämän, kun lavalle nousee lisää yllätyksellisiä vieraita jammailemaan bändin kanssa. Tässä osuudessa voi tapahtua mitä tahansa!\n\nLuvassa on ainutlaatuinen ilta täynnä yllätyksiä, harvinaisuuksia, yhteislaulua ja Waltarin tinkimätöntä energiaa.\n\nHyppää musiikilliselle matkalle kohti rock'n'rollin vapautta - Waltari Universumiin!"
+    }
+  },
+  {
+    "id": "bandsintown-109180713",
+    "title": "Extreme Vocal Night: Admire the Grim, Dead Undying, Umbraion",
+    "venue": {
+      "name": "Kulttuuritehdas Korjaamo",
+      "address": "Töölönkatu 51 A, Helsinki"
+    },
+    "date": "2027-02-04T17:30:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.lippu.fi/event/extreme-vocal-night-kulttuuritehdas-korjaamo-22419071/",
+    "image": "",
+    "ageLimit": "18",
+    "price": "15 €",
+    "lineup": [
+      {
+        "id": "band-0b96bfd9",
+        "artist": "Admire the Grim",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797635897492",
+        "artist": "Dead Undying",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1797635899881",
+        "artist": "Umbraion",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "endTime": "2027-02-04T21:30:00.000Z",
+    "descriptions": {
+      "fi": "Extreme Vocal Night\n\nÖrinää naisfronttibändien voimin! Extreme Vocal Night -illassa 4.2.2027 rähjäävät melodista death metallia soittava Admire the Grim, industrial death metallia tykittelevä Dead Undying sekä groove metalli -vaikutteinen Umbraion. Brutaalia metallienergiaa tulossa, tervetuloa!\n\nAdmire the Grim on ottanut nopean lähdön kohti maailmanlaajuista melodisen death metallin skeneä. Vuonna 2021 toimintansa aloittanut lappeenrantalainen yhtye yhdistelee musiikissaan aggressiivista kitarariffittelyä nopeatempoisiin vokaaleihin ja tuttu 90-luvun Göteborg-saundi yhdistyy uuden aallon suomalaisen metallin tyyliin. Bändi on tunnettu räjähtävästä lavaesiintymisestään ja viihdyttävistä, mukaansatempaavista keikoistaan.\n\nDead Undying on helsinkiläinen, keväällä 2023 perustettu industrial death metal -trio. Yhtye koostuu kahdesta huutolaulavasta naisvokalistista ja yhdestä tuottaja-konemuusikosta. Dead Undying -bändin esiintyminen ja musiikki puhkuvat raakaa energiaa ja death growlingia.\n\nUmbraion on Lappeenrannasta ponnistava metalliyhtye, jonka musiikki liikkuu monipuolisesti groove metalista melodiseen death metalliin. Yhtyeen soundin ytimessä ovat raskaat riffit, jossa tarttuvat melodiat nousevat esiin varjojen keskeltä. Yhtye rakentaa omaa tunnistettavaa soundiaan, jossa raskaus ja melodisuus kulkevat käsi kädessä, varjon rajamailla."
+    }
+  },
+  {
+    "id": "lepakkomies-rats-will-feast-hauraus-landscape-suicide",
+    "title": "RATS WILL FEAST + HAURAUS + LANDSCAPE SUICIDE",
+    "venue": {
+      "name": "Lepakkomies",
+      "address": "Helsinginkatu 1, Helsinki"
+    },
+    "date": "2027-01-30T18:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/rats-will-feast-hauraus-landscape-suicide-lepakkomies-lippuja/122718",
+    "image": "https://www.lepis.fi/wp-content/uploads/2026/11/snapinstato-911850920-18346086628273275-1168649953024383736-n-435x326.jpg",
+    "ageLimit": "18",
+    "price": "12 €",
+    "lineup": [
+      {
+        "id": "band-0c64528e",
+        "artist": "Rats Will Feast",
+        "stageTime": ""
+      },
+      {
+        "id": "band-1bbd0669",
+        "artist": "Hauraus",
+        "stageTime": ""
+      },
+      {
+        "id": "band-cc2955b2",
+        "artist": "Landscape Suicide",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Hardcoren kokeellista laitaa edustava Jyväskyläläinen RATS WILL FEAST saapuu Lepikseen kylmänä tammikuun viimeisenä lauantaina. Huhtikuussa uuden EP:nsä \"An Evocation\" julkaissut yhtye nähdään Lepiksessä kahden emoviolence yhtyeen Haurauden ja Landscape Suiciden kanssa. Luvassa on raskaita riffejä, äkkivääriä rytmejä, myllyä ja suuria tunteita."
+    }
+  },
+  {
+    "id": "on-the-rocks-20270129-sfp-presents-rotten-sound-dome-runner-crus",
+    "title": "SFP PRESENTS: ROTTEN SOUND, DOME RUNNER, CRUSTOFER",
+    "venue": {
+      "name": "On The Rocks",
+      "address": "Mikonkatu 15, Helsinki"
+    },
+    "date": "2027-01-29T18:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/tapahtuma/123414",
+    "image": "https://www.rocks.fi/wp-content/uploads/2026/12/rottensound-tammi26-rocks-768x470-1-435x326.jpg",
+    "ageLimit": "18",
+    "price": "20 €",
+    "lineup": [
+      {
+        "id": "band-5d4f6691",
+        "artist": "Rotten Sound",
+        "stageTime": ""
+      },
+      {
+        "id": "band-6d685022",
+        "artist": "Dome Runner",
+        "stageTime": ""
+      },
+      {
+        "id": "band-b2cb41d5",
+        "artist": "Crustofer",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z"
+  },
+  {
+    "id": "bandsintown-109279831",
+    "title": "Vermilia + Noiduin",
+    "venue": {
+      "name": "Kannusali",
+      "address": ""
+    },
+    "date": "2027-01-22T17:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.lippu.fi/artist/vermilia/",
+    "image": "",
+    "ageLimit": "18",
+    "price": "20 €",
+    "lineup": [
+      {
+        "id": "band-2aaeae26",
+        "artist": "Vermilia",
+        "stageTime": "",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/6a/9b/0e/6a9b0ef7-fe05-25f5-13a0-00f05ceff188/mzaf_7196253374485986167.plus.aac.p.m4a",
+        "previewCheckedAt": "2026-12-18",
+        "appleMusicUrl": "https://music.apple.com/us/album/marras/1633830337?i=1633830339&uo=4"
+      },
+      {
+        "id": "band-1797636128054",
+        "artist": "Noiduin",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Suomalaisen musiikkiskenen kuumimmat äärimetallin ja dark folkin nimet Vermilia & Noiduin saapuvat Espoon Kannusaliin luomaan ainutlaatuisen mystisen illan tammikuun kylmyyteen. Yhtyeet nähdään Espoon Kannusalissa perjantaina 22. päivä tammikuuta 2027. Liput keikalle myynnissä nyt!\n\nItsenäinen artisti Vermilia yhdistää pohjoista melankoliaa ja luonnon mystiikkaa äärimetallin vahvaan ilmaisuun, luoden ainutlaatuisia ja mieleenpainuvia äänimaailmoja. Intensiivinen ja vangitseva esiintyminen on tehnyt vaikutuksen yleisöihin niin kotimaassa kuin kansainvälisesti.\n\nDark folk -yhtye Noiduin tuo lavalle itserakennettujen perinneinstrumenttien ja suomalaisen mytologian äänimaailmojen shamanistisen yhdistelmän, saattaen yleisön transsiin live-esiintymisellään."
+    }
+  },
+  {
+    "id": "on-the-rocks-20270122-blame-me-levyjulkkarit-strale-balboa-son",
+    "title": "BLAME ME! (LEVYJULKKARIT), STRÅLE, BALBOA SON",
+    "venue": {
+      "name": "On The Rocks",
+      "address": "Mikonkatu 15, Helsinki"
+    },
+    "date": "2027-01-22T18:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/tapahtuma/123012",
+    "image": "https://www.rocks.fi/wp-content/uploads/2026/12/bm-album-release-some-vs2-tiketti-768x470px-balboason-435x326.jpg",
+    "ageLimit": "18",
+    "price": "17 €",
+    "lineup": [
+      {
+        "id": "band-fe3dbe5c",
+        "artist": "Blame Me!",
+        "stageTime": ""
+      },
+      {
+        "id": "band-58b0b5f2",
+        "artist": "Stråle",
+        "stageTime": ""
+      },
+      {
+        "id": "band-02c35d13",
+        "artist": "Balboa Son",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Tuoretta, raikasta ja tarttuvaa melodista vaihtoehtometallia tekevä Blame Me! juhlistaa odotetun “To Weather” -albuminsa julkaisua Helsingin On The Rocksissa perjantaina 22. tammikuuta 2027. Helsinkiläisyhtyeen vuonna 2021 julkaistu debyyttialbumi keräsi runsaasti positiivista palautetta ja radiosoittoa. Nyt Blame Me! jatkaa vahvaa melodista linjaansa uudella levyllä, joka käsittelee menetystä, surua sekä vaikeuksien läpi selviytymistä. To Weather on tarina itsensä uudelleen löytämisestä ja siitä, kuinka suru voi muuttaa muotoaan ja elämästä löytyy uusia merkityksiä.\n\nHelsinkiläinen Stråle yhdistää modernin melodisen metallin ja vaihtoehtorockin omaleimaiseksi kokonaisuudeksi. Raskaat riffit, suuret kitaramelodiat ja voimakas laulu luovat soundin, jossa tarttuvuus, intensiteetti ja pohjoismainen melankolia kohtaavat. Määrätietoisesti kansainvälisille lavoille tähtäävä yhtye siirtyy urallaan uuteen vaiheeseen, kun sen toinen täyspitkä studioalbumi “Ephemera” ilmestyy 12. helmikuuta 2027 Frontiers Music Srl -levy-yhtiön kautta.\n\nIllan avaa Balboa Son, joka yhdistelee omintakeisella otteella metallin, rockin ja coren parhaita puolia. Bändin soundissa kohtaavat tarttuvat melodiat, suuret kertosäkeet, jyräävät riffit ja periksiantamaton asenne. Kahden vuoden julkaisutauon jälkeen bändi on palannut uuden musiikin pariin. Paluuta ovat siivittäneet metallinen voimannäyte \"Rise From the Dead\" sekä tarttuva rock-järkäle \"Monsters In Your Head\". Molemmat kappaleet ovat vuonna 2027 julkaistavalta EP:ltä. Tällä hetkellä bändi työstää tulevaa debyyttialbumiaan."
+    }
+  },
+  {
+    "id": "semifinal-2027-01-16-2000-averlanche-canvas-of-silence-satra",
+    "title": "AVERLANCHE, CANVAS OF SILENCE, SATRA",
+    "venue": {
+      "name": "Semifinal",
+      "address": "Urho Kekkosen katu 4-6, Helsinki"
+    },
+    "date": "2027-01-16T18:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/averlanche-canvas-of-silence-satra-semifinal-helsinki-lippuja/123216",
+    "image": "",
+    "ageLimit": "K-18",
+    "price": "14 €",
+    "lineup": [
+      {
+        "id": "band-4b8f88ae",
+        "artist": "Averlanche",
+        "stageTime": ""
+      },
+      {
+        "id": "band-3dbe44c2",
+        "artist": "Canvas of Silence",
+        "stageTime": ""
+      },
+      {
+        "id": "band-e09e99b0",
+        "artist": "Satra",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Averlanche:Averlanche on vuonna 2017 perustettu helsinkiläinen melodista metallia soittava yhtye, joka ammentaa musiikilleen inspiraatiota 90-luvun lopun ja 2000-luvun alun suomalaisesta metallimusiikista. Vuonna 2023 toisen albuminsa Arctic Atlas julkaissut yhtye on ehtinyt jo keikkailla Suomea etelästä pohjoiseen vakiinnuttaen jalansijaa Suomen metallimusiikkikentällä energisellä esiintymisellään ja tarttuvilla sävellyksillään.\n\nCanvas of Silence:Canvas of Silence on \"progevaikutteista kertosäemetallia\" soittava yhtye Jyväskylästä. Yhtyeen voima syntyy syvistä vesistä ammentavista tarttuvista melodioista ja progressiiviseen ilmaisuun puetusta metallisesta energiasta. Keikoilla nämä molemmat puolet yhtyeen musiikissa heräävät todella eloon. Semifinalin keikalla on luvassa debyyttialbumin materiaalin lisäksi myös uusia kappaleita ensi kertaa!\n\nSatra:Satra on Oululainen sinfonisen metallin yhtye, jonka musiikki kantaa mukanaan melankolista kauneutta ja tummaa voimaa. Biiseissä yhdistyvät raskaat riffit, elokuvamaiset orkestraatiot ja tarinankerronta, joka ottaa kuulijan mukaansa."
+    }
+  },
+  {
+    "id": "on-the-rocks-20270115-remedy-swe-leverage-s-p-i-t",
+    "title": "REMEDY (SWE), LEVERAGE, S.P.I.T.",
+    "venue": {
+      "name": "On The Rocks",
+      "address": "Mikonkatu 15, Helsinki"
+    },
+    "date": "2027-01-15T18:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/tapahtuma/120880",
+    "image": "https://www.rocks.fi/wp-content/uploads/2026/12/ontherocks-remedy-leverage-spit-5-435x326.png",
+    "ageLimit": "",
+    "price": "18 €",
+    "lineup": [
+      {
+        "id": "band-cc021019",
+        "artist": "Remedy",
+        "stageTime": ""
+      },
+      {
+        "id": "band-e08de4bf",
+        "artist": "Leverage",
+        "stageTime": ""
+      },
+      {
+        "id": "band-dc2d392d",
+        "artist": "S.P.I.T.",
+        "stageTime": "",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0a/a4/d5/0aa4d5d0-fea3-c95b-32f2-667fd7a6d47f/mzaf_11112451878435106868.plus.aac.p.m4a",
+        "previewCheckedAt": "2026-12-18",
+        "appleMusicUrl": "https://music.apple.com/us/album/v-i-b-e/1676650099?i=1676650101&uo=4"
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "Ruotsalainen rock-ryhmä Remedy käynnistää ”Messing Up Our Legacy Tour” -kiertueen konserteilla Saksassa, Belgiassa ja Suomessa. Yhtye nähdään On The Rocksissa 15. tammikuuta. Illan erikoisvieraana nähdään kotimainen, melodisen raskaan rockin lähettiläs Leverage ja lauteet lämmittelee jyväskyläläinen rock-yhtye S.P.I.T."
+    }
+  },
+  {
+    "id": "semifinal-2026-12-30-1900-hauta-wizard-e-sydanpuu-veren-vangit",
+    "title": "HAUTA WIZARD, E. SYDÄNPUU & VEREN VANGIT",
+    "venue": {
+      "name": "Semifinal",
+      "address": "Urho Kekkosen katu 4-6, Helsinki"
+    },
+    "date": "2026-12-30T17:00:00.000Z",
+    "description": "",
+    "ticketUrl": "https://www.tiketti.fi/hauta-wizard-e-sydanpuu-veren-vangit-semifinal-helsinki-lippuja/122680",
+    "image": "",
+    "ageLimit": "K-18",
+    "price": "14 €",
+    "lineup": [
+      {
+        "id": "band-ae50927a",
+        "artist": "Hauta Wizard",
+        "stageTime": ""
+      },
+      {
+        "id": "band-8b8e56d0",
+        "artist": "E. Sydänpuu & Veren Vangit",
+        "stageTime": ""
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "descriptions": {
+      "fi": "HAUTA WIZARD on tuore 70-lukuista rokkia ja protoheviä yhdistelevä kokoonpano Helsingistä. Yhtye julkaisi debyytti-EP:nsä \"Kuivat Luut\" lokakuussa ja se sai heti ilmestyessään soittoa mm. Ylen Radio Suomessa ja YleX:llä. The 69 Eyes-yhtyeen laulaja Jyrki 69 on julkisesti julistanut Hauta Wizardin parhaaksi uudeksi suomalaiseksi rockbändiksi, joten tätä keikkaa sinä et halua missata!\n\nE. SYDÄNPUU & VEREN VANGIT on Eino Sydänpuun luotsaama vampyyriteemainen vaihtoehtometallia, emoa ja visual kei'ta soittava yhtye, jossa musiikki ja visuaalisuus ovat yhtä tärkeitä. Debyyttialbumia viimeistelevä bändi julkaisi toukokuussa levyltä promosinkun \"Ystäviä ja paholaisia\"."
+    }
+  },
+  {
+    "id": "barloose-9296",
+    "title": "Bar Loosen pikkujoulut: Shere Khan, Suicide Chain, Babestation",
+    "venue": {
+      "name": "Bar Loose",
+      "address": "Annankatu 21, Helsinki"
+    },
+    "date": "2026-12-19T18:00:00.000Z",
+    "description": "Bar Loosen legendaariset pikkujoulut entistäkin kovempina! Luvassa rutkasti yllätyksiä ja tarjouksia!\n\nOvet alakertaan 19.30, illan aikana lavalle astelee nuori ja nälkäinen joukko Jytäkellarin lavalla ja sen ulkopuolella marinoituneita bändejä:\n\nShere Khan\n\nVuonna 2023 perustettu Shere Khan yhdistää musiikissaan hedonistisen hard rockin ja emotionaalisen metalcoren. Yhtye on myynyt loppuun underground-keikkoja, temmannut yleisön mukaansa katarttiseen kaaokseen ja noussut nopeasti yhdeksi kentän puhutuimmista uusista nimistä.\n\nSuicide Chain\n\n”Ei sääntöjä. Ei anteeksipyyntöjä. Pelkkää asennetta!” Jyväskyläläinen Suicide Chain taas tuo lavalle raakaa, hikistä ja energistä Hard Rockia Groove Metalin voimalla ja Rock N’ Rollin anteeksiantamattomalla asenteella. Vuonna 2024 perustettu yhtye on jo lyhyen uransa aikana saavuttanut aseman törkeänä, puolensa pitävänä livebändinä, jonka juna kulkee vaan, kulkee!\n\nBabestation\n\nHeinolalainen Babestation on energinen genrerajoja rikkova alternative metal/rockbändi, jonka meiningissä kuuluu aitous, rauhan kaipuu, melankolia, sekä elämän erilaiset kompleksit. Babestationin musiikissa yhdistyvät monenlaiset vaikutteet metallista punkiin, rockiin sekä eri vaihtoehtokamaan, luoden yhdessä räväkän kokonaisuuden, joka näkyy ja kuuluu!\n\nPikkujoulut jatkuvat keikkojen jälkeen pikkujoulun jytädiskossa, jossa liikutaan DJ Anaheimin valitsemien syntisten diskokomppien pauloissa, rosoisten sähkökitaroiden syleilyssä ja syntikoiden sekä hikisten bassolainien ilotulituksessa!\n\nVapaa pääsy, sisään narikan hinnalla! (3,5 €)",
+    "ticketUrl": "https://barloose.com/live/bar-loosen-pikkujoulut-shere-khan-suicide-chain-babestation/",
+    "image": "https://barloose.com/wp-content/uploads/2026/12/Pikkujoulut-2026.jpeg",
+    "ageLimit": "K-18",
+    "price": "Free entry",
+    "lineup": [
+      {
+        "id": "band-6aa84a58",
+        "artist": "Shere Khan",
+        "stageTime": "",
+        "previewUrl": null,
+        "previewCheckedAt": "2026-12-18"
+      },
+      {
+        "id": "band-fbfeee45",
+        "artist": "Suicide Chain",
+        "stageTime": "",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/d7/a5/a4d7a58f-cc56-4958-068f-8350feb8b27b/mzaf_14750996476992563393.plus.aac.p.m4a",
+        "previewCheckedAt": "2026-12-18",
+        "appleMusicUrl": "https://music.apple.com/us/album/suicide-chain/1880285405?i=1880285406&uo=4"
+      },
+      {
+        "id": "band-35da4591",
+        "artist": "Babestation",
+        "stageTime": "",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/99/99/65/99996591-3615-1f1d-c467-adadbcaf4966/mzaf_17198503145477853872.plus.aac.p.m4a",
+        "previewCheckedAt": "2026-12-18",
+        "appleMusicUrl": "https://music.apple.com/us/album/cemetary-of-assholes/1725517211?i=1725517330&uo=4"
+      }
+    ],
+    "addedDate": "2026-12-18T22:04:35.961Z",
+    "endTime": "2026-12-19T21:30:00.000Z",
+    "descriptions": {
+      "fi": "Bar Loosen legendaariset pikkujoulut entistäkin kovempina! Luvassa rutkasti yllätyksiä ja tarjouksia!\n\nOvet alakertaan 19.30, illan aikana lavalle astelee nuori ja nälkäinen joukko Jytäkellarin lavalla ja sen ulkopuolella marinoituneita bändejä:\n\nShere Khan\n\nVuonna 2023 perustettu Shere Khan yhdistää musiikissaan hedonistisen hard rockin ja emotionaalisen metalcoren. Yhtye on myynyt loppuun underground-keikkoja, temmannut yleisön mukaansa katarttiseen kaaokseen ja noussut nopeasti yhdeksi kentän puhutuimmista uusista nimistä.\n\nSuicide Chain\n\n”Ei sääntöjä. Ei anteeksipyyntöjä. Pelkkää asennetta!” Jyväskyläläinen Suicide Chain taas tuo lavalle raakaa, hikistä ja energistä Hard Rockia Groove Metalin voimalla ja Rock N’ Rollin anteeksiantamattomalla asenteella. Vuonna 2024 perustettu yhtye on jo lyhyen uransa aikana saavuttanut aseman törkeänä, puolensa pitävänä livebändinä, jonka juna kulkee vaan, kulkee!\n\nBabestation\n\nHeinolalainen Babestation on energinen genrerajoja rikkova alternative metal/rockbändi, jonka meiningissä kuuluu aitous, rauhan kaipuu, melankolia, sekä elämän erilaiset kompleksit. Babestationin musiikissa yhdistyvät monenlaiset vaikutteet metallista punkiin, rockiin sekä eri vaihtoehtokamaan, luoden yhdessä räväkän kokonaisuuden, joka näkyy ja kuuluu!\n\nPikkujoulut jatkuvat keikkojen jälkeen pikkujoulun jytädiskossa, jossa liikutaan DJ Anaheimin valitsemien syntisten diskokomppien pauloissa, rosoisten sähkökitaroiden syleilyssä ja syntikoiden sekä hikisten bassolainien ilotulituksessa!\n\nVapaa pääsy, sisään narikan hinnalla! (3,5 €)"
+    }
   }
 ]
