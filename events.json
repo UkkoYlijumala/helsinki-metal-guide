@@ -3372,7 +3372,10 @@
         {
           "id": "band-1797633295976",
           "artist": "SHADE EMPIRE",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/5a/4d/1d/5a4d1df0-a26e-1645-659d-c1bf0f65c2d8/mzaf_1546521235260109188.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/anti-life-saviour/1660574365?i=1660575082&uo=4"
         }
       ],
       "addedDate": "2026-12-18T22:04:35.961Z",
@@ -3397,7 +3400,9 @@
         {
           "id": "band-d54eab9a",
           "artist": "KAFF",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-18"
         }
       ],
       "addedDate": "2026-12-18T22:04:35.961Z",
@@ -3430,7 +3435,10 @@
         {
           "id": "band-1797633656490",
           "artist": "Cryptic Hatred",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/88/20/cc882005-ee65-842c-19eb-efe5c559da55/mzaf_11435708616914506926.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/beyond-hatred/1751913736?i=1751915189&uo=4"
         }
       ],
       "addedDate": "2026-12-18T22:04:35.961Z",
@@ -3486,12 +3494,18 @@
         {
           "id": "band-953f6ab0",
           "artist": "Mastodon",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/04/03/6904030e-ce1e-4448-65ba-298153f3b125/mzaf_14876945480175066529.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/blood-and-thunder/65923490?i=65922935&uo=4"
         },
         {
           "id": "band-1797633787772",
           "artist": "Monolord",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d4/e8/ce/d4e8ce41-a2a6-b04c-7eea-fdcf1f349373/mzaf_13212810005641592252.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/empress-rising/833749178?i=833749387&uo=4"
         }
       ],
       "addedDate": "2026-12-18T22:04:35.961Z",
@@ -3859,7 +3873,10 @@
         {
           "id": "band-0e3a1c98",
           "artist": "Bangalore Choir",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5a/1b/3a/5a1b3aaf-22c6-12d8-41c9-ce0678cfdd82/mzaf_17177796212084986919.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/angel-in-black/1346860521?i=1346860532&uo=4"
         }
       ],
       "addedDate": "2026-12-18T22:04:35.961Z",
@@ -3898,7 +3915,10 @@
         {
           "id": "band-050966a2",
           "artist": "SUNN O)))",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/fb/12/e2fb1272-5649-b53b-b81e-b8f49c9833b6/mzaf_222402397106427304.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/xxann/1839324568?i=1839324569&uo=4"
         }
       ],
       "addedDate": "2026-12-18T22:04:35.961Z",
@@ -4227,12 +4247,18 @@
         {
           "id": "band-0fe06d63",
           "artist": "Stormgrey",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/68/08/08/68080898-1528-068a-c8ec-791dd6d299e8/mzaf_6388827619107173687.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/stormgrey/1145004925?i=1145005083&uo=4"
         },
         {
           "id": "band-26df156c",
           "artist": "Bloodride",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/eb/64/07eb6460-009c-5d29-861a-a240d546302a/mzaf_6156101947369918056.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/come-in-peace/1812589390?i=1812589673&uo=4"
         }
       ],
       "addedDate": "2026-12-18T22:04:35.961Z"
@@ -4736,12 +4762,18 @@
         {
           "id": "band-efd59742",
           "artist": "Blaze Bayley",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/b2/77/3cb2778d-a6af-abfa-0b93-d4034c9f8cb3/mzaf_14318796606537604927.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/silicon-messiah/600603125?i=600603254&uo=4"
         },
         {
           "id": "band-1797634690450",
           "artist": "Absolva",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/7c/7f/4a7c7f21-bd3c-fed7-479a-4905e60fba11/mzaf_14228243437560886402.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/advocate-your-fate/1499232833?i=1499232834&uo=4"
         }
       ],
       "addedDate": "2026-12-18T22:04:35.961Z",
@@ -4912,17 +4944,26 @@
         {
           "id": "band-977e19e9",
           "artist": "Meshuggah",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/e6/67/0de667a8-1c60-903c-4890-dfddd4fdc4a2/mzaf_4213753327602981342.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/rational-gaze/1776753991?i=1776753997&uo=4"
         },
         {
           "id": "band-1797634775022",
           "artist": "Cult of Luna",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/b6/d2/f8b6d223-5b2b-0699-1f8c-e0bee13b8c17/mzaf_1157572125419493455.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/sadness-will-reign-feat-joe-duplantier/6782122885?i=6782123198&uo=4"
         },
         {
           "id": "band-1797634803099",
           "artist": "Vildhjarta",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/67/eb/0567eb9a-8134-a086-bd13-047700f49caa/mzaf_9599802681385827787.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/dagger/1045551541?i=1045551965&uo=4"
         }
       ],
       "addedDate": "2026-12-18T22:04:35.961Z",
@@ -5031,7 +5072,9 @@
         {
           "id": "band-1eb11050",
           "artist": "MOI DIX MOIS",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-18"
         }
       ],
       "addedDate": "2026-12-18T22:04:35.961Z",
@@ -5411,17 +5454,26 @@
         {
           "id": "band-1206c6cd",
           "artist": "Septicflesh",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/59/91/7b59910a-3b0e-a6f9-0343-aee019403895/mzaf_1645013905221051227.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/anubis/573712213?i=573712327&uo=4"
         },
         {
           "id": "band-5eab966b",
           "artist": "Old Man’s Child",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/9a/69/9f9a69b0-fe8a-595c-0c77-ac14510f4d6e/mzaf_6815111973036288338.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/black-seeds-on-virgin-soil/1045536959?i=1045537845&uo=4"
         },
         {
           "id": "band-f523db6a",
           "artist": "Hellripper",
-          "stageTime": ""
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/78/61/c1786136-3471-3070-491d-951c3a262a9d/mzaf_12640160983095567436.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/the-nuckelavee/1654771391?i=1654771936&uo=4"
         }
       ],
       "addedDate": "2026-12-18T22:04:35.961Z",
