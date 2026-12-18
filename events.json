@@ -911,9 +911,25 @@
       },
       "ticketUrl": "https://www.tiketti.fi/tapahtuma/122473",
       "image": "https://api.hel.fi/linkedevents/media/images/PN_2027_Poster_Final.jpg",
-      "price": "24/27 €",
+      "price": "24-27 €",
       "ageLimit": "18",
-      "addedDate": "2026-12-15T17:20:32.246046Z"
+      "addedDate": "2026-12-15T17:20:32.246046Z",
+      "lineup": [
+        {
+          "id": "band-1797588871873",
+          "artist": "Hard Rockin’ Group",
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-18"
+        },
+        {
+          "id": "band-1797588900335",
+          "artist": "Sunrise Band",
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-18"
+        }
+      ]
     },
     {
       "id": "manual-1791727392350",
@@ -2358,11 +2374,15 @@
         }
       ],
       "description": "",
-      "price": "",
-      "ticketUrl": "",
+      "price": "40-45 €",
+      "ticketUrl": "https://www.lippu.fi/artist/mgla/",
       "image": "",
-      "ageLimit": "",
-      "addedDate": "2026-12-16T22:20:25.917Z"
+      "ageLimit": "18",
+      "addedDate": "2026-12-16T22:20:25.917Z",
+      "descriptions": {
+        "en": "Mgła are bringing their new album \"Traitors to the Human Cause\" to Tallinn this March as part of their “Say Yes to Woe” tour, joined by Kampfar and In Slaughter Natives!\n\nMgła’s \"Traitors to the Human Cause\" was released as a surprise on 24th November with no pre-release promotion. The album is a worldwide success, topping Bandcamp’s all-genre best-selling chart, reaching 400,000 views on YouTube within three days, and surpassing one million streams on Spotify within a week.\n\nWhile \"Traitors to the Human Cause\" introduces subtle changes in songwriting and atmosphere, the material remains firmly rooted in black metal. The album takes its title from a passage in \"Apotheosis of Groundlessness\" (1905) by early 20th-century philosopher Lev Shestov: \"Let future generations reject us, let history stigmatise our names, as the names of traitors to the human cause – still we will compose hymns to deformity, destruction, madness, chaos, darkness. And after that – let the grass grow.\"\n\nSupporting Mgła on this European run will be Kampfar. Founded in 1994 by Dolk, they spent their first decade as an underground entity before stepping onto live stages and evolving into one of extreme metal's most seasoned live acts. Through their 30-year career, characterised by such iconic releases as \"Mare\", \"Djevelmakt\", \"Ofidians Manifest\" and the Spellemann-winning album \"Profan\", Kampfar have carved out an identity firmly entrenched in Nordic mythology, traditional Norwegian black metal and powerful stage performances.\n\nOpening the bill will be In Slaughter Natives, the long-running noise/industrial project of Swedish composer Jouni Havukainen. Active since the late 1980s, Havukainen has been a pioneering force within the genre, with In Slaughter Natives becoming one of the defining names of the European dark industrial scene. Built from crushing percussion, orchestral weight, distorted electronics and an overwhelming sense of ritual, In Slaughter Natives creates music that is physical, ceremonial and deeply immersive. In early 2027, ahead of the tour, In Slaughter Natives will release a new studio album through Cold Meat Industry.",
+        "fi": "Mgła saapuu Helsingin Vanhalle ylioppilastalolle torstaina 25. maaliskuuta 2027! Yhtye tuo uuden Traitors to the Human Cause -albuminsa Helsinkiin osana Say Yes to Woe -kiertuettaan. Samana iltana lavalle nousevat myös Kampfar ja In Slaughter Natives.\n\nMgła julkaisi Traitors to the Human Cause -albuminsa yllätyksenä 24. marraskuuta ilman ennakkomainontaa. Levy nousi Bandcampin kaikkien genrejen yhteisen myyntilistan kärkeen. YouTubessa albumi keräsi kolmessa päivässä 400 000 katselukertaa, ja Spotifyssa miljoonan kuuntelukerran raja ylittyi viikossa.\n\nTraitors to the Human Cause tuo hienovaraisia muutoksia Mgłan kappalerakenteisiin ja sointiin. Yhtyeen juuret ovat edelleen syvällä black metalissa. Albumin nimi on peräisin filosofi Lev Šestovin vuonna 1905 ilmestyneestä teoksesta Kaikki on mahdollista. Vapaasti suomennettuna kohta kuuluu näin:\n”Hylätkööt tulevat sukupolvet meidät, tehköön historia nimistämme häpeän merkkejä, ihmiskunnan petturien nimiä – me sepitämme silti hymnejä rumuudelle, tuholle, hulluudelle, kaaokselle ja pimeydelle. Ja sen jälkeen – kasvakoon ruoho.”\n\nMgłan mukana Eurooppaa kiertää norjalainen Kampfar. Dolk perusti yhtyeen vuonna 1994, ja Kampfar ehti toimia underground-piireissä kymmenen vuotta ennen ensimmäistä keikkaansa. Sittemmin yhtye on noussut äärimetallin tunnetuimpien nimien joukkoon. Kampfar ammentaa pohjoismaisesta mytologiasta ja norjalaisen black metalin perinteestä, ja yhtye tunnetaan väkevistä live-esiintymisistään. Sen keskeisiä albumeita ovat Mare, Djevelmakt, Ofidians Manifest ja Spellemann-palkinnon voittanut Profan.\n\nIllan avaa In Slaughter Natives, ruotsalaisen säveltäjän Jouni Havukaisen pitkäikäinen noise- ja industrialprojekti. Havukainen on industrialmusiikin pioneereja. Hänen 1980-luvun lopulla aloittamansa In Slaughter Natives on vuosien varrella noussut yhdeksi eurooppalaisen dark industrialin omaleimaisimmista nimistä. Murskaavat rummut, jykevät orkesterisoinnit ja säröiset elektroniset äänet luovat rituaalinomaisen tunnelman, joka vetää kuulijan mukaansa. Cold Meat Industry julkaisee In Slaughter Nativesin uuden studioalbumin alkuvuodesta 2027 ennen kiertueen alkua."
+      }
     },
     {
       "id": "manual-1794393326306",
@@ -3875,7 +3895,7 @@
         }
       ],
       "description": "",
-      "price": "",
+      "price": "89,50-139,50 €",
       "ticketUrl": "https://www.ticketmaster.fi/event/dream-theater-lippuja/41199262",
       "image": "",
       "ageLimit": "",
@@ -3970,6 +3990,37 @@
         {
           "id": "band-1793825304059",
           "artist": "Strider",
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-18"
+        },
+        {
+          "id": "band-1797589557984",
+          "artist": "Uli Jon Roth",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/af/4d/53af4db4-4967-791a-424a-0e200bddc13a/mzaf_4573681520499525387.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/the-sails-of-charon/1764909502?i=1764909508&uo=4"
+        },
+        {
+          "id": "band-1797589570594",
+          "artist": "Freedom Call",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/98/16/1b/98161b47-e6a5-e129-4ba1-6b0cc6f3d9ce/mzaf_15287467684953609081.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/warriors-2015-remaster/1675506582?i=1675506652&uo=4"
+        },
+        {
+          "id": "band-1797589675443",
+          "artist": "Stormburner",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/b4/39/d1b439e4-a3a5-7a1c-35b6-9e81d7e8ab27/mzaf_12284869532206000182.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-18",
+          "appleMusicUrl": "https://music.apple.com/us/album/we-burn/1752825965?i=1752825966&uo=4"
+        },
+        {
+          "id": "band-1797589775196",
+          "artist": "Roy Khan",
           "stageTime": "",
           "previewUrl": null,
           "previewCheckedAt": "2026-12-18"
