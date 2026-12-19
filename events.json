@@ -352,31 +352,6 @@
       }
     },
     {
-      "id": "tavastia-2027-01-02-2000-red-eleven-plays-faith-no-more-feat-ville-tuomi",
-      "title": "Red Eleven plays Faith No More feat. Ville Tuomi",
-      "venue": {
-        "name": "Tavastia-klubi",
-        "address": "Urho Kekkosen katu 4-6, Helsinki"
-      },
-      "date": "2027-01-02T18:00:00.000Z",
-      "description": "",
-      "ticketUrl": "https://www.tiketti.fi/red-eleven-plays-faith-no-more-feat-ville-tuomi-tavastia-tickets/121820",
-      "image": "",
-      "ageLimit": "K-18",
-      "price": "28 €",
-      "lineup": [
-        {
-          "id": "band-1794778275065",
-          "artist": "Red Eleven",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/42/21/51/4221515c-c3e0-a37a-428c-ac5914c8f2c7/mzaf_8412184532861726374.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/unleash-the-beast-bonus-track/880221607?i=880221673&uo=4"
-        }
-      ],
-      "addedDate": "2026-11-15T18:59:57.349Z"
-    },
-    {
       "id": "manual-1797460463781",
       "title": "Numento, Progeny Of Sun",
       "date": "2027-01-05T18:00:00.000Z",
