@@ -1,61 +1,6 @@
 {
   "events": [
     {
-      "id": "manual-1792271458841",
-      "title": "Combichrist (USA)",
-      "date": "2026-12-18T18:00:00.000Z",
-      "venue": {
-        "name": "On The Rocks",
-        "address": "Mikonkatu 15, Helsinki"
-      },
-      "description": "Amerikkalaiskokoonpano Combichrist tanssittaa painavasti Tampereella ja Helsingissä. Norjalaisen Andy LaPleguan vuonna 2003 Yhdysvalloissa perustama ja sieltä käsin koko uransa toiminut Combichrist menee joulukuussa Suomessa juurilleen. Perjantaina 18. joulukuuta On the Rocksissa kuullaan bändin Old school electro set -ohjelmisto. \n\nLuvassa on raivokas setti aggrotech-biittiä, jossa industrial kohtaa teknon todella tehokkaalla tavalla. Vuoden 2005 Everybody Hates You -albumi ja vuonna 2007 ilmestynyt What the Fuck Is Wrong with You People -levy tarjoavat hittikimaran, joka vei bändin aikoinaan mm. Rammstein lämppäriksi sekä Euroopan maissa että Yhdysvalloissa. Get Your Body Beat -single vietti vuonna 2006 kuusi viikkoa Billboardin tanssilistalla ja paljastaa samalla tulevien Suomen-keikkojen hengen: Combichristin biitti kulkee raskaasti ja tehokkaasti, tavalla, joka imaisee mukaansa maagisesti ja hypnoottisesti. ",
-      "price": "37,50 €",
-      "ticketUrl": "https://www.tiketti.fi/combichrist-usa-on-the-rocks-helsinki-lippuja/118419",
-      "image": "",
-      "ageLimit": "K-18",
-      "lineup": [
-        {
-          "id": "band-1792492606515",
-          "artist": "Combichrist",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8d/99/2b/8d992b21-24c6-caeb-5adc-ee90f31a7443/mzaf_14908596204230801797.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/never-surrender/411904407?i=411904730&uo=4"
-        }
-      ],
-      "descriptions": {
-        "en": "The American act Combichrist will get crowds dancing heavily in Tampere and Helsinki. Founded in the United States in 2003 by the Norwegian Andy LaPlegua and operating from there throughout its career, Combichrist goes back to its roots in Finland in December. On Friday 18 December at On the Rocks, the band's Old school electro set will be heard.\n\nExpect a furious set of aggrotech beats where industrial meets techno in a truly effective way. The 2005 album Everybody Hates You and the 2007 release What the Fuck Is Wrong with You People offer a bundle of hits that once took the band on the road as Rammstein's support act, both in European countries and in the United States. The single Get Your Body Beat spent six weeks on Billboard's dance chart in 2006 and also reveals the spirit of the upcoming Finnish shows: Combichrist's beat moves heavily and effectively, in a way that sucks you in magically and hypnotically.",
-        "fi": "Amerikkalaiskokoonpano Combichrist tanssittaa painavasti Tampereella ja Helsingissä. Norjalaisen Andy LaPleguan vuonna 2003 Yhdysvalloissa perustama ja sieltä käsin koko uransa toiminut Combichrist menee joulukuussa Suomessa juurilleen. Perjantaina 18. joulukuuta On the Rocksissa kuullaan bändin Old school electro set -ohjelmisto. \n\nLuvassa on raivokas setti aggrotech-biittiä, jossa industrial kohtaa teknon todella tehokkaalla tavalla. Vuoden 2005 Everybody Hates You -albumi ja vuonna 2007 ilmestynyt What the Fuck Is Wrong with You People -levy tarjoavat hittikimaran, joka vei bändin aikoinaan mm. Rammstein lämppäriksi sekä Euroopan maissa että Yhdysvalloissa. Get Your Body Beat -single vietti vuonna 2006 kuusi viikkoa Billboardin tanssilistalla ja paljastaa samalla tulevien Suomen-keikkojen hengen: Combichristin biitti kulkee raskaasti ja tehokkaasti, tavalla, joka imaisee mukaansa maagisesti ja hypnoottisesti.",
-        "sv": "Den amerikanska konstellationen Combichrist får publiken att dansa tungt i Tammerfors och Helsingfors. Combichrist, som grundades 2003 i USA av norrmannen Andy LaPlegua och har verkat därifrån under hela sin karriär, går tillbaka till sina rötter i Finland i december. Fredagen den 18 december på On the Rocks får man höra bandets Old school electro set.\n\nDet utlovas en rasande setlista av aggrotech-beats där industrial möter techno på ett mycket effektivt sätt. Albumet Everybody Hates You från 2005 och skivan What the Fuck Is Wrong with You People från 2007 bjuder på en rad hits som en gång tog bandet som förband åt bland andra Rammstein, både i Europa och i USA. Singeln Get Your Body Beat tillbringade sex veckor på Billboards danslista 2006 och avslöjar samtidigt andan i de kommande spelningarna i Finland: Combichrists beat går tungt och effektivt, på ett sätt som suger in en på ett magiskt och hypnotiskt vis.",
-        "es": "La formación estadounidense Combichrist hará bailar con fuerza al público en Tampere y Helsinki. Fundada en Estados Unidos en 2003 por el noruego Andy LaPlegua y activa desde allí durante toda su carrera, Combichrist vuelve en diciembre a sus raíces en Finlandia. El viernes 18 de diciembre en On the Rocks se podrá escuchar el repertorio Old school electro set de la banda.\n\nSe anuncia un set furioso de beats aggrotech en el que el industrial se encuentra con el techno de una forma realmente eficaz. El álbum Everybody Hates You, de 2005, y el disco What the Fuck Is Wrong with You People, de 2007, ofrecen una ristra de éxitos que en su día llevó a la banda a ser telonera de Rammstein, tanto en países europeos como en Estados Unidos. El sencillo Get Your Body Beat pasó seis semanas en la lista de baile de Billboard en 2006 y revela al mismo tiempo el espíritu de los próximos conciertos en Finlandia: el ritmo de Combichrist avanza con peso y eficacia, de una forma que te atrapa de manera mágica e hipnótica."
-      }
-    },
-    {
-      "id": "bandsintown-1038822490",
-      "title": "Raskasta Joulua",
-      "venue": {
-        "name": "Veikkaus Arena",
-        "address": "Areenakuja 1, Helsinki"
-      },
-      "date": "2026-12-18T18:00:00.000Z",
-      "description": "",
-      "ticketUrl": "https://www.ticketmaster.fi/artist/raskasta-joulua-lippuja/925453?venueId=419",
-      "image": "https://media.bandsintown.com/200x200/9620885.webp",
-      "ageLimit": "",
-      "price": "69,90 € - 89,90 €",
-      "lineup": [
-        {
-          "id": "band-d34e44ac",
-          "artist": "Raskasta Joulua",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/46/b9/e8/46b9e8f1-df86-9b31-84fb-d7e1be23a192/mzaf_8703844261747570792.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-11-20",
-          "appleMusicUrl": "https://music.apple.com/us/album/jouluun-uskotaan-with-pekka-heino-feat-pekka-heino/1653170647?i=1653171088&uo=4"
-        }
-      ],
-      "addedDate": "2026-11-15T18:59:57.349Z"
-    },
-    {
       "id": "barloose-9296",
       "title": "Bar Loosen pikkujoulut: Shere Khan, Suicide Chain, Babestation",
       "venue": {
