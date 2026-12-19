@@ -2723,28 +2723,6 @@
     "addedDate": "2026-11-15T18:59:57.349Z"
   },
   {
-    "id": "tavastia-2027-01-02-2000-red-eleven-plays-faith-no-more-feat-ville-tuomi",
-    "title": "Red Eleven plays Faith No More feat. Ville Tuomi",
-    "venue": {
-      "name": "Tavastia-klubi",
-      "address": "Urho Kekkosen katu 4-6, Helsinki"
-    },
-    "date": "2027-01-02T18:00:00.000Z",
-    "description": "",
-    "ticketUrl": "https://www.tiketti.fi/red-eleven-plays-faith-no-more-feat-ville-tuomi-tavastia-tickets/121820",
-    "image": "",
-    "ageLimit": "K-18",
-    "price": "28 €",
-    "lineup": [
-      {
-        "id": "band-1794778275065",
-        "artist": "Red Eleven",
-        "stageTime": ""
-      }
-    ],
-    "addedDate": "2026-11-15T18:59:57.349Z"
-  },
-  {
     "id": "kuudeslinja-2027-01-08-1900-peer-gunt-blindbound",
     "title": "Peer Günt + Blindboünd",
     "venue": {
