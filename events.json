@@ -452,6 +452,27 @@
       }
     },
     {
+      "id": "le-helsinkiagrjzdtimy",
+      "title": "Kuningaskalastaja",
+      "venue": {
+        "name": "Linna Bar",
+        "address": "Suomenlinna C 70, Helsinki"
+      },
+      "date": "2027-01-15T18:00:00Z",
+      "endTime": "2027-01-15T20:00:00Z",
+      "description": "Kuningaskalastaja laskeutuu maljaselle turvalliseen ja lämminhenkiseen baariin Suomenlinnan muurien sisäpuolelle kivenheiton päähän lauttarannasta – tule sinäkin! \n\n Luvassa ei ole räppiä (tai siis, okei, semisti ehkä yhes kohas, joo) eikä metallia (tai no, siis ei sillai, mut sillai ohikiitävän hetken verran, ehkä joo – ollaan kuitenki Suomes ja laskui maksettavana…). \n\n Kuningaskalastaja soittaa radanvarsicorea, jossa yhdistyvät lauluntekijäturina, punkroso ja rockäänivalli sellaiseksi sekametelisopaksi, että sitä halajaa lusikoida huiviinsa kaksin käsin pidempäänkin! Ja tällä kertaa vieläpä täysin ilmaiseksi…! \n\n Tosin se toinen käsi kannattaa ehkä myös varata Aarnin ja kavereiden baaritiskin takana loihtimien luomusten ja olhuiden kauhomiseen, ai että! Ai niin, ja sittenhän kuningaskalastaja vielä vetäsee jossain kohtaa täysin hulvattoman lainarallin Green Dayn ”Welcome to Paradise” -klassikosta, joka härmäläisessä mytologiassa taipuu muotoon ”tervetuloo kallioon”. \n\n Joten otahan lautta alle ja seikkailumieltä puseroon – eihän se elämä elämättä tapahdu – ja nähdään LinnaBarissa!\n\n Linna Bar\n\n 15.1.2027\n\n 20.00-22.00\n\n Vapaa pääsy, K-18",
+      "descriptions": {
+        "en": "Rock band Kuningaskalastaja is performing at Linna Bar which is located on Suomenlinna island.\n\n Linna Bar\n\n 15.1.2027\n\n 20.00-22.00\n\n Free entry, age limit 18 yrs",
+        "fi": "Kuningaskalastaja laskeutuu maljaselle turvalliseen ja lämminhenkiseen baariin Suomenlinnan muurien sisäpuolelle kivenheiton päähän lauttarannasta – tule sinäkin! \n\n Luvassa ei ole räppiä (tai siis, okei, semisti ehkä yhes kohas, joo) eikä metallia (tai no, siis ei sillai, mut sillai ohikiitävän hetken verran, ehkä joo – ollaan kuitenki Suomes ja laskui maksettavana…). \n\n Kuningaskalastaja soittaa radanvarsicorea, jossa yhdistyvät lauluntekijäturina, punkroso ja rockäänivalli sellaiseksi sekametelisopaksi, että sitä halajaa lusikoida huiviinsa kaksin käsin pidempäänkin! Ja tällä kertaa vieläpä täysin ilmaiseksi…! \n\n Tosin se toinen käsi kannattaa ehkä myös varata Aarnin ja kavereiden baaritiskin takana loihtimien luomusten ja olhuiden kauhomiseen, ai että! Ai niin, ja sittenhän kuningaskalastaja vielä vetäsee jossain kohtaa täysin hulvattoman lainarallin Green Dayn ”Welcome to Paradise” -klassikosta, joka härmäläisessä mytologiassa taipuu muotoon ”tervetuloo kallioon”. \n\n Joten otahan lautta alle ja seikkailumieltä puseroon – eihän se elämä elämättä tapahdu – ja nähdään LinnaBarissa!\n\n Linna Bar\n\n 15.1.2027\n\n 20.00-22.00\n\n Vapaa pääsy, K-18",
+        "sv": "Rockbandet Kuningaskalastaja uppträder på Linna Bar, som ligger på Sveaborg.\n\n Linna Bar\n\n 15.1.2027\n\n 20.00-22.00\n\n Fritt inträde, åldersgräns 18 år"
+      },
+      "ticketUrl": "https://kuningaskalastaja.com",
+      "image": "https://api.hel.fi/linkedevents/media/images/flying.png",
+      "price": "Free Entry",
+      "ageLimit": "18",
+      "addedDate": "2026-12-22T07:01:48.339854Z"
+    },
+    {
       "id": "on-the-rocks-20270115-remedy-swe-leverage-s-p-i-t",
       "title": "REMEDY (SWE), LEVERAGE, S.P.I.T.",
       "venue": {
