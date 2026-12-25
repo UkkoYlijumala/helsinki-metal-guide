@@ -3756,6 +3756,29 @@
           "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/7d/01/7a7d0163-fadc-3a61-27f5-4dd29db0b9f9/mzaf_10547207293055593334.plus.aac.p.m4a",
           "previewCheckedAt": "2026-12-20",
           "appleMusicUrl": "https://music.apple.com/fi/album/enemy-is-me/1727109081?i=1727109083&uo=4"
+        },
+        {
+          "id": "band-1798156181273",
+          "artist": "A.R.G.",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/84/b8/43/84b843f1-d68f-c917-0244-56513f8fd19c/mzaf_11800683004353744601.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-25",
+          "appleMusicUrl": "https://music.apple.com/fi/album/hey-hey-my-my-into-the-black/1660789141?i=1660789956&uo=4"
+        },
+        {
+          "id": "band-1798156189520",
+          "artist": "Fire Action",
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2026-12-25"
+        },
+        {
+          "id": "band-1798156196613",
+          "artist": "Emperage",
+          "stageTime": "",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/c8/ad/a5c8adf4-e89b-1a61-4fff-2762c6b53046/mzaf_462994169609527102.plus.aac.p.m4a",
+          "previewCheckedAt": "2026-12-25",
+          "appleMusicUrl": "https://music.apple.com/fi/album/hail-the-plague/1819075073?i=1819075074&uo=4"
         }
       ],
       "description": "",
