@@ -1,45 +1,6 @@
 {
   "events": [
     {
-      "id": "semifinal-2026-12-30-1900-hauta-wizard-e-sydanpuu-veren-vangit",
-      "title": "HAUTA WIZARD, E. SYDÄNPUU & VEREN VANGIT",
-      "venue": {
-        "name": "Semifinal",
-        "address": "Urho Kekkosen katu 4-6, Helsinki"
-      },
-      "date": "2026-12-30T17:00:00.000Z",
-      "description": "",
-      "ticketUrl": "https://www.tiketti.fi/hauta-wizard-e-sydanpuu-veren-vangit-semifinal-helsinki-lippuja/122680",
-      "image": "",
-      "ageLimit": "K-18",
-      "price": "14 €",
-      "lineup": [
-        {
-          "id": "band-ae50927a",
-          "artist": "Hauta Wizard",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/fd/9c/9ffd9ce8-9d45-8d73-0bfd-77021d45c2da/mzaf_16152715291610655937.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-12-20",
-          "appleMusicUrl": "https://music.apple.com/fi/album/velho/6788088809?i=6788088815&uo=4"
-        },
-        {
-          "id": "band-8b8e56d0",
-          "artist": "E. Sydänpuu & Veren Vangit",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/23/43/d92343ca-a1ed-a795-8066-c00bd8748192/mzaf_10527373115020790291.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-12-20",
-          "appleMusicUrl": "https://music.apple.com/fi/album/veren-vangit/1895415388?i=6763645590&uo=4"
-        }
-      ],
-      "addedDate": "2026-12-18T22:04:35.961Z",
-      "descriptions": {
-        "en": "HAUTA WIZARD is a fresh Helsinki act combining 70s rock and proto-metal. The band released its debut EP \"Kuivat Luut\" in October, and it received airplay on Yle Radio Suomi and YleX, among others, as soon as it came out. Jyrki 69, singer of The 69 Eyes, has publicly declared Hauta Wizard the best new Finnish rock band, so you do not want to miss this gig!\n\nE. SYDÄNPUU & VEREN VANGIT is a vampire-themed band led by Eino Sydänpuu that plays alternative metal, emo and visual kei, where music and visuals are equally important. The band, which is finishing its debut album, released the promo single \"Ystäviä ja paholaisia\" from the record in May.",
-        "fi": "HAUTA WIZARD on tuore 70-lukuista rokkia ja protoheviä yhdistelevä kokoonpano Helsingistä. Yhtye julkaisi debyytti-EP:nsä \"Kuivat Luut\" lokakuussa ja se sai heti ilmestyessään soittoa mm. Ylen Radio Suomessa ja YleX:llä. The 69 Eyes-yhtyeen laulaja Jyrki 69 on julkisesti julistanut Hauta Wizardin parhaaksi uudeksi suomalaiseksi rockbändiksi, joten tätä keikkaa sinä et halua missata!\n\nE. SYDÄNPUU & VEREN VANGIT on Eino Sydänpuun luotsaama vampyyriteemainen vaihtoehtometallia, emoa ja visual kei'ta soittava yhtye, jossa musiikki ja visuaalisuus ovat yhtä tärkeitä. Debyyttialbumia viimeistelevä bändi julkaisi toukokuussa levyltä promosinkun \"Ystäviä ja paholaisia\".",
-        "sv": "HAUTA WIZARD är en ny ensemble från Helsingfors som förenar rock och proto-metal från 70-talet. Bandet släppte sin debut-EP \"Kuivat Luut\" i oktober, och den fick genast när den utkom speltid bland annat i Yles Radio Suomi och YleX. The 69 Eyes sångare Jyrki 69 har offentligt förklarat Hauta Wizard som det bästa nya finländska rockbandet, så den här spelningen vill du inte missa!\n\nE. SYDÄNPUU & VEREN VANGIT är ett vampyrtemat band under ledning av Eino Sydänpuu som spelar alternativ metal, emo och visual kei, där musiken och det visuella är lika viktiga. Bandet, som håller på att färdigställa sitt debutalbum, släppte i maj promosinglen \"Ystäviä ja paholaisia\" från skivan.",
-        "es": "HAUTA WIZARD es una formación reciente de Helsinki que combina rock de los años 70 y proto-metal. La banda publicó en octubre su EP debut \"Kuivat Luut\", que nada más salir sonó, entre otras, en Yle Radio Suomi y YleX. Jyrki 69, cantante de The 69 Eyes, ha declarado públicamente a Hauta Wizard la mejor banda de rock finlandesa nueva, ¡así que no querrás perderte este concierto!\n\nE. SYDÄNPUU & VEREN VANGIT es una banda de temática vampírica liderada por Eino Sydänpuu que toca metal alternativo, emo y visual kei, en la que la música y lo visual son igual de importantes. La banda, que está ultimando su álbum debut, publicó en mayo el sencillo promocional \"Ystäviä ja paholaisia\" del disco."
-      }
-    },
-    {
       "id": "on-the-rocks-20261231-new-years-eve-with-shiraz-lane-special-gue",
       "title": "New Year’s Eve With Shiraz Lane & Special Guest Kormus",
       "venue": {
