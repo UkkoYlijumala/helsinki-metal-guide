@@ -1,39 +1,6 @@
 {
   "events": [
     {
-      "id": "on-the-rocks-20261231-new-years-eve-with-shiraz-lane-special-gue",
-      "title": "New Year’s Eve With Shiraz Lane & Special Guest Kormus",
-      "venue": {
-        "name": "On The Rocks",
-        "address": "Mikonkatu 15, Helsinki"
-      },
-      "date": "2026-12-31T19:00:00.000Z",
-      "description": "",
-      "ticketUrl": "https://www.tiketti.fi/tapahtuma/121098",
-      "image": "https://www.rocks.fi/wp-content/uploads/2026/09/otr-tiketti-768x470-shirazlane-435x326.jpg",
-      "ageLimit": "K-18",
-      "price": "25 €",
-      "lineup": [
-        {
-          "id": "band-801cb9a8",
-          "artist": "Shiraz Lane",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/b6/05/70b605c0-d237-e224-355d-b684e6c3fd69/mzaf_2049628037344899734.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-12-20",
-          "appleMusicUrl": "https://music.apple.com/fi/album/to-the-moon-back/1785248953?i=1785249347&uo=4"
-        },
-        {
-          "id": "band-1794778083985",
-          "artist": "Kormus",
-          "stageTime": "",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/91/b7/2791b7d2-6742-f4ed-9fbf-4570a381e427/mzaf_5324184125275299693.plus.aac.p.m4a",
-          "previewCheckedAt": "2026-12-20",
-          "appleMusicUrl": "https://music.apple.com/fi/album/hollywood/1842857339?i=1842857340&uo=4"
-        }
-      ],
-      "addedDate": "2026-11-15T18:59:57.349Z"
-    },
-    {
       "id": "lepakkomies-bloodstained-metal-batfest-friday",
       "title": "BLOODSTAINED METAL BATFEST – FRIDAY",
       "venue": {
