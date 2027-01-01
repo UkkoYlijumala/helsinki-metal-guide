@@ -362,7 +362,16 @@
       "image": "https://api.hel.fi/linkedevents/media/images/flying.png",
       "price": "Free Entry",
       "ageLimit": "18",
-      "addedDate": "2026-12-22T07:01:48.339854Z"
+      "addedDate": "2026-12-22T07:01:48.339854Z",
+      "lineup": [
+        {
+          "id": "band-1798821872737",
+          "artist": "Kuningaskalastaja",
+          "stageTime": "",
+          "previewUrl": null,
+          "previewCheckedAt": "2027-01-01"
+        }
+      ]
     },
     {
       "id": "on-the-rocks-20270115-remedy-swe-leverage-s-p-i-t",
